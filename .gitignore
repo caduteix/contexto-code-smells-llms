@@ -1,0 +1,26 @@
+# Ambiente virtual
+.venv/
+
+# Cache do Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Variáveis de ambiente
+.env
+
+# Configurações locais
+.vscode/
+
+# Dataset original
+dados/brutos/*
+!dados/brutos/.gitkeep
+
+# Dados processados
+dados/processados/*
+!dados/processados/.gitkeep
+
+# Código recuperado de terceiros
+dados/codigo/*
+!dados/codigo/.gitkeep
