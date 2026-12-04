@@ -1,0 +1,24 @@
+{
+    "metodo": "amostragem aleatoria estratificada sem reposicao",
+    "semente_aleatoria": 42,
+    "smells_investigados": [
+        "feature envy",
+        "long method"
+    ],
+    "rotulos_referencia": [
+        0,
+        1
+    ],
+    "casos_por_estrato": 5,
+    "casos_piloto_por_estrato": 1,
+    "total_casos_principais": 20,
+    "total_casos_piloto": 4,
+    "origem": "dados/processados/casos_consolidados.csv",
+    "hash_sha256_origem": "30fd2b37e4ed7366138edaac96e23f8fcc0a0ca1c3b1d52fcf3d4c9c6fb925e5",
+    "versao_python": "3.13.16",
+    "versao_pandas": "2.2.3",
+    "criterio_selecao": "Selecionar o primeiro candidato elegivel de cada estrato para o piloto e os proximos candidatos elegiveis para o experimento principal.",
+    "criterio_substituicao": "Utilizar o proximo candidato elegivel do mesmo estrato, respeitando a ordem do sorteio.",
+    "criterio_expansao": "Acrescentar os proximos candidatos elegiveis do mesmo estrato, sem realizar um novo sorteio.",
+    "situacao": "ordenacao de candidatos realizada; elegibilidade pendente"
+}
