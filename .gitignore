@@ -25,9 +25,19 @@ __pycache__/
 /dados/codigo/*
 !/dados/codigo/.gitkeep
 
+# Backups locais
+/dados/backups_coleta/
+
 # Prompts experimentais gerados
 /prompts/piloto/*
 !/prompts/piloto/.gitkeep
 
 /prompts/principal/*
 !/prompts/principal/.gitkeep
+
+# Arquivos temporários
+*.tmp
+
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db
