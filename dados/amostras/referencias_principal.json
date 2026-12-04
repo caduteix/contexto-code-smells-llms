@@ -1,0 +1,921 @@
+{
+  "referencias": [
+    {
+      "caso": "4691358_feature_envy",
+      "arquivo": "/core/src/main/java/org/apache/hama/bsp/sync/SyncException.java",
+      "classe": "SyncException",
+      "membro": "SyncException",
+      "linha": 28
+    },
+    {
+      "caso": "8132887_feature_envy",
+      "arquivo": "/org.eclipse.xtext.tests/src-gen/org/eclipse/xtext/parser/datatyperules/datatypeRulesTestLanguage/DatatypeRulesTestLanguagePackage.java",
+      "classe": "DatatypeRulesTestLanguagePackage",
+      "membro": "eINSTANCE",
+      "linha": 58
+    },
+    {
+      "caso": "5752009_feature_envy",
+      "arquivo": "/tajo-plan/src/main/java/org/apache/tajo/plan/logical/LogicalNode.java",
+      "classe": "LogicalNode",
+      "membro": "getType",
+      "linha": 54
+    },
+    {
+      "caso": "5752009_feature_envy",
+      "arquivo": "/tajo-common/src/main/java/org/apache/tajo/exception/TajoRuntimeException.java",
+      "classe": "TajoRuntimeException",
+      "membro": "TajoRuntimeException",
+      "linha": 49
+    },
+    {
+      "caso": "5752009_feature_envy",
+      "arquivo": "/tajo-common/src/main/java/org/apache/tajo/exception/UnsupportedException.java",
+      "classe": "UnsupportedException",
+      "membro": "UnsupportedException",
+      "linha": 35
+    },
+    {
+      "caso": "7094260_feature_envy",
+      "arquivo": "/xalan/third_party/android/platform/external/apache-xml/src/main/java/org/apache/xml/utils/IntVector.java",
+      "classe": "IntVector",
+      "membro": "m_map",
+      "linha": 40
+    },
+    {
+      "caso": "7094260_feature_envy",
+      "arquivo": "/xalan/third_party/android/platform/external/apache-xml/src/main/java/org/apache/xml/utils/IntVector.java",
+      "classe": "IntVector",
+      "membro": "m_firstFree",
+      "linha": 43
+    },
+    {
+      "caso": "4523536_feature_envy",
+      "arquivo": "/utils/src/main/java/org/apache/felix/utils/json/JSONWriter.java",
+      "classe": "JSONWriter",
+      "membro": "JSONWriter",
+      "linha": 39
+    },
+    {
+      "caso": "4523536_feature_envy",
+      "arquivo": "/utils/src/main/java/org/apache/felix/utils/json/JSONWriter.java",
+      "classe": "JSONWriter",
+      "membro": "object",
+      "linha": 45
+    },
+    {
+      "caso": "4523536_feature_envy",
+      "arquivo": "/utils/src/main/java/org/apache/felix/utils/json/JSONWriter.java",
+      "classe": "JSONWriter",
+      "membro": "key",
+      "linha": 75
+    },
+    {
+      "caso": "4523536_feature_envy",
+      "arquivo": "/utils/src/main/java/org/apache/felix/utils/json/JSONWriter.java",
+      "classe": "JSONWriter",
+      "membro": "value",
+      "linha": 97
+    },
+    {
+      "caso": "4523536_feature_envy",
+      "arquivo": "/utils/src/main/java/org/apache/felix/utils/json/JSONWriter.java",
+      "classe": "JSONWriter",
+      "membro": "value",
+      "linha": 113
+    },
+    {
+      "caso": "4523536_feature_envy",
+      "arquivo": "/utils/src/main/java/org/apache/felix/utils/json/JSONWriter.java",
+      "classe": "JSONWriter",
+      "membro": "array",
+      "linha": 60
+    },
+    {
+      "caso": "4523536_feature_envy",
+      "arquivo": "/utils/src/main/java/org/apache/felix/utils/json/JSONWriter.java",
+      "classe": "JSONWriter",
+      "membro": "endArray",
+      "linha": 68
+    },
+    {
+      "caso": "4523536_feature_envy",
+      "arquivo": "/utils/src/main/java/org/apache/felix/utils/json/JSONWriter.java",
+      "classe": "JSONWriter",
+      "membro": "endObject",
+      "linha": 53
+    },
+    {
+      "caso": "7769131_feature_envy",
+      "arquivo": "/processing/src/main/java/org/apache/druid/segment/IndexableAdapter.java",
+      "classe": "IndexableAdapter",
+      "membro": "getNumRows",
+      "linha": 38
+    },
+    {
+      "caso": "7769131_feature_envy",
+      "arquivo": "/processing/src/main/java/org/apache/druid/segment/IndexableAdapter.java",
+      "classe": "IndexableAdapter",
+      "membro": "getDimensionNames",
+      "linha": 40
+    },
+    {
+      "caso": "7769131_feature_envy",
+      "arquivo": "/processing/src/main/java/org/apache/druid/segment/IndexableAdapter.java",
+      "classe": "IndexableAdapter",
+      "membro": "getMetricNames",
+      "linha": 42
+    },
+    {
+      "caso": "7769131_feature_envy",
+      "arquivo": "/processing/src/main/java/org/apache/druid/segment/IndexableAdapter.java",
+      "classe": "IndexableAdapter",
+      "membro": "getRows",
+      "linha": 48
+    },
+    {
+      "caso": "7769131_feature_envy",
+      "arquivo": "/processing/src/main/java/org/apache/druid/segment/RowPointer.java",
+      "classe": "RowPointer",
+      "membro": "getRowNum",
+      "linha": 55
+    },
+    {
+      "caso": "7769131_feature_envy",
+      "arquivo": "/processing/src/main/java/org/apache/druid/segment/SegmentValidationException.java",
+      "classe": "SegmentValidationException",
+      "membro": "SegmentValidationException",
+      "linha": 29
+    },
+    {
+      "caso": "7769131_feature_envy",
+      "arquivo": "/processing/src/main/java/org/apache/druid/segment/SegmentValidationException.java",
+      "classe": "SegmentValidationException",
+      "membro": "SegmentValidationException",
+      "linha": 34
+    },
+    {
+      "caso": "5250124_feature_envy",
+      "arquivo": "/core/src/main/java/org/apache/oozie/executor/jpa/SLARegistrationQueryExecutor.java",
+      "classe": "SLARegistrationQueryExecutor",
+      "membro": "getInstance",
+      "linha": 55
+    },
+    {
+      "caso": "5250124_feature_envy",
+      "arquivo": "/core/src/main/java/org/apache/oozie/executor/jpa/SLARegistrationQueryExecutor.java",
+      "classe": "SLARegistrationQueryExecutor",
+      "membro": "get",
+      "linha": 133
+    },
+    {
+      "caso": "5250124_feature_envy",
+      "arquivo": "/core/src/main/java/org/apache/oozie/executor/jpa/SLARegistrationQueryExecutor.java",
+      "classe": "SLARegQuery",
+      "membro": "GET_SLA_EXPECTED_VALUE_CONFIG",
+      "linha": 44
+    },
+    {
+      "caso": "5250124_feature_envy",
+      "arquivo": "/core/src/main/java/org/apache/oozie/sla/SLACalcStatus.java",
+      "classe": "SLACalcStatus",
+      "membro": "getId",
+      "linha": 117
+    },
+    {
+      "caso": "5250124_feature_envy",
+      "arquivo": "/core/src/main/java/org/apache/oozie/sla/SLACalcStatus.java",
+      "classe": "SLACalcStatus",
+      "membro": "getSLARegistrationBean",
+      "linha": 102
+    },
+    {
+      "caso": "5250124_feature_envy",
+      "arquivo": "/core/src/main/java/org/apache/oozie/sla/SLARegistrationBean.java",
+      "classe": "SLARegistrationBean",
+      "membro": "getExpectedDuration",
+      "linha": 240
+    },
+    {
+      "caso": "5250124_feature_envy",
+      "arquivo": "/core/src/main/java/org/apache/oozie/sla/SLARegistrationBean.java",
+      "classe": "SLARegistrationBean",
+      "membro": "setExpectedDuration",
+      "linha": 244
+    },
+    {
+      "caso": "5250124_feature_envy",
+      "arquivo": "/core/src/main/java/org/apache/oozie/sla/SLARegistrationBean.java",
+      "classe": "SLARegistrationBean",
+      "membro": "getExpectedEnd",
+      "linha": 228
+    },
+    {
+      "caso": "5250124_feature_envy",
+      "arquivo": "/core/src/main/java/org/apache/oozie/sla/SLARegistrationBean.java",
+      "classe": "SLARegistrationBean",
+      "membro": "setExpectedEnd",
+      "linha": 236
+    },
+    {
+      "caso": "5250124_feature_envy",
+      "arquivo": "/core/src/main/java/org/apache/oozie/sla/SLARegistrationBean.java",
+      "classe": "SLARegistrationBean",
+      "membro": "getExpectedStart",
+      "linha": 216
+    },
+    {
+      "caso": "5250124_feature_envy",
+      "arquivo": "/core/src/main/java/org/apache/oozie/sla/SLARegistrationBean.java",
+      "classe": "SLARegistrationBean",
+      "membro": "setExpectedStart",
+      "linha": 224
+    },
+    {
+      "caso": "5250124_feature_envy",
+      "arquivo": "/core/src/main/java/org/apache/oozie/sla/SLARegistrationBean.java",
+      "classe": "SLARegistrationBean",
+      "membro": "getSLAConfigMap",
+      "linha": 308
+    },
+    {
+      "caso": "5250124_feature_envy",
+      "arquivo": "/core/src/main/java/org/apache/oozie/sla/SLARegistrationBean.java",
+      "classe": "SLARegistrationBean",
+      "membro": "addToSLAConfigMap",
+      "linha": 312
+    },
+    {
+      "caso": "5250124_feature_envy",
+      "arquivo": "/core/src/main/java/org/apache/oozie/sla/SLARegistrationBean.java",
+      "classe": "SLARegistrationBean",
+      "membro": "getNominalTime",
+      "linha": 204
+    },
+    {
+      "caso": "5250124_feature_envy",
+      "arquivo": "/core/src/main/java/org/apache/oozie/sla/SLARegistrationBean.java",
+      "classe": "SLARegistrationBean",
+      "membro": "setNominalTime",
+      "linha": 212
+    },
+    {
+      "caso": "5250124_feature_envy",
+      "arquivo": "/client/src/main/java/org/apache/oozie/client/OozieClient.java",
+      "classe": "OozieClient",
+      "membro": "SLA_DISABLE_ALERT",
+      "linha": 159
+    },
+    {
+      "caso": "6905182_feature_envy",
+      "arquivo": "/library/core/src/main/java/com/google/android/exoplayer2/util/XmlPullParserUtil.java",
+      "classe": "XmlPullParserUtil",
+      "membro": "getAttributeValue",
+      "linha": 97
+    },
+    {
+      "caso": "6905182_feature_envy",
+      "arquivo": "/library/core/src/main/java/com/google/android/exoplayer2/text/ttml/TtmlNode.java",
+      "classe": "TtmlNode",
+      "membro": "ATTR_ID",
+      "linha": 57
+    },
+    {
+      "caso": "6905182_feature_envy",
+      "arquivo": "/library/core/src/main/java/com/google/android/exoplayer2/text/ttml/TtmlNode.java",
+      "classe": "TtmlNode",
+      "membro": "ATTR_TTS_ORIGIN",
+      "linha": 58
+    },
+    {
+      "caso": "6905182_feature_envy",
+      "arquivo": "/library/core/src/main/java/com/google/android/exoplayer2/text/ttml/TtmlNode.java",
+      "classe": "TtmlNode",
+      "membro": "ATTR_TTS_EXTENT",
+      "linha": 59
+    },
+    {
+      "caso": "6905182_feature_envy",
+      "arquivo": "/library/core/src/main/java/com/google/android/exoplayer2/text/ttml/TtmlNode.java",
+      "classe": "TtmlNode",
+      "membro": "ATTR_TTS_DISPLAY_ALIGN",
+      "linha": 60
+    },
+    {
+      "caso": "6905182_feature_envy",
+      "arquivo": "/library/core/src/main/java/com/google/android/exoplayer2/text/Cue.java",
+      "classe": "Cue",
+      "membro": "ANCHOR_TYPE_START",
+      "linha": 54
+    },
+    {
+      "caso": "6905182_feature_envy",
+      "arquivo": "/library/core/src/main/java/com/google/android/exoplayer2/text/Cue.java",
+      "classe": "Cue",
+      "membro": "ANCHOR_TYPE_MIDDLE",
+      "linha": 59
+    },
+    {
+      "caso": "6905182_feature_envy",
+      "arquivo": "/library/core/src/main/java/com/google/android/exoplayer2/text/Cue.java",
+      "classe": "Cue",
+      "membro": "ANCHOR_TYPE_END",
+      "linha": 65
+    },
+    {
+      "caso": "6905182_feature_envy",
+      "arquivo": "/library/core/src/main/java/com/google/android/exoplayer2/text/Cue.java",
+      "classe": "Cue",
+      "membro": "LINE_TYPE_FRACTION",
+      "linha": 79
+    },
+    {
+      "caso": "6905182_feature_envy",
+      "arquivo": "/library/core/src/main/java/com/google/android/exoplayer2/text/Cue.java",
+      "classe": "Cue",
+      "membro": "TEXT_SIZE_TYPE_FRACTIONAL_IGNORE_PADDING",
+      "linha": 105
+    },
+    {
+      "caso": "6905182_feature_envy",
+      "arquivo": "/library/core/src/main/java/com/google/android/exoplayer2/util/Log.java",
+      "classe": "Log",
+      "membro": "w",
+      "linha": 115
+    },
+    {
+      "caso": "6905182_feature_envy",
+      "arquivo": "/library/core/src/main/java/com/google/android/exoplayer2/util/Util.java",
+      "classe": "Util",
+      "membro": "toLowerInvariant",
+      "linha": 498
+    },
+    {
+      "caso": "6905182_feature_envy",
+      "arquivo": "/library/core/src/main/java/com/google/android/exoplayer2/text/ttml/TtmlRegion.java",
+      "classe": "TtmlRegion",
+      "membro": "TtmlRegion",
+      "linha": 46
+    },
+    {
+      "caso": "4734605_feature_envy",
+      "arquivo": "/hoodie-client/src/main/java/com/uber/hoodie/table/HoodieTable.java",
+      "classe": "HoodieTable",
+      "membro": "getHoodieTable",
+      "linha": 71
+    },
+    {
+      "caso": "4734605_feature_envy",
+      "arquivo": "/hoodie-client/src/main/java/com/uber/hoodie/table/HoodieTable.java",
+      "classe": "HoodieTable",
+      "membro": "getActiveTimeline",
+      "linha": 204
+    },
+    {
+      "caso": "4734605_feature_envy",
+      "arquivo": "/hoodie-client/src/main/java/com/uber/hoodie/table/HoodieTable.java",
+      "classe": "HoodieTable",
+      "membro": "getMetaClient",
+      "linha": 102
+    },
+    {
+      "caso": "4734605_feature_envy",
+      "arquivo": "/hoodie-common/src/main/java/com/uber/hoodie/common/table/HoodieTableMetaClient.java",
+      "classe": "HoodieTableMetaClient",
+      "membro": "HoodieTableMetaClient",
+      "linha": 80
+    },
+    {
+      "caso": "4734605_feature_envy",
+      "arquivo": "/hoodie-common/src/main/java/com/uber/hoodie/common/table/HoodieTableMetaClient.java",
+      "classe": "HoodieTableMetaClient",
+      "membro": "getMetaPath",
+      "linha": 141
+    },
+    {
+      "caso": "4734605_feature_envy",
+      "arquivo": "/hoodie-client/src/main/java/com/uber/hoodie/config/HoodieWriteConfig.java",
+      "classe": "HoodieWriteConfig",
+      "membro": "getBasePath",
+      "linha": 86
+    },
+    {
+      "caso": "4734605_feature_envy",
+      "arquivo": "/hoodie-common/src/main/java/com/uber/hoodie/common/HoodieRollbackStat.java",
+      "classe": "HoodieRollbackStat",
+      "membro": "getSuccessDeleteFiles",
+      "linha": 54
+    },
+    {
+      "caso": "4734605_feature_envy",
+      "arquivo": "/hoodie-client/src/main/java/com/uber/hoodie/metrics/HoodieMetrics.java",
+      "classe": "HoodieMetrics",
+      "membro": "getDurationInMs",
+      "linha": 183
+    },
+    {
+      "caso": "4734605_feature_envy",
+      "arquivo": "/hoodie-client/src/main/java/com/uber/hoodie/metrics/HoodieMetrics.java",
+      "classe": "HoodieMetrics",
+      "membro": "updateRollbackMetrics",
+      "linha": 145
+    },
+    {
+      "caso": "4734605_feature_envy",
+      "arquivo": "/hoodie-common/src/main/java/com/uber/hoodie/common/util/AvroUtils.java",
+      "classe": "AvroUtils",
+      "membro": "convertRestoreMetadata",
+      "linha": 119
+    },
+    {
+      "caso": "4734605_feature_envy",
+      "arquivo": "/hoodie-common/src/main/java/com/uber/hoodie/common/util/AvroUtils.java",
+      "classe": "AvroUtils",
+      "membro": "serializeRestoreMetadata",
+      "linha": 180
+    },
+    {
+      "caso": "4734605_feature_envy",
+      "arquivo": "/hoodie-common/src/main/java/com/uber/hoodie/common/table/timeline/HoodieActiveTimeline.java",
+      "classe": "HoodieActiveTimeline",
+      "membro": "saveAsComplete",
+      "linha": 209
+    },
+    {
+      "caso": "4734605_feature_envy",
+      "arquivo": "/hoodie-common/src/main/java/com/uber/hoodie/common/table/timeline/HoodieActiveTimeline.java",
+      "classe": "HoodieActiveTimeline",
+      "membro": "getCleanerTimeline",
+      "linha": 169
+    },
+    {
+      "caso": "4734605_feature_envy",
+      "arquivo": "/hoodie-common/src/main/java/com/uber/hoodie/common/table/timeline/HoodieActiveTimeline.java",
+      "classe": "HoodieActiveTimeline",
+      "membro": "getRestoreTimeline",
+      "linha": 193
+    },
+    {
+      "caso": "4734605_feature_envy",
+      "arquivo": "/hoodie-common/src/main/java/com/uber/hoodie/common/table/HoodieTimeline.java",
+      "classe": "HoodieTimeline",
+      "membro": "RESTORE_ACTION",
+      "linha": 51
+    },
+    {
+      "caso": "4734605_feature_envy",
+      "arquivo": "/hoodie-common/src/main/java/com/uber/hoodie/common/table/HoodieTimeline.java",
+      "classe": "HoodieTimeline",
+      "membro": "empty",
+      "linha": 124
+    },
+    {
+      "caso": "4734605_feature_envy",
+      "arquivo": "/hoodie-common/src/main/java/com/uber/hoodie/common/table/HoodieTimeline.java",
+      "classe": "HoodieTimeline",
+      "membro": "getInstants",
+      "linha": 165
+    },
+    {
+      "caso": "4734605_feature_envy",
+      "arquivo": "/hoodie-common/src/main/java/com/uber/hoodie/common/util/FSUtils.java",
+      "classe": "FSUtils",
+      "membro": "deleteOlderRollbackMetaFiles",
+      "linha": 387
+    },
+    {
+      "caso": "4734605_feature_envy",
+      "arquivo": "/hoodie-common/src/main/java/com/uber/hoodie/common/table/timeline/HoodieInstant.java",
+      "classe": "HoodieInstant",
+      "membro": "HoodieInstant",
+      "linha": 74
+    },
+    {
+      "caso": "3961246_long_method",
+      "arquivo": "/graphdb/janus/src/main/java/org/apache/atlas/repository/graphdb/janus/migration/JsonNodeProcessManager.java",
+      "classe": "Consumer",
+      "membro": "Consumer",
+      "linha": 49
+    },
+    {
+      "caso": "3961246_long_method",
+      "arquivo": "/graphdb/janus/src/main/java/org/apache/atlas/repository/graphdb/janus/migration/JsonNodeProcessManager.java",
+      "classe": "ResumingConsumer",
+      "membro": "ResumingConsumer",
+      "linha": 170
+    },
+    {
+      "caso": "4933953_long_method",
+      "arquivo": "/jspwiki-main/src/main/java/org/apache/wiki/WikiPage.java",
+      "classe": "WikiPage",
+      "membro": "WikiPage",
+      "linha": 79
+    },
+    {
+      "caso": "4933953_long_method",
+      "arquivo": "/jspwiki-main/src/main/java/org/apache/wiki/WikiPage.java",
+      "classe": "WikiPage",
+      "membro": "setVersion",
+      "linha": 174
+    },
+    {
+      "caso": "4933953_long_method",
+      "arquivo": "/jspwiki-main/src/main/java/org/apache/wiki/WikiPage.java",
+      "classe": "WikiPage",
+      "membro": "setLastModified",
+      "linha": 163
+    },
+    {
+      "caso": "4933953_long_method",
+      "arquivo": "/jspwiki-main/src/main/java/org/apache/wiki/WikiPage.java",
+      "classe": "WikiPage",
+      "membro": "setAuthor",
+      "linha": 242
+    },
+    {
+      "caso": "4933953_long_method",
+      "arquivo": "/jspwiki-main/src/main/java/org/apache/wiki/WikiPage.java",
+      "classe": "WikiPage",
+      "membro": "setAttribute",
+      "linha": 118
+    },
+    {
+      "caso": "4933953_long_method",
+      "arquivo": "/jspwiki-main/src/main/java/org/apache/wiki/WikiPage.java",
+      "classe": "WikiPage",
+      "membro": "AUTHOR",
+      "linha": 63
+    },
+    {
+      "caso": "4933953_long_method",
+      "arquivo": "/jspwiki-main/src/main/java/org/apache/wiki/WikiPage.java",
+      "classe": "WikiPage",
+      "membro": "CHANGENOTE",
+      "linha": 66
+    },
+    {
+      "caso": "4933953_long_method",
+      "arquivo": "/jspwiki-main/src/main/java/org/apache/wiki/WikiProvider.java",
+      "classe": "WikiProvider",
+      "membro": "LATEST_VERSION",
+      "linha": 38
+    },
+    {
+      "caso": "7905552_long_method",
+      "arquivo": "/src/com/facebook/buck/core/cell/Cell.java",
+      "classe": "Cell",
+      "membro": "getFilesystem",
+      "linha": 45
+    },
+    {
+      "caso": "7905552_long_method",
+      "arquivo": "/src/com/facebook/buck/core/cell/Cell.java",
+      "classe": "Cell",
+      "membro": "getBuckConfig",
+      "linha": 54
+    },
+    {
+      "caso": "7905552_long_method",
+      "arquivo": "/src/com/facebook/buck/parser/DefaultProjectBuildFileParserFactory.java",
+      "classe": "DefaultProjectBuildFileParserFactory",
+      "membro": "DefaultProjectBuildFileParserFactory",
+      "linha": 116
+    },
+    {
+      "caso": "7905552_long_method",
+      "arquivo": "/src/com/facebook/buck/parser/DefaultProjectBuildFileParserFactory.java",
+      "classe": "DefaultProjectBuildFileParserFactory",
+      "membro": "createBuildFileParser",
+      "linha": 138
+    },
+    {
+      "caso": "7905552_long_method",
+      "arquivo": "/src/com/facebook/buck/rules/coercer/DefaultTypeCoercerFactory.java",
+      "classe": "DefaultTypeCoercerFactory",
+      "membro": "DefaultTypeCoercerFactory",
+      "linha": 94
+    },
+    {
+      "caso": "7905552_long_method",
+      "arquivo": "/src/com/facebook/buck/parser/ParserPythonInterpreterProvider.java",
+      "classe": "ParserPythonInterpreterProvider",
+      "membro": "ParserPythonInterpreterProvider",
+      "linha": 38
+    },
+    {
+      "caso": "7905552_long_method",
+      "arquivo": "/src/com/facebook/buck/io/filesystem/ProjectFilesystem.java",
+      "classe": "ProjectFilesystem",
+      "membro": "getRootPath",
+      "linha": 55
+    },
+    {
+      "caso": "7905552_long_method",
+      "arquivo": "/src/com/facebook/buck/parser/api/ProjectBuildFileParser.java",
+      "classe": "ProjectBuildFileParser",
+      "membro": "getBuildFileManifest",
+      "linha": 35
+    },
+    {
+      "caso": "7905552_long_method",
+      "arquivo": "/src/com/facebook/buck/util/Console.java",
+      "classe": "Console",
+      "membro": "getStdOut",
+      "linha": 58
+    },
+    {
+      "caso": "7905552_long_method",
+      "arquivo": "/src/com/facebook/buck/event/FlushConsoleEvent.java",
+      "classe": "FlushConsoleEvent",
+      "membro": "FlushConsoleEvent",
+      "linha": 28
+    },
+    {
+      "caso": "7905552_long_method",
+      "arquivo": "/src/com/facebook/buck/util/ExitCode.java",
+      "classe": "ExitCode",
+      "membro": "SUCCESS",
+      "linha": 41
+    },
+    {
+      "caso": "4336814_long_method",
+      "arquivo": "/jdbm-partition/src/main/java/org/apache/directory/server/core/partition/impl/btree/jdbm/DupsContainer.java",
+      "classe": "DupsContainer",
+      "membro": "isArrayTree",
+      "linha": 61
+    },
+    {
+      "caso": "4336814_long_method",
+      "arquivo": "/jdbm-partition/src/main/java/org/apache/directory/server/core/partition/impl/btree/jdbm/DupsContainer.java",
+      "classe": "DupsContainer",
+      "membro": "getArrayTree",
+      "linha": 67
+    },
+    {
+      "caso": "4336814_long_method",
+      "arquivo": "/jdbm-partition/src/main/java/org/apache/directory/server/core/partition/impl/btree/jdbm/DupsContainer.java",
+      "classe": "DupsContainer",
+      "membro": "getBTreeRedirect",
+      "linha": 78
+    },
+    {
+      "caso": "4336814_long_method",
+      "arquivo": "/jdbm-partition/src/main/java/org/apache/directory/server/core/partition/impl/btree/jdbm/JdbmTable.java",
+      "classe": "JdbmTable",
+      "membro": "getBTree",
+      "linha": 983
+    },
+    {
+      "caso": "4336814_long_method",
+      "arquivo": "/core-avl/src/main/java/org/apache/directory/server/core/avltree/ArrayTreeCursor.java",
+      "classe": "ArrayTreeCursor",
+      "membro": "ArrayTreeCursor",
+      "linha": 61
+    },
+    {
+      "caso": "4336814_long_method",
+      "arquivo": "/jdbm-partition/src/main/java/org/apache/directory/server/core/partition/impl/btree/jdbm/KeyBTreeCursor.java",
+      "classe": "KeyBTreeCursor",
+      "membro": "KeyBTreeCursor",
+      "linha": 66
+    },
+    {
+      "caso": "8919445_long_method",
+      "arquivo": "/standalone-metastore/metastore-common/src/gen/thrift/gen-javabean/org/apache/hadoop/hive/metastore/api/ThriftHiveMetastore.java",
+      "classe": "alter_table_with_cascade_result",
+      "membro": "o1",
+      "linha": 84580
+    },
+    {
+      "caso": "8919445_long_method",
+      "arquivo": "/standalone-metastore/metastore-common/src/gen/thrift/gen-javabean/org/apache/hadoop/hive/metastore/api/ThriftHiveMetastore.java",
+      "classe": "alter_table_with_cascade_result",
+      "membro": "o2",
+      "linha": 84581
+    },
+    {
+      "caso": "8919445_long_method",
+      "arquivo": "/standalone-metastore/metastore-common/src/gen/thrift/gen-javabean/org/apache/hadoop/hive/metastore/api/ThriftHiveMetastore.java",
+      "classe": "alter_table_with_cascade_result",
+      "membro": "setO1IsSet",
+      "linha": 84707
+    },
+    {
+      "caso": "8919445_long_method",
+      "arquivo": "/standalone-metastore/metastore-common/src/gen/thrift/gen-javabean/org/apache/hadoop/hive/metastore/api/ThriftHiveMetastore.java",
+      "classe": "alter_table_with_cascade_result",
+      "membro": "setO2IsSet",
+      "linha": 84730
+    },
+    {
+      "caso": "8919445_long_method",
+      "arquivo": "/standalone-metastore/metastore-common/src/gen/thrift/gen-javabean/org/apache/hadoop/hive/metastore/api/ThriftHiveMetastore.java",
+      "classe": "alter_table_with_cascade_result",
+      "membro": "validate",
+      "linha": 84902
+    },
+    {
+      "caso": "8919445_long_method",
+      "arquivo": "/standalone-metastore/metastore-common/src/gen/thrift/gen-javabean/org/apache/hadoop/hive/metastore/api/InvalidOperationException.java",
+      "classe": "InvalidOperationException",
+      "membro": "InvalidOperationException",
+      "linha": 119
+    },
+    {
+      "caso": "8919445_long_method",
+      "arquivo": "/standalone-metastore/metastore-common/src/gen/thrift/gen-javabean/org/apache/hadoop/hive/metastore/api/InvalidOperationException.java",
+      "classe": "InvalidOperationException",
+      "membro": "read",
+      "linha": 267
+    },
+    {
+      "caso": "8919445_long_method",
+      "arquivo": "/standalone-metastore/metastore-common/src/gen/thrift/gen-javabean/org/apache/hadoop/hive/metastore/api/MetaException.java",
+      "classe": "MetaException",
+      "membro": "MetaException",
+      "linha": 119
+    },
+    {
+      "caso": "8919445_long_method",
+      "arquivo": "/standalone-metastore/metastore-common/src/gen/thrift/gen-javabean/org/apache/hadoop/hive/metastore/api/MetaException.java",
+      "classe": "MetaException",
+      "membro": "read",
+      "linha": 267
+    },
+    {
+      "caso": "5328888_long_method",
+      "arquivo": "/nifi-api/src/main/java/org/apache/nifi/components/PropertyValue.java",
+      "classe": "PropertyValue",
+      "membro": "asBoolean",
+      "linha": 60
+    },
+    {
+      "caso": "5328888_long_method",
+      "arquivo": "/nifi-api/src/main/java/org/apache/nifi/components/PropertyDescriptor.java",
+      "classe": "PropertyDescriptor",
+      "membro": "getDisplayName",
+      "linha": 456
+    },
+    {
+      "caso": "5328888_long_method",
+      "arquivo": "/nifi-nar-bundles/nifi-aws-bundle/nifi-aws-processors/src/main/java/org/apache/nifi/processors/aws/credentials/provider/factory/CredentialsStrategy.java",
+      "classe": "CredentialsStrategy",
+      "membro": "getName",
+      "linha": 40
+    },
+    {
+      "caso": "5328888_long_method",
+      "arquivo": "/nifi-api/src/main/java/org/apache/nifi/components/ValidationResult.java",
+      "classe": "Builder",
+      "membro": "subject",
+      "linha": 161
+    },
+    {
+      "caso": "5328888_long_method",
+      "arquivo": "/nifi-api/src/main/java/org/apache/nifi/components/ValidationResult.java",
+      "classe": "Builder",
+      "membro": "valid",
+      "linha": 124
+    },
+    {
+      "caso": "5328888_long_method",
+      "arquivo": "/nifi-api/src/main/java/org/apache/nifi/components/ValidationResult.java",
+      "classe": "Builder",
+      "membro": "explanation",
+      "linha": 148
+    },
+    {
+      "caso": "5328888_long_method",
+      "arquivo": "/nifi-api/src/main/java/org/apache/nifi/components/ValidationResult.java",
+      "classe": "Builder",
+      "membro": "build",
+      "linha": 168
+    },
+    {
+      "caso": "4336814_long_method",
+      "arquivo": "/xdbm-partition/src/main/java/org/apache/directory/server/xdbm/AbstractTable.java",
+      "classe": "AbstractTable",
+      "membro": "getKeyComparator",
+      "linha": 96
+    },
+    {
+      "caso": "4336814_long_method",
+      "arquivo": "/xdbm-partition/src/main/java/org/apache/directory/server/xdbm/AbstractTable.java",
+      "classe": "AbstractTable",
+      "membro": "getValueComparator",
+      "linha": 105
+    },
+    {
+      "caso": "4933953_long_method",
+      "arquivo": "/jspwiki-main/src/main/java/org/apache/wiki/providers/AbstractFileProvider.java",
+      "classe": "AbstractFileProvider",
+      "membro": "m_engine",
+      "linha": 76
+    },
+    {
+      "caso": "4933953_long_method",
+      "arquivo": "/jspwiki-main/src/main/java/org/apache/wiki/providers/AbstractFileProvider.java",
+      "classe": "AbstractFileProvider",
+      "membro": "FILE_EXT",
+      "linha": 111
+    },
+    {
+      "caso": "4933953_long_method",
+      "arquivo": "/jspwiki-main/src/main/java/org/apache/wiki/providers/AbstractFileProvider.java",
+      "classe": "AbstractFileProvider",
+      "membro": "getPageInfo",
+      "linha": 446
+    },
+    {
+      "caso": "5328888_long_method",
+      "arquivo": "/nifi-api/src/main/java/org/apache/nifi/context/PropertyContext.java",
+      "classe": "PropertyContext",
+      "membro": "getProperty",
+      "linha": 36
+    },
+    {
+      "caso": "7769131_feature_envy",
+      "arquivo": "/processing/src/main/java/org/apache/druid/segment/TimeAndDimsIterator.java",
+      "classe": "TimeAndDimsIterator",
+      "membro": "moveToNext",
+      "linha": 45
+    },
+    {
+      "caso": "7769131_feature_envy",
+      "arquivo": "/processing/src/main/java/org/apache/druid/segment/RowIterator.java",
+      "classe": "RowIterator",
+      "membro": "getPointer",
+      "linha": 66
+    },
+    {
+      "caso": "7905552_long_method",
+      "arquivo": "/src/com/facebook/buck/cli/AbstractCommandRunnerParams.java",
+      "classe": "AbstractCommandRunnerParams",
+      "membro": "getExecutableFinder",
+      "linha": 173
+    },
+    {
+      "caso": "7905552_long_method",
+      "arquivo": "/src/com/facebook/buck/cli/AbstractCommandRunnerParams.java",
+      "classe": "AbstractCommandRunnerParams",
+      "membro": "getManifestServiceSupplier",
+      "linha": 188
+    },
+    {
+      "caso": "7905552_long_method",
+      "arquivo": "/src/com/facebook/buck/cli/AbstractCommandRunnerParams.java",
+      "classe": "AbstractCommandRunnerParams",
+      "membro": "getBuckEventBus",
+      "linha": 107
+    },
+    {
+      "caso": "7905552_long_method",
+      "arquivo": "/src/com/facebook/buck/cli/AbstractCommandRunnerParams.java",
+      "classe": "AbstractCommandRunnerParams",
+      "membro": "getConsole",
+      "linha": 74
+    },
+    {
+      "caso": "7905552_long_method",
+      "arquivo": "/src/com/facebook/buck/cli/AbstractCommandRunnerParams.java",
+      "classe": "AbstractCommandRunnerParams",
+      "membro": "getCell",
+      "linha": 80
+    },
+    {
+      "caso": "7905552_long_method",
+      "arquivo": "/src/com/facebook/buck/cli/AbstractCommandRunnerParams.java",
+      "classe": "AbstractCommandRunnerParams",
+      "membro": "getKnownRuleTypesProvider",
+      "linha": 152
+    },
+    {
+      "caso": "7905552_long_method",
+      "arquivo": "/src/com/facebook/buck/event/EventDispatcher.java",
+      "classe": "EventDispatcher",
+      "membro": "post",
+      "linha": 21
+    },
+    {
+      "caso": "7905552_long_method",
+      "arquivo": "/src/com/facebook/buck/cli/AbstractCommandRunnerParams.java",
+      "classe": "AbstractCommandRunnerParams",
+      "membro": "getWatchman",
+      "linha": 83
+    },
+    {
+      "caso": "7905552_long_method",
+      "arquivo": "/src/com/facebook/buck/cli/AbstractCommandRunnerParams.java",
+      "classe": "AbstractCommandRunnerParams",
+      "membro": "getFileHashCache",
+      "linha": 137
+    },
+    {
+      "caso": "7905552_long_method",
+      "arquivo": "/src/com/facebook/buck/parser/api/AbstractBuildFileManifest.java",
+      "classe": "AbstractBuildFileManifest",
+      "membro": "getTargets",
+      "linha": 36
+    }
+  ]
+}

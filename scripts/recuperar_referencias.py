@@ -171,10 +171,7 @@ def salvar_referencia(
         ).encode("utf-8")
     ).hexdigest()[:16]
 
-    nome_base = (
-        f"{nome_classe}__{nome_membro}"
-        f"__{identificador}"
-    )
+    nome_base = f"ref_{identificador}"
 
     nome_base = re.sub(
         r"[^\w.-]",

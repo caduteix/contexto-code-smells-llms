@@ -59,3 +59,20 @@ da execução das consultas experimentais.
 
 As decisões de inclusão e exclusão não poderão
 ser fundamentadas nas respostas produzidas pelas LLMs.
+
+## Limite operacional de entrada
+
+Será adotado um limite máximo de 100.000 caracteres
+por prompt experimental completo, aplicado igualmente
+a todos os modelos e condições.
+
+O limite busca garantir a viabilidade operacional
+da coleta e deverá ser validado antes do experimento
+principal.
+
+Casos que excederem esse limite serão substituídos
+pelo próximo candidato elegível do mesmo estrato,
+respeitando a ordem original do sorteio.
+
+Não será realizado truncamento do código-fonte
+para adequação ao limite.
