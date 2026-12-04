@@ -1,0 +1,175 @@
+{
+    "referencias":  [
+                        {
+                            "caso":  "9023034_feature_envy",
+                            "arquivo":  "solr/core/src/java/org/apache/solr/request/SolrQueryRequest.java",
+                            "classe":  "SolrQueryRequest",
+                            "membro":  "getCore"
+                        },
+                        {
+                            "caso":  "9023034_feature_envy",
+                            "arquivo":  "solr/core/src/java/org/apache/solr/request/SolrQueryRequest.java",
+                            "classe":  "SolrQueryRequest",
+                            "membro":  "getParams"
+                        },
+                        {
+                            "caso":  "9023034_feature_envy",
+                            "arquivo":  "solr/core/src/java/org/apache/solr/core/SolrCore.java",
+                            "classe":  "SolrCore",
+                            "membro":  "getCoreContainer"
+                        },
+                        {
+                            "caso":  "9023034_feature_envy",
+                            "arquivo":  "solr/core/src/java/org/apache/solr/core/CoreContainer.java",
+                            "classe":  "CoreContainer",
+                            "membro":  "isZooKeeperAware"
+                        },
+                        {
+                            "caso":  "9023034_feature_envy",
+                            "arquivo":  "solr/core/src/java/org/apache/solr/core/CoreContainer.java",
+                            "classe":  "CoreContainer",
+                            "membro":  "getZkController"
+                        },
+                        {
+                            "caso":  "9023034_feature_envy",
+                            "arquivo":  "solr/core/src/java/org/apache/solr/handler/component/ShardHandlerFactory.java",
+                            "classe":  "ShardHandlerFactory",
+                            "membro":  "getShardHandler"
+                        },
+                        {
+                            "caso":  "9023034_feature_envy",
+                            "arquivo":  "solr/core/src/java/org/apache/solr/handler/component/ShardHandler.java",
+                            "classe":  "ShardHandler",
+                            "membro":  "prepDistributed"
+                        },
+                        {
+                            "caso":  "9023034_feature_envy",
+                            "arquivo":  "solr/core/src/java/org/apache/solr/cloud/ZkController.java",
+                            "classe":  "ZkController",
+                            "membro":  "getZkClient"
+                        },
+                        {
+                            "caso":  "9023034_feature_envy",
+                            "arquivo":  "solr/solrj/src/java/org/apache/solr/common/cloud/SolrZkClient.java",
+                            "classe":  "SolrZkClient",
+                            "membro":  "getConnectionManager"
+                        },
+                        {
+                            "caso":  "9023034_feature_envy",
+                            "arquivo":  "solr/solrj/src/java/org/apache/solr/common/cloud/ConnectionManager.java",
+                            "classe":  "ConnectionManager",
+                            "membro":  "isLikelyExpired"
+                        },
+                        {
+                            "caso":  "9023034_feature_envy",
+                            "arquivo":  "solr/core/src/java/org/apache/solr/response/SolrQueryResponse.java",
+                            "classe":  "SolrQueryResponse",
+                            "membro":  "getResponseHeader"
+                        },
+                        {
+                            "caso":  "9023034_feature_envy",
+                            "arquivo":  "solr/solrj/src/java/org/apache/solr/common/params/SolrParams.java",
+                            "classe":  "SolrParams",
+                            "membro":  "getBool",
+                            "linha":  185
+                        },
+                        {
+                            "caso":  "9023034_feature_envy",
+                            "arquivo":  "solr/solrj/src/java/org/apache/solr/common/params/SolrParams.java",
+                            "classe":  "SolrParams",
+                            "membro":  "get",
+                            "linha":  53
+                        },
+                        {
+                            "caso":  "9023034_feature_envy",
+                            "arquivo":  "solr/solrj/src/java/org/apache/solr/common/util/NamedList.java",
+                            "classe":  "NamedList",
+                            "membro":  "add"
+                        },
+                        {
+                            "caso":  "9023034_feature_envy",
+                            "arquivo":  "solr/core/src/java/org/apache/solr/handler/component/ResponseBuilder.java",
+                            "classe":  "ResponseBuilder",
+                            "membro":  "isDistrib"
+                        },
+                        {
+                            "caso":  "9023034_feature_envy",
+                            "arquivo":  "solr/core/src/java/org/apache/solr/handler/component/ResponseBuilder.java",
+                            "classe":  "ResponseBuilder",
+                            "membro":  "rsp"
+                        },
+                        {
+                            "caso":  "9023034_feature_envy",
+                            "arquivo":  "solr/solrj/src/java/org/apache/solr/common/params/CommonParams.java",
+                            "classe":  "CommonParams",
+                            "membro":  "DISTRIB"
+                        },
+                        {
+                            "caso":  "9023034_feature_envy",
+                            "arquivo":  "solr/solrj/src/java/org/apache/solr/common/params/ShardParams.java",
+                            "classe":  "ShardParams",
+                            "membro":  "SHARDS"
+                        },
+                        {
+                            "caso":  "9023034_feature_envy",
+                            "arquivo":  "solr/solrj/src/java/org/apache/solr/common/params/ShardParams.java",
+                            "classe":  "ShardParams",
+                            "membro":  "SHARDS_TOLERANT"
+                        },
+                        {
+                            "caso":  "9023034_feature_envy",
+                            "arquivo":  "solr/solrj/src/java/org/apache/solr/common/params/ShardParams.java",
+                            "classe":  "ShardParams",
+                            "membro":  "REQUIRE_ZK_CONNECTED"
+                        },
+                        {
+                            "caso":  "9023034_feature_envy",
+                            "arquivo":  "solr/solrj/src/java/org/apache/solr/common/SolrException.java",
+                            "classe":  "ErrorCode",
+                            "membro":  "SERVER_ERROR",
+                            "linha":  51
+                        },
+                        {
+                            "caso":  "9023034_feature_envy",
+                            "arquivo":  "solr/solrj/src/java/org/apache/solr/common/SolrException.java",
+                            "classe":  "SolrException",
+                            "membro":  "SolrException",
+                            "linha":  69
+                        },
+                        {
+                            "caso":  "5444150_long_method",
+                            "arquivo":  "pluto-container-api/src/main/java/org/apache/pluto/container/PortletResourceResponseContext.java",
+                            "classe":  "PortletResourceResponseContext",
+                            "membro":  "setLocale",
+                            "linha":  27
+                        },
+                        {
+                            "caso":  "5444150_long_method",
+                            "arquivo":  "pluto-container/src/main/java/org/apache/pluto/container/impl/PortletResponseImpl.java",
+                            "classe":  "PortletResponseImpl",
+                            "membro":  "getPortletWindow",
+                            "linha":  60
+                        },
+                        {
+                            "caso":  "5444150_long_method",
+                            "arquivo":  "pluto-container-api/src/main/java/org/apache/pluto/container/PortletWindow.java",
+                            "classe":  "PortletWindow",
+                            "membro":  "getPortletDefinition",
+                            "linha":  60
+                        },
+                        {
+                            "caso":  "5444150_long_method",
+                            "arquivo":  "pluto-container-api/src/main/java/org/apache/pluto/container/om/portlet/PortletDefinition.java",
+                            "classe":  "PortletDefinition",
+                            "membro":  "getApplication",
+                            "linha":  29
+                        },
+                        {
+                            "caso":  "5444150_long_method",
+                            "arquivo":  "pluto-container-api/src/main/java/org/apache/pluto/container/om/portlet/PortletApplicationDefinition.java",
+                            "classe":  "PortletApplicationDefinition",
+                            "membro":  "getLocaleEncodingMappings",
+                            "linha":  110
+                        }
+                    ]
+}
