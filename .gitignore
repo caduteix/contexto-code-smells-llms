@@ -14,13 +14,20 @@ __pycache__/
 .vscode/
 
 # Dataset original
-dados/brutos/*
-!dados/brutos/.gitkeep
+/dados/brutos/*
+!/dados/brutos/.gitkeep
 
 # Dados processados
-dados/processados/*
-!dados/processados/.gitkeep
+/dados/processados/*
+!/dados/processados/.gitkeep
 
 # Código recuperado de terceiros
-dados/codigo/*
-!dados/codigo/.gitkeep
+/dados/codigo/*
+!/dados/codigo/.gitkeep
+
+# Prompts experimentais gerados
+/prompts/piloto/*
+!/prompts/piloto/.gitkeep
+
+/prompts/principal/*
+!/prompts/principal/.gitkeep

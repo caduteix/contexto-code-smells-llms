@@ -1,0 +1,32 @@
+Você deverá realizar uma análise estática de código-fonte Java para identificar a presença ou ausência de um code smell específico.
+
+Code smell investigado: $code_smell
+
+Definição do code smell:
+$definicao_smell
+
+Método investigado:
+$assinatura_metodo
+
+Analise exclusivamente o método indicado, utilizando apenas as informações de código-fonte disponibilizadas abaixo.
+
+Não avalie outros métodos como objetos da classificação.
+
+Não utilize pesquisas externas, ferramentas adicionais ou informações provenientes de outras conversas.
+
+Determine se o code smell investigado está presente ou ausente no método indicado.
+
+Forneça uma justificativa objetiva, fundamentada nas características observáveis do código disponibilizado.
+
+Responda exclusivamente com um objeto JSON válido, seguindo esta estrutura:
+
+{
+    "present": true,
+    "justification": "Justificativa da classificação."
+}
+
+O campo "present" deverá receber true quando o code smell estiver presente e false quando estiver ausente.
+
+Código-fonte disponibilizado:
+
+$codigo
