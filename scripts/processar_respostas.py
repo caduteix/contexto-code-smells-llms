@@ -95,8 +95,22 @@ def processar(raiz, etapa):
         print(f'{formato}: {sum(r["formato"] == formato for r in saida)}')
     print(f'Arquivo: {destino.relative_to(raiz)}')
 
-
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--etapa', choices=['piloto', 'principal'], default='piloto')
-    processar(RAIZ, parser.parse_args().etapa)
+
+    parser.add_argument(
+        '--etapa',
+        choices=['piloto', 'principal'],
+        default='piloto'
+    )
+
+    parser.add_argument(
+        '--raiz',
+        type=Path,
+        default=RAIZ,
+        help='Diretorio raiz dos dados da coleta'
+    )
+
+    args = parser.parse_args()
+
+    processar(args.raiz.resolve(), args.etapa)

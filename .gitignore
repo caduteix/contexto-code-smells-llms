@@ -54,3 +54,7 @@ Thumbs.db
 # Arquivos temporários de revisão
 /revisao_pendencias_contexto.txt
 /scripts_contexto.txt
+
+# Consolidação das coletas experimentais
+/coletas_recebidas/
+/coleta_consolidada/
