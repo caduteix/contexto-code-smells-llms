@@ -367,23 +367,3 @@ A disponibilização dos artefatos deve respeitar as licenças dos dados e dos c
 ## Orientação
 
 Profa. Carla Ilane Moreira Bezerra.
-
-## Situação do projeto
-
-- [x] Preparação e consolidação do dataset
-- [x] Amostragem estratificada
-- [x] Recuperação dos métodos e contextos
-- [x] Geração dos prompts
-- [x] Desenvolvimento da interface de coleta
-- [x] Execução do experimento piloto
-- [x] Processamento das respostas do piloto
-- [x] Implementação da consolidação das coletas
-- [x] Implementação do cálculo das métricas
-- [x] Execução das métricas do piloto
-- [x] Testes integrados iniciais com dados sintéticos
-- [ ] Conclusão da coleta experimental principal
-- [ ] Consolidação das respostas principais
-- [ ] Processamento das respostas principais
-- [ ] Cálculo das métricas principais
-- [ ] Análise científica dos resultados
-- [ ] Finalização do artigo científico
