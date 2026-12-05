@@ -58,3 +58,8 @@ Thumbs.db
 # Consolidação das coletas experimentais
 /coletas_recebidas/
 /coleta_consolidada/
+
+# Artefatos intermediários da preparação experimental
+/dados/amostras/candidatas_referencias_principal.json
+/dados/amostras/referencias_principal_preliminar.json
+/dados/amostras/registro_coleta_principal_preliminar.csv

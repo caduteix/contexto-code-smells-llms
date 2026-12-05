@@ -1,0 +1,3080 @@
+[
+  {
+    "caso_id": "4691358_feature_envy",
+    "repository": "git@github.com:apache/hama.git",
+    "commit_hash": "734a4d7337cbd132623c7dcb84c300de428d13bf",
+    "path": "/core/src/main/java/org/apache/hama/bsp/LocalBSPRunner.java",
+    "code_name_mlcq": "org.apache.hama.bsp.LocalBSPRunner.LocalSyncClient#enterBarrier BSPJobID|TaskAttemptID|long",
+    "metodo": {
+      "nome": "enterBarrier",
+      "linha_inicial": 444,
+      "linha_final": 452
+    },
+    "classe": {
+      "nome": "LocalSyncClient",
+      "tipo": "class_declaration",
+      "linha_inicial": 426,
+      "linha_final": 534,
+      "sha256": "d04a74213e82351ea0ad835432e35363a1a3a5876839d394d1e2bf3ff5f70452"
+    },
+    "importacoes": [
+      "import java.io.DataInputStream;",
+      "import java.io.IOException;",
+      "import java.net.InetSocketAddress;",
+      "import java.util.concurrent.Callable;",
+      "import java.util.concurrent.ConcurrentHashMap;",
+      "import java.util.concurrent.CyclicBarrier;",
+      "import java.util.concurrent.ExecutorCompletionService;",
+      "import java.util.concurrent.Executors;",
+      "import java.util.concurrent.Future;",
+      "import java.util.concurrent.ThreadPoolExecutor;",
+      "import org.apache.commons.logging.Log;",
+      "import org.apache.commons.logging.LogFactory;",
+      "import org.apache.hadoop.conf.Configuration;",
+      "import org.apache.hadoop.fs.FileSystem;",
+      "import org.apache.hadoop.fs.Path;",
+      "import org.apache.hadoop.io.BytesWritable;",
+      "import org.apache.hadoop.io.Writable;",
+      "import org.apache.hadoop.util.ReflectionUtils;",
+      "import org.apache.hama.Constants;",
+      "import org.apache.hama.HamaConfiguration;",
+      "import org.apache.hama.bsp.BSPJobClient.RawSplit;",
+      "import org.apache.hama.bsp.BSPMaster.State;",
+      "import org.apache.hama.bsp.message.AbstractMessageManager;",
+      "import org.apache.hama.bsp.message.MessageManager;",
+      "import org.apache.hama.bsp.message.MessageManagerFactory;",
+      "import org.apache.hama.bsp.sync.BSPPeerSyncClient;",
+      "import org.apache.hama.bsp.sync.SyncClient;",
+      "import org.apache.hama.bsp.sync.SyncEvent;",
+      "import org.apache.hama.bsp.sync.SyncEventListener;",
+      "import org.apache.hama.bsp.sync.SyncException;",
+      "import org.apache.hama.bsp.sync.SyncServiceFactory;",
+      "import org.apache.hama.ipc.BSPPeerProtocol;",
+      "import org.apache.hama.ipc.JobSubmissionProtocol;"
+    ],
+    "chamadas_metodos": [
+      {
+        "metodo": "await",
+        "objeto": "barrier",
+        "expressao": "barrier.await()",
+        "linha": 448
+      },
+      {
+        "metodo": "toString",
+        "objeto": "e",
+        "expressao": "e.toString()",
+        "linha": 450
+      }
+    ],
+    "acessos_campos": [],
+    "criacoes_objetos": [
+      {
+        "tipo": "SyncException",
+        "expressao": "new SyncException(e.toString())",
+        "linha": 450
+      }
+    ],
+    "referencias_externas": {
+      "status": "pendente_resolucao",
+      "definicoes_recuperadas": []
+    },
+    "status": "classe_extraida_pendente_revisao"
+  },
+  {
+    "caso_id": "8132887_feature_envy",
+    "repository": "git@github.com:eclipse/xtext-core.git",
+    "commit_hash": "e04964e4c2a3e0338c0079bd8333688835e77c31",
+    "path": "/org.eclipse.xtext.tests/src-gen/org/eclipse/xtext/parser/datatyperules/datatypeRulesTestLanguage/util/DatatypeRulesTestLanguageSwitch.java",
+    "code_name_mlcq": "org.eclipse.xtext.parser.datatyperules.datatypeRulesTestLanguage.util.DatatypeRulesTestLanguageSwitch.DatatypeRulesTestLanguageSwitch",
+    "metodo": {
+      "nome": "DatatypeRulesTestLanguageSwitch",
+      "linha_inicial": 42,
+      "linha_final": 48
+    },
+    "classe": {
+      "nome": "DatatypeRulesTestLanguageSwitch",
+      "tipo": "class_declaration",
+      "linha_inicial": 26,
+      "linha_final": 143,
+      "sha256": "21a3ae72f15f5c899e14db1f34717ce09a76d0660b7626956db6c48eaf7582bd"
+    },
+    "importacoes": [
+      "import org.eclipse.emf.ecore.EObject;",
+      "import org.eclipse.emf.ecore.EPackage;",
+      "import org.eclipse.emf.ecore.util.Switch;",
+      "import org.eclipse.xtext.parser.datatyperules.datatypeRulesTestLanguage.*;"
+    ],
+    "chamadas_metodos": [],
+    "acessos_campos": [
+      {
+        "expressao": "DatatypeRulesTestLanguagePackage.eINSTANCE",
+        "linha": 46
+      }
+    ],
+    "criacoes_objetos": [],
+    "referencias_externas": {
+      "status": "pendente_resolucao",
+      "definicoes_recuperadas": []
+    },
+    "status": "classe_extraida_pendente_revisao"
+  },
+  {
+    "caso_id": "5752009_feature_envy",
+    "repository": "git@github.com:apache/tajo.git",
+    "commit_hash": "fb326195083959014c82c10187cb46de91ece33f",
+    "path": "/tajo-storage/tajo-storage-jdbc/src/main/java/org/apache/tajo/storage/jdbc/SQLBuilder.java",
+    "code_name_mlcq": "org.apache.tajo.storage.jdbc.SQLBuilder#visit SQLBuilderContext|LogicalNode|Stack<LogicalNode>",
+    "metodo": {
+      "nome": "visit",
+      "linha_inicial": 102,
+      "linha_final": 131
+    },
+    "classe": {
+      "nome": "SQLBuilder",
+      "tipo": "class_declaration",
+      "linha_inicial": 38,
+      "linha_final": 188,
+      "sha256": "e6a5d39170d9ff873c73bbfe5dba7d0a3432386157b28b82e5791d8794073fab"
+    },
+    "importacoes": [
+      "import com.google.common.base.Function;",
+      "import org.apache.tajo.catalog.Column;",
+      "import org.apache.tajo.exception.TajoRuntimeException;",
+      "import org.apache.tajo.exception.UnsupportedException;",
+      "import org.apache.tajo.plan.Target;",
+      "import org.apache.tajo.plan.expr.EvalNode;",
+      "import org.apache.tajo.plan.logical.*;",
+      "import org.apache.tajo.util.StringUtils;",
+      "import javax.annotation.Nullable;",
+      "import java.sql.DatabaseMetaData;",
+      "import java.util.List;",
+      "import java.util.Stack;"
+    ],
+    "chamadas_metodos": [
+      {
+        "metodo": "push",
+        "objeto": "stack",
+        "expressao": "stack.push(node)",
+        "linha": 103
+      },
+      {
+        "metodo": "getType",
+        "objeto": "node",
+        "expressao": "node.getType()",
+        "linha": 105
+      },
+      {
+        "metodo": "visitScan",
+        "objeto": "",
+        "expressao": "visitScan(context, (ScanNode) node, stack)",
+        "linha": 107
+      },
+      {
+        "metodo": "visitGroupBy",
+        "objeto": "",
+        "expressao": "visitGroupBy(context, (GroupbyNode) node, stack)",
+        "linha": 111
+      },
+      {
+        "metodo": "visitFilter",
+        "objeto": "",
+        "expressao": "visitFilter(context, (SelectionNode) node, stack)",
+        "linha": 115
+      },
+      {
+        "metodo": "visitProjection",
+        "objeto": "",
+        "expressao": "visitProjection(context, (ProjectionNode) node, stack)",
+        "linha": 119
+      },
+      {
+        "metodo": "visitDerivedSubquery",
+        "objeto": "",
+        "expressao": "visitDerivedSubquery(context, (TableSubQueryNode) node, stack)",
+        "linha": 123
+      },
+      {
+        "metodo": "name",
+        "objeto": "node.getType()",
+        "expressao": "node.getType().name()",
+        "linha": 127
+      },
+      {
+        "metodo": "getType",
+        "objeto": "node",
+        "expressao": "node.getType()",
+        "linha": 127
+      },
+      {
+        "metodo": "pop",
+        "objeto": "stack",
+        "expressao": "stack.pop()",
+        "linha": 130
+      }
+    ],
+    "acessos_campos": [],
+    "criacoes_objetos": [
+      {
+        "tipo": "TajoRuntimeException",
+        "expressao": "new TajoRuntimeException(new UnsupportedException(\"plan node '\" + node.getType().name() + \"'\"))",
+        "linha": 127
+      },
+      {
+        "tipo": "UnsupportedException",
+        "expressao": "new UnsupportedException(\"plan node '\" + node.getType().name() + \"'\")",
+        "linha": 127
+      }
+    ],
+    "referencias_externas": {
+      "status": "pendente_resolucao",
+      "definicoes_recuperadas": []
+    },
+    "status": "classe_extraida_pendente_revisao"
+  },
+  {
+    "caso_id": "7094260_feature_envy",
+    "repository": "git@github.com:google/j2objc.git",
+    "commit_hash": "471504a735b48d5d4ace51afa1542cc4790a921a",
+    "path": "/xalan/third_party/android/platform/external/apache-xml/src/main/java/org/apache/xml/utils/IntStack.java",
+    "code_name_mlcq": "org.apache.xml.utils.IntStack#peek int",
+    "metodo": {
+      "nome": "peek",
+      "linha_inicial": 138,
+      "linha_final": 147
+    },
+    "classe": {
+      "nome": "IntStack",
+      "tipo": "class_declaration",
+      "linha_inicial": 34,
+      "linha_final": 211,
+      "sha256": "a53405f8fec18016f5ea069abf60d5584f33f18f60d4c188395bd5db6bf18225"
+    },
+    "importacoes": [
+      "import java.util.EmptyStackException;"
+    ],
+    "chamadas_metodos": [],
+    "acessos_campos": [],
+    "criacoes_objetos": [
+      {
+        "tipo": "EmptyStackException",
+        "expressao": "new EmptyStackException()",
+        "linha": 145
+      }
+    ],
+    "referencias_externas": {
+      "status": "pendente_resolucao",
+      "definicoes_recuperadas": []
+    },
+    "status": "classe_extraida_pendente_revisao"
+  },
+  {
+    "caso_id": "4172212_feature_envy",
+    "repository": "git@github.com:apache/cayenne.git",
+    "commit_hash": "5be5235ed1c02589b6300e9729cf3c308c0173e8",
+    "path": "/cayenne-server/src/main/java/org/apache/cayenne/ashwood/WeightedAshwoodEntitySorter.java",
+    "code_name_mlcq": "org.apache.cayenne.ashwood.WeightedAshwoodEntitySorter.WeightedAshwoodEntitySorter",
+    "metodo": {
+      "nome": "WeightedAshwoodEntitySorter",
+      "linha_inicial": 42,
+      "linha_final": 46
+    },
+    "classe": {
+      "nome": "WeightedAshwoodEntitySorter",
+      "tipo": "class_declaration",
+      "linha_inicial": 35,
+      "linha_final": 119,
+      "sha256": "4c91194e8f1cffd379a6ac39ce4239c689ecb50abbafea915385d76c185af56f"
+    },
+    "importacoes": [
+      "import java.util.Collections;",
+      "import java.util.Comparator;",
+      "import java.util.HashMap;",
+      "import java.util.Map;",
+      "import org.apache.cayenne.map.DbEntity;",
+      "import org.apache.cayenne.map.ObjEntity;"
+    ],
+    "chamadas_metodos": [
+      {
+        "metodo": "emptyMap",
+        "objeto": "Collections",
+        "expressao": "Collections.emptyMap()",
+        "linha": 45
+      }
+    ],
+    "acessos_campos": [
+      {
+        "expressao": "this.weightedDbEntityComparator",
+        "linha": 43
+      },
+      {
+        "expressao": "this.weightedObjEntityComparator",
+        "linha": 44
+      },
+      {
+        "expressao": "this.entityWeights",
+        "linha": 45
+      }
+    ],
+    "criacoes_objetos": [
+      {
+        "tipo": "WeightedDbEntityComparator",
+        "expressao": "new WeightedDbEntityComparator()",
+        "linha": 43
+      },
+      {
+        "tipo": "WeightedObjEntityComparator",
+        "expressao": "new WeightedObjEntityComparator()",
+        "linha": 44
+      }
+    ],
+    "referencias_externas": {
+      "status": "pendente_resolucao",
+      "definicoes_recuperadas": []
+    },
+    "status": "classe_extraida_pendente_revisao"
+  },
+  {
+    "caso_id": "4523536_feature_envy",
+    "repository": "git@github.com:apache/felix.git",
+    "commit_hash": "a132994b250751d4ba3b115ee070ba397d9840ca",
+    "path": "/webconsole/src/main/java/org/apache/felix/webconsole/internal/core/ServicesServlet.java",
+    "code_name_mlcq": "org.apache.felix.webconsole.internal.core.ServicesServlet#writeJSON Writer|ServiceReference|boolean|Locale|String",
+    "metodo": {
+      "nome": "writeJSON",
+      "linha_inicial": 342,
+      "linha_final": 374
+    },
+    "classe": {
+      "nome": "ServicesServlet",
+      "tipo": "class_declaration",
+      "linha_inicial": 50,
+      "linha_final": 426,
+      "sha256": "a4ae32bb7c07bf6cf130b1a1fe025a4502ca12122c5a2894db12cd881fd32859"
+    },
+    "importacoes": [
+      "import java.io.IOException;",
+      "import java.io.PrintWriter;",
+      "import java.io.StringWriter;",
+      "import java.io.Writer;",
+      "import java.util.Locale;",
+      "import javax.servlet.ServletException;",
+      "import javax.servlet.http.HttpServletRequest;",
+      "import javax.servlet.http.HttpServletResponse;",
+      "import org.apache.felix.utils.json.JSONWriter;",
+      "import org.apache.felix.webconsole.DefaultVariableResolver;",
+      "import org.apache.felix.webconsole.SimpleWebConsolePlugin;",
+      "import org.apache.felix.webconsole.WebConsoleConstants;",
+      "import org.apache.felix.webconsole.WebConsoleUtil;",
+      "import org.apache.felix.webconsole.internal.OsgiManagerPlugin;",
+      "import org.apache.felix.webconsole.internal.Util;",
+      "import org.osgi.framework.Bundle;",
+      "import org.osgi.framework.BundleContext;",
+      "import org.osgi.framework.Constants;",
+      "import org.osgi.framework.InvalidSyntaxException;",
+      "import org.osgi.framework.ServiceReference;",
+      "import org.osgi.framework.ServiceRegistration;"
+    ],
+    "chamadas_metodos": [
+      {
+        "metodo": "getServices",
+        "objeto": "this",
+        "expressao": "this.getServices(filter)",
+        "linha": 345
+      },
+      {
+        "metodo": "getStatusLine",
+        "objeto": "",
+        "expressao": "getStatusLine( allServices )",
+        "linha": 346
+      },
+      {
+        "metodo": "object",
+        "objeto": "jw",
+        "expressao": "jw.object()",
+        "linha": 353
+      },
+      {
+        "metodo": "key",
+        "objeto": "jw",
+        "expressao": "jw.key( \"status\" )",
+        "linha": 355
+      },
+      {
+        "metodo": "value",
+        "objeto": "jw",
+        "expressao": "jw.value( statusLine )",
+        "linha": 356
+      },
+      {
+        "metodo": "key",
+        "objeto": "jw",
+        "expressao": "jw.key( \"serviceCount\" )",
+        "linha": 358
+      },
+      {
+        "metodo": "value",
+        "objeto": "jw",
+        "expressao": "jw.value( allServices.length )",
+        "linha": 359
+      },
+      {
+        "metodo": "key",
+        "objeto": "jw",
+        "expressao": "jw.key( \"data\" )",
+        "linha": 361
+      },
+      {
+        "metodo": "array",
+        "objeto": "jw",
+        "expressao": "jw.array()",
+        "linha": 363
+      },
+      {
+        "metodo": "serviceInfo",
+        "objeto": "",
+        "expressao": "serviceInfo( jw, services[i], fullDetails || service != null, locale )",
+        "linha": 367
+      },
+      {
+        "metodo": "endArray",
+        "objeto": "jw",
+        "expressao": "jw.endArray()",
+        "linha": 370
+      },
+      {
+        "metodo": "endObject",
+        "objeto": "jw",
+        "expressao": "jw.endObject()",
+        "linha": 372
+      }
+    ],
+    "acessos_campos": [
+      {
+        "expressao": "allServices.length",
+        "linha": 359
+      },
+      {
+        "expressao": "services.length",
+        "linha": 365
+      }
+    ],
+    "criacoes_objetos": [
+      {
+        "tipo": "JSONWriter",
+        "expressao": "new JSONWriter( pw )",
+        "linha": 351
+      }
+    ],
+    "referencias_externas": {
+      "status": "pendente_resolucao",
+      "definicoes_recuperadas": []
+    },
+    "status": "classe_extraida_pendente_revisao"
+  },
+  {
+    "caso_id": "7769131_feature_envy",
+    "repository": "git@github.com:apache/incubator-druid.git",
+    "commit_hash": "8ca7cb4886dcaeeaaea3a06aceb9e6d50eeecab5",
+    "path": "/processing/src/main/java/org/apache/druid/segment/IndexIO.java",
+    "code_name_mlcq": "org.apache.druid.segment.IndexIO#validateTwoSegments IndexableAdapter|IndexableAdapter",
+    "metodo": {
+      "nome": "validateTwoSegments",
+      "linha_inicial": 124,
+      "linha_final": 179
+    },
+    "classe": {
+      "nome": "IndexIO",
+      "tipo": "class_declaration",
+      "linha_inicial": 82,
+      "linha_final": 629,
+      "sha256": "b26885965aa101b3b3e4efed4e3983207671fe5d4950b08dff7e37f3f2a2436f"
+    },
+    "importacoes": [
+      "import com.fasterxml.jackson.core.JsonParseException;",
+      "import com.fasterxml.jackson.databind.JsonMappingException;",
+      "import com.fasterxml.jackson.databind.ObjectMapper;",
+      "import com.google.common.base.Preconditions;",
+      "import com.google.common.base.Strings;",
+      "import com.google.common.base.Suppliers;",
+      "import com.google.common.collect.ImmutableMap;",
+      "import com.google.common.collect.Maps;",
+      "import com.google.common.collect.Sets;",
+      "import com.google.common.io.Closeables;",
+      "import com.google.common.io.Files;",
+      "import com.google.common.primitives.Ints;",
+      "import com.google.inject.Inject;",
+      "import org.apache.druid.collections.bitmap.ConciseBitmapFactory;",
+      "import org.apache.druid.collections.bitmap.ImmutableBitmap;",
+      "import org.apache.druid.collections.spatial.ImmutableRTree;",
+      "import org.apache.druid.common.utils.SerializerUtils;",
+      "import org.apache.druid.java.util.common.IAE;",
+      "import org.apache.druid.java.util.common.IOE;",
+      "import org.apache.druid.java.util.common.ISE;",
+      "import org.apache.druid.java.util.common.Intervals;",
+      "import org.apache.druid.java.util.common.StringUtils;",
+      "import org.apache.druid.java.util.common.io.smoosh.Smoosh;",
+      "import org.apache.druid.java.util.common.io.smoosh.SmooshedFileMapper;",
+      "import org.apache.druid.java.util.common.logger.Logger;",
+      "import org.apache.druid.java.util.emitter.EmittingLogger;",
+      "import org.apache.druid.segment.column.ColumnBuilder;",
+      "import org.apache.druid.segment.column.ColumnCapabilities;",
+      "import org.apache.druid.segment.column.ColumnConfig;",
+      "import org.apache.druid.segment.column.ColumnDescriptor;",
+      "import org.apache.druid.segment.column.ColumnHolder;",
+      "import org.apache.druid.segment.column.ValueType;",
+      "import org.apache.druid.segment.data.BitmapSerde;",
+      "import org.apache.druid.segment.data.BitmapSerdeFactory;",
+      "import org.apache.druid.segment.data.CompressedColumnarLongsSupplier;",
+      "import org.apache.druid.segment.data.GenericIndexed;",
+      "import org.apache.druid.segment.data.ImmutableRTreeObjectStrategy;",
+      "import org.apache.druid.segment.data.IndexedIterable;",
+      "import org.apache.druid.segment.data.VSizeColumnarMultiInts;",
+      "import org.apache.druid.segment.serde.BitmapIndexColumnPartSupplier;",
+      "import org.apache.druid.segment.serde.ComplexColumnPartSupplier;",
+      "import org.apache.druid.segment.serde.DictionaryEncodedColumnSupplier;",
+      "import org.apache.druid.segment.serde.FloatNumericColumnSupplier;",
+      "import org.apache.druid.segment.serde.LongNumericColumnSupplier;",
+      "import org.apache.druid.segment.serde.SpatialIndexColumnPartSupplier;",
+      "import org.joda.time.Interval;",
+      "import javax.annotation.Nullable;",
+      "import java.io.File;",
+      "import java.io.FileInputStream;",
+      "import java.io.IOException;",
+      "import java.io.InputStream;",
+      "import java.nio.ByteBuffer;",
+      "import java.nio.ByteOrder;",
+      "import java.util.HashMap;",
+      "import java.util.List;",
+      "import java.util.Map;",
+      "import java.util.Objects;",
+      "import java.util.Set;"
+    ],
+    "chamadas_metodos": [
+      {
+        "metodo": "getNumRows",
+        "objeto": "adapter1",
+        "expressao": "adapter1.getNumRows()",
+        "linha": 126
+      },
+      {
+        "metodo": "getNumRows",
+        "objeto": "adapter2",
+        "expressao": "adapter2.getNumRows()",
+        "linha": 126
+      },
+      {
+        "metodo": "getNumRows",
+        "objeto": "adapter1",
+        "expressao": "adapter1.getNumRows()",
+        "linha": 129
+      },
+      {
+        "metodo": "getNumRows",
+        "objeto": "adapter2",
+        "expressao": "adapter2.getNumRows()",
+        "linha": 130
+      },
+      {
+        "metodo": "newHashSet",
+        "objeto": "Sets",
+        "expressao": "Sets.newHashSet(adapter1.getDimensionNames())",
+        "linha": 134
+      },
+      {
+        "metodo": "getDimensionNames",
+        "objeto": "adapter1",
+        "expressao": "adapter1.getDimensionNames()",
+        "linha": 134
+      },
+      {
+        "metodo": "newHashSet",
+        "objeto": "Sets",
+        "expressao": "Sets.newHashSet(adapter2.getDimensionNames())",
+        "linha": 135
+      },
+      {
+        "metodo": "getDimensionNames",
+        "objeto": "adapter2",
+        "expressao": "adapter2.getDimensionNames()",
+        "linha": 135
+      },
+      {
+        "metodo": "equals",
+        "objeto": "dimNames1",
+        "expressao": "dimNames1.equals(dimNames2)",
+        "linha": 136
+      },
+      {
+        "metodo": "newHashSet",
+        "objeto": "Sets",
+        "expressao": "Sets.newHashSet(adapter1.getMetricNames())",
+        "linha": 143
+      },
+      {
+        "metodo": "getMetricNames",
+        "objeto": "adapter1",
+        "expressao": "adapter1.getMetricNames()",
+        "linha": 143
+      },
+      {
+        "metodo": "newHashSet",
+        "objeto": "Sets",
+        "expressao": "Sets.newHashSet(adapter2.getMetricNames())",
+        "linha": 144
+      },
+      {
+        "metodo": "getMetricNames",
+        "objeto": "adapter2",
+        "expressao": "adapter2.getMetricNames()",
+        "linha": 144
+      },
+      {
+        "metodo": "equals",
+        "objeto": "metNames1",
+        "expressao": "metNames1.equals(metNames2)",
+        "linha": 145
+      },
+      {
+        "metodo": "getRows",
+        "objeto": "adapter1",
+        "expressao": "adapter1.getRows()",
+        "linha": 149
+      },
+      {
+        "metodo": "getRows",
+        "objeto": "adapter2",
+        "expressao": "adapter2.getRows()",
+        "linha": 150
+      },
+      {
+        "metodo": "moveToNext",
+        "objeto": "it1",
+        "expressao": "it1.moveToNext()",
+        "linha": 152
+      },
+      {
+        "metodo": "moveToNext",
+        "objeto": "it2",
+        "expressao": "it2.moveToNext()",
+        "linha": 153
+      },
+      {
+        "metodo": "getPointer",
+        "objeto": "it1",
+        "expressao": "it1.getPointer()",
+        "linha": 156
+      },
+      {
+        "metodo": "getPointer",
+        "objeto": "it2",
+        "expressao": "it2.getPointer()",
+        "linha": 157
+      },
+      {
+        "metodo": "getRowNum",
+        "objeto": "rp1",
+        "expressao": "rp1.getRowNum()",
+        "linha": 159
+      },
+      {
+        "metodo": "getRowNum",
+        "objeto": "rp2",
+        "expressao": "rp2.getRowNum()",
+        "linha": 159
+      },
+      {
+        "metodo": "getRowNum",
+        "objeto": "rp1",
+        "expressao": "rp1.getRowNum()",
+        "linha": 160
+      },
+      {
+        "metodo": "getRowNum",
+        "objeto": "rp2",
+        "expressao": "rp2.getRowNum()",
+        "linha": 160
+      },
+      {
+        "metodo": "validateRowValues",
+        "objeto": "",
+        "expressao": "validateRowValues(rp1, adapter1, rp2, adapter2)",
+        "linha": 163
+      },
+      {
+        "metodo": "moveToNext",
+        "objeto": "it2",
+        "expressao": "it2.moveToNext()",
+        "linha": 169
+      },
+      {
+        "metodo": "getNumRows",
+        "objeto": "adapter1",
+        "expressao": "adapter1.getNumRows()",
+        "linha": 172
+      },
+      {
+        "metodo": "getNumRows",
+        "objeto": "adapter1",
+        "expressao": "adapter1.getNumRows()",
+        "linha": 176
+      }
+    ],
+    "acessos_campos": [],
+    "criacoes_objetos": [
+      {
+        "tipo": "SegmentValidationException",
+        "expressao": "new SegmentValidationException(\n          \"Row count mismatch. Expected [%d] found [%d]\",\n          adapter1.getNumRows(),\n          adapter2.getNumRows()\n      )",
+        "linha": 127
+      },
+      {
+        "tipo": "SegmentValidationException",
+        "expressao": "new SegmentValidationException(\n            \"Dimension names differ. Expected [%s] found [%s]\",\n            dimNames1,\n            dimNames2\n        )",
+        "linha": 137
+      },
+      {
+        "tipo": "SegmentValidationException",
+        "expressao": "new SegmentValidationException(\"Metric names differ. Expected [%s] found [%s]\", metNames1, metNames2)",
+        "linha": 146
+      },
+      {
+        "tipo": "SegmentValidationException",
+        "expressao": "new SegmentValidationException(\"Unexpected end of second adapter\")",
+        "linha": 154
+      },
+      {
+        "tipo": "SegmentValidationException",
+        "expressao": "new SegmentValidationException(\"Row number mismatch: [%d] vs [%d]\", rp1.getRowNum(), rp2.getRowNum())",
+        "linha": 160
+      },
+      {
+        "tipo": "SegmentValidationException",
+        "expressao": "new SegmentValidationException(ex, \"Validation failure on row %d: [%s] vs [%s]\", row, rp1, rp2)",
+        "linha": 166
+      },
+      {
+        "tipo": "SegmentValidationException",
+        "expressao": "new SegmentValidationException(\"Unexpected end of first adapter\")",
+        "linha": 170
+      },
+      {
+        "tipo": "SegmentValidationException",
+        "expressao": "new SegmentValidationException(\n          \"Actual Row count mismatch. Expected [%d] found [%d]\",\n          row,\n          adapter1.getNumRows()\n      )",
+        "linha": 173
+      }
+    ],
+    "referencias_externas": {
+      "status": "pendente_resolucao",
+      "definicoes_recuperadas": []
+    },
+    "status": "classe_extraida_pendente_revisao"
+  },
+  {
+    "caso_id": "5250124_feature_envy",
+    "repository": "git@github.com:apache/oozie.git",
+    "commit_hash": "491e73ee9f941dfb25dfe92121fb033295ef42ee",
+    "path": "/core/src/main/java/org/apache/oozie/sla/SLACalculatorMemory.java",
+    "code_name_mlcq": "org.apache.oozie.sla.SLACalculatorMemory#reloadExpectedTimeAndConfig SLACalcStatus",
+    "metodo": {
+      "nome": "reloadExpectedTimeAndConfig",
+      "linha_inicial": 540,
+      "linha_final": 560
+    },
+    "classe": {
+      "nome": "SLACalculatorMemory",
+      "tipo": "class_declaration",
+      "linha_inicial": 73,
+      "linha_final": 727,
+      "sha256": "0e787aaefc9cb0eb426b85b3936d9503a4f28f2b32f62d9ec76dda6b9766f6c9"
+    },
+    "importacoes": [
+      "import java.sql.Timestamp;",
+      "import java.util.ArrayList;",
+      "import java.util.Collections;",
+      "import java.util.Date;",
+      "import java.util.HashSet;",
+      "import java.util.Iterator;",
+      "import java.util.List;",
+      "import java.util.Map;",
+      "import java.util.Set;",
+      "import java.util.concurrent.ConcurrentHashMap;",
+      "import org.apache.hadoop.conf.Configuration;",
+      "import org.apache.oozie.AppType;",
+      "import org.apache.oozie.ErrorCode;",
+      "import org.apache.oozie.XException;",
+      "import org.apache.oozie.client.CoordinatorAction;",
+      "import org.apache.oozie.client.OozieClient;",
+      "import org.apache.oozie.client.WorkflowAction;",
+      "import org.apache.oozie.client.WorkflowJob;",
+      "import org.apache.oozie.client.event.JobEvent;",
+      "import org.apache.oozie.client.event.SLAEvent.SLAStatus;",
+      "import org.apache.oozie.client.rest.JsonBean;",
+      "import org.apache.oozie.client.rest.RestConstants;",
+      "import org.apache.oozie.command.CommandException;",
+      "import org.apache.oozie.executor.jpa.BatchQueryExecutor;",
+      "import org.apache.oozie.executor.jpa.BatchQueryExecutor.UpdateEntry;",
+      "import org.apache.oozie.executor.jpa.JPAExecutorException;",
+      "import org.apache.oozie.executor.jpa.SLARegistrationQueryExecutor;",
+      "import org.apache.oozie.executor.jpa.SLARegistrationQueryExecutor.SLARegQuery;",
+      "import org.apache.oozie.executor.jpa.SLASummaryQueryExecutor;",
+      "import org.apache.oozie.executor.jpa.SLASummaryQueryExecutor.SLASummaryQuery;",
+      "import org.apache.oozie.executor.jpa.sla.SLASummaryGetRecordsOnRestartJPAExecutor;",
+      "import org.apache.oozie.service.ConfigurationService;",
+      "import org.apache.oozie.service.EventHandlerService;",
+      "import org.apache.oozie.service.InstrumentationService;",
+      "import org.apache.oozie.service.JPAService;",
+      "import org.apache.oozie.service.SchedulerService;",
+      "import org.apache.oozie.service.ServiceException;",
+      "import org.apache.oozie.service.Services;",
+      "import org.apache.oozie.sla.service.SLAService;",
+      "import com.google.common.annotations.VisibleForTesting;",
+      "import org.apache.oozie.util.DateUtils;",
+      "import org.apache.oozie.util.Instrumentation;",
+      "import org.apache.oozie.util.LogUtils;",
+      "import org.apache.oozie.util.Pair;",
+      "import org.apache.oozie.util.XLog;"
+    ],
+    "chamadas_metodos": [
+      {
+        "metodo": "get",
+        "objeto": "SLARegistrationQueryExecutor.getInstance()",
+        "expressao": "SLARegistrationQueryExecutor.getInstance().get(\n                SLARegQuery.GET_SLA_EXPECTED_VALUE_CONFIG, slaCalc.getId())",
+        "linha": 541
+      },
+      {
+        "metodo": "getInstance",
+        "objeto": "SLARegistrationQueryExecutor",
+        "expressao": "SLARegistrationQueryExecutor.getInstance()",
+        "linha": 541
+      },
+      {
+        "metodo": "getId",
+        "objeto": "slaCalc",
+        "expressao": "slaCalc.getId()",
+        "linha": 542
+      },
+      {
+        "metodo": "getExpectedDuration",
+        "objeto": "regBean",
+        "expressao": "regBean.getExpectedDuration()",
+        "linha": 544
+      },
+      {
+        "metodo": "setExpectedDuration",
+        "objeto": "slaCalc.getSLARegistrationBean()",
+        "expressao": "slaCalc.getSLARegistrationBean().setExpectedDuration(regBean.getExpectedDuration())",
+        "linha": 545
+      },
+      {
+        "metodo": "getSLARegistrationBean",
+        "objeto": "slaCalc",
+        "expressao": "slaCalc.getSLARegistrationBean()",
+        "linha": 545
+      },
+      {
+        "metodo": "getExpectedDuration",
+        "objeto": "regBean",
+        "expressao": "regBean.getExpectedDuration()",
+        "linha": 545
+      },
+      {
+        "metodo": "getExpectedEnd",
+        "objeto": "regBean",
+        "expressao": "regBean.getExpectedEnd()",
+        "linha": 547
+      },
+      {
+        "metodo": "setExpectedEnd",
+        "objeto": "slaCalc.getSLARegistrationBean()",
+        "expressao": "slaCalc.getSLARegistrationBean().setExpectedEnd(regBean.getExpectedEnd())",
+        "linha": 548
+      },
+      {
+        "metodo": "getSLARegistrationBean",
+        "objeto": "slaCalc",
+        "expressao": "slaCalc.getSLARegistrationBean()",
+        "linha": 548
+      },
+      {
+        "metodo": "getExpectedEnd",
+        "objeto": "regBean",
+        "expressao": "regBean.getExpectedEnd()",
+        "linha": 548
+      },
+      {
+        "metodo": "getExpectedStart",
+        "objeto": "regBean",
+        "expressao": "regBean.getExpectedStart()",
+        "linha": 550
+      },
+      {
+        "metodo": "setExpectedStart",
+        "objeto": "slaCalc.getSLARegistrationBean()",
+        "expressao": "slaCalc.getSLARegistrationBean().setExpectedStart(regBean.getExpectedStart())",
+        "linha": 551
+      },
+      {
+        "metodo": "getSLARegistrationBean",
+        "objeto": "slaCalc",
+        "expressao": "slaCalc.getSLARegistrationBean()",
+        "linha": 551
+      },
+      {
+        "metodo": "getExpectedStart",
+        "objeto": "regBean",
+        "expressao": "regBean.getExpectedStart()",
+        "linha": 551
+      },
+      {
+        "metodo": "containsKey",
+        "objeto": "regBean.getSLAConfigMap()",
+        "expressao": "regBean.getSLAConfigMap().containsKey(OozieClient.SLA_DISABLE_ALERT)",
+        "linha": 553
+      },
+      {
+        "metodo": "getSLAConfigMap",
+        "objeto": "regBean",
+        "expressao": "regBean.getSLAConfigMap()",
+        "linha": 553
+      },
+      {
+        "metodo": "addToSLAConfigMap",
+        "objeto": "slaCalc.getSLARegistrationBean()",
+        "expressao": "slaCalc.getSLARegistrationBean().addToSLAConfigMap(OozieClient.SLA_DISABLE_ALERT,\n                    regBean.getSLAConfigMap().get(OozieClient.SLA_DISABLE_ALERT))",
+        "linha": 554
+      },
+      {
+        "metodo": "getSLARegistrationBean",
+        "objeto": "slaCalc",
+        "expressao": "slaCalc.getSLARegistrationBean()",
+        "linha": 554
+      },
+      {
+        "metodo": "get",
+        "objeto": "regBean.getSLAConfigMap()",
+        "expressao": "regBean.getSLAConfigMap().get(OozieClient.SLA_DISABLE_ALERT)",
+        "linha": 555
+      },
+      {
+        "metodo": "getSLAConfigMap",
+        "objeto": "regBean",
+        "expressao": "regBean.getSLAConfigMap()",
+        "linha": 555
+      },
+      {
+        "metodo": "getNominalTime",
+        "objeto": "regBean",
+        "expressao": "regBean.getNominalTime()",
+        "linha": 557
+      },
+      {
+        "metodo": "setNominalTime",
+        "objeto": "slaCalc.getSLARegistrationBean()",
+        "expressao": "slaCalc.getSLARegistrationBean().setNominalTime(regBean.getNominalTime())",
+        "linha": 558
+      },
+      {
+        "metodo": "getSLARegistrationBean",
+        "objeto": "slaCalc",
+        "expressao": "slaCalc.getSLARegistrationBean()",
+        "linha": 558
+      },
+      {
+        "metodo": "getNominalTime",
+        "objeto": "regBean",
+        "expressao": "regBean.getNominalTime()",
+        "linha": 558
+      }
+    ],
+    "acessos_campos": [
+      {
+        "expressao": "SLARegQuery.GET_SLA_EXPECTED_VALUE_CONFIG",
+        "linha": 542
+      },
+      {
+        "expressao": "OozieClient.SLA_DISABLE_ALERT",
+        "linha": 553
+      },
+      {
+        "expressao": "OozieClient.SLA_DISABLE_ALERT",
+        "linha": 554
+      },
+      {
+        "expressao": "OozieClient.SLA_DISABLE_ALERT",
+        "linha": 555
+      }
+    ],
+    "criacoes_objetos": [],
+    "referencias_externas": {
+      "status": "pendente_resolucao",
+      "definicoes_recuperadas": []
+    },
+    "status": "classe_extraida_pendente_revisao"
+  },
+  {
+    "caso_id": "6905182_feature_envy",
+    "repository": "git@github.com:google/ExoPlayer.git",
+    "commit_hash": "4bc79c9465abd00e29ff576c5f7a7517be632f5a",
+    "path": "/library/core/src/main/java/com/google/android/exoplayer2/text/ttml/TtmlDecoder.java",
+    "code_name_mlcq": "com.google.android.exoplayer2.text.ttml.TtmlDecoder#parseRegionAttributes XmlPullParser|CellResolution|TtsExtent",
+    "metodo": {
+      "nome": "parseRegionAttributes",
+      "linha_inicial": 311,
+      "linha_final": 434
+    },
+    "classe": {
+      "nome": "TtmlDecoder",
+      "tipo": "class_declaration",
+      "linha_inicial": 60,
+      "linha_final": 754,
+      "sha256": "6237c7c766a7517fb9bbf064c0460263c19309340002a5150126ab6ab99430b3"
+    },
+    "importacoes": [
+      "import android.text.Layout;",
+      "import com.google.android.exoplayer2.C;",
+      "import com.google.android.exoplayer2.text.Cue;",
+      "import com.google.android.exoplayer2.text.SimpleSubtitleDecoder;",
+      "import com.google.android.exoplayer2.text.SubtitleDecoderException;",
+      "import com.google.android.exoplayer2.util.ColorParser;",
+      "import com.google.android.exoplayer2.util.Log;",
+      "import com.google.android.exoplayer2.util.Util;",
+      "import com.google.android.exoplayer2.util.XmlPullParserUtil;",
+      "import java.io.ByteArrayInputStream;",
+      "import java.io.IOException;",
+      "import java.util.ArrayDeque;",
+      "import java.util.HashMap;",
+      "import java.util.Map;",
+      "import java.util.regex.Matcher;",
+      "import java.util.regex.Pattern;",
+      "import org.xmlpull.v1.XmlPullParser;",
+      "import org.xmlpull.v1.XmlPullParserException;",
+      "import org.xmlpull.v1.XmlPullParserFactory;"
+    ],
+    "chamadas_metodos": [
+      {
+        "metodo": "getAttributeValue",
+        "objeto": "XmlPullParserUtil",
+        "expressao": "XmlPullParserUtil.getAttributeValue(xmlParser, TtmlNode.ATTR_ID)",
+        "linha": 313
+      },
+      {
+        "metodo": "getAttributeValue",
+        "objeto": "XmlPullParserUtil",
+        "expressao": "XmlPullParserUtil.getAttributeValue(xmlParser, TtmlNode.ATTR_TTS_ORIGIN)",
+        "linha": 321
+      },
+      {
+        "metodo": "matcher",
+        "objeto": "PERCENTAGE_COORDINATES",
+        "expressao": "PERCENTAGE_COORDINATES.matcher(regionOrigin)",
+        "linha": 323
+      },
+      {
+        "metodo": "matcher",
+        "objeto": "PIXEL_COORDINATES",
+        "expressao": "PIXEL_COORDINATES.matcher(regionOrigin)",
+        "linha": 324
+      },
+      {
+        "metodo": "matches",
+        "objeto": "originPercentageMatcher",
+        "expressao": "originPercentageMatcher.matches()",
+        "linha": 325
+      },
+      {
+        "metodo": "parseFloat",
+        "objeto": "Float",
+        "expressao": "Float.parseFloat(originPercentageMatcher.group(1))",
+        "linha": 327
+      },
+      {
+        "metodo": "group",
+        "objeto": "originPercentageMatcher",
+        "expressao": "originPercentageMatcher.group(1)",
+        "linha": 327
+      },
+      {
+        "metodo": "parseFloat",
+        "objeto": "Float",
+        "expressao": "Float.parseFloat(originPercentageMatcher.group(2))",
+        "linha": 328
+      },
+      {
+        "metodo": "group",
+        "objeto": "originPercentageMatcher",
+        "expressao": "originPercentageMatcher.group(2)",
+        "linha": 328
+      },
+      {
+        "metodo": "w",
+        "objeto": "Log",
+        "expressao": "Log.w(TAG, \"Ignoring region with malformed origin: \" + regionOrigin)",
+        "linha": 330
+      },
+      {
+        "metodo": "matches",
+        "objeto": "originPixelMatcher",
+        "expressao": "originPixelMatcher.matches()",
+        "linha": 333
+      },
+      {
+        "metodo": "w",
+        "objeto": "Log",
+        "expressao": "Log.w(TAG, \"Ignoring region with missing tts:extent: \" + regionOrigin)",
+        "linha": 335
+      },
+      {
+        "metodo": "parseInt",
+        "objeto": "Integer",
+        "expressao": "Integer.parseInt(originPixelMatcher.group(1))",
+        "linha": 339
+      },
+      {
+        "metodo": "group",
+        "objeto": "originPixelMatcher",
+        "expressao": "originPixelMatcher.group(1)",
+        "linha": 339
+      },
+      {
+        "metodo": "parseInt",
+        "objeto": "Integer",
+        "expressao": "Integer.parseInt(originPixelMatcher.group(2))",
+        "linha": 340
+      },
+      {
+        "metodo": "group",
+        "objeto": "originPixelMatcher",
+        "expressao": "originPixelMatcher.group(2)",
+        "linha": 340
+      },
+      {
+        "metodo": "w",
+        "objeto": "Log",
+        "expressao": "Log.w(TAG, \"Ignoring region with malformed origin: \" + regionOrigin)",
+        "linha": 345
+      },
+      {
+        "metodo": "w",
+        "objeto": "Log",
+        "expressao": "Log.w(TAG, \"Ignoring region with unsupported origin: \" + regionOrigin)",
+        "linha": 349
+      },
+      {
+        "metodo": "w",
+        "objeto": "Log",
+        "expressao": "Log.w(TAG, \"Ignoring region without an origin\")",
+        "linha": 353
+      },
+      {
+        "metodo": "getAttributeValue",
+        "objeto": "XmlPullParserUtil",
+        "expressao": "XmlPullParserUtil.getAttributeValue(xmlParser, TtmlNode.ATTR_TTS_EXTENT)",
+        "linha": 364
+      },
+      {
+        "metodo": "matcher",
+        "objeto": "PERCENTAGE_COORDINATES",
+        "expressao": "PERCENTAGE_COORDINATES.matcher(regionExtent)",
+        "linha": 366
+      },
+      {
+        "metodo": "matcher",
+        "objeto": "PIXEL_COORDINATES",
+        "expressao": "PIXEL_COORDINATES.matcher(regionExtent)",
+        "linha": 367
+      },
+      {
+        "metodo": "matches",
+        "objeto": "extentPercentageMatcher",
+        "expressao": "extentPercentageMatcher.matches()",
+        "linha": 368
+      },
+      {
+        "metodo": "parseFloat",
+        "objeto": "Float",
+        "expressao": "Float.parseFloat(extentPercentageMatcher.group(1))",
+        "linha": 370
+      },
+      {
+        "metodo": "group",
+        "objeto": "extentPercentageMatcher",
+        "expressao": "extentPercentageMatcher.group(1)",
+        "linha": 370
+      },
+      {
+        "metodo": "parseFloat",
+        "objeto": "Float",
+        "expressao": "Float.parseFloat(extentPercentageMatcher.group(2))",
+        "linha": 371
+      },
+      {
+        "metodo": "group",
+        "objeto": "extentPercentageMatcher",
+        "expressao": "extentPercentageMatcher.group(2)",
+        "linha": 371
+      },
+      {
+        "metodo": "w",
+        "objeto": "Log",
+        "expressao": "Log.w(TAG, \"Ignoring region with malformed extent: \" + regionOrigin)",
+        "linha": 373
+      },
+      {
+        "metodo": "matches",
+        "objeto": "extentPixelMatcher",
+        "expressao": "extentPixelMatcher.matches()",
+        "linha": 376
+      },
+      {
+        "metodo": "w",
+        "objeto": "Log",
+        "expressao": "Log.w(TAG, \"Ignoring region with missing tts:extent: \" + regionOrigin)",
+        "linha": 378
+      },
+      {
+        "metodo": "parseInt",
+        "objeto": "Integer",
+        "expressao": "Integer.parseInt(extentPixelMatcher.group(1))",
+        "linha": 382
+      },
+      {
+        "metodo": "group",
+        "objeto": "extentPixelMatcher",
+        "expressao": "extentPixelMatcher.group(1)",
+        "linha": 382
+      },
+      {
+        "metodo": "parseInt",
+        "objeto": "Integer",
+        "expressao": "Integer.parseInt(extentPixelMatcher.group(2))",
+        "linha": 383
+      },
+      {
+        "metodo": "group",
+        "objeto": "extentPixelMatcher",
+        "expressao": "extentPixelMatcher.group(2)",
+        "linha": 383
+      },
+      {
+        "metodo": "w",
+        "objeto": "Log",
+        "expressao": "Log.w(TAG, \"Ignoring region with malformed extent: \" + regionOrigin)",
+        "linha": 388
+      },
+      {
+        "metodo": "w",
+        "objeto": "Log",
+        "expressao": "Log.w(TAG, \"Ignoring region with unsupported extent: \" + regionOrigin)",
+        "linha": 392
+      },
+      {
+        "metodo": "w",
+        "objeto": "Log",
+        "expressao": "Log.w(TAG, \"Ignoring region without an extent\")",
+        "linha": 396
+      },
+      {
+        "metodo": "getAttributeValue",
+        "objeto": "XmlPullParserUtil",
+        "expressao": "XmlPullParserUtil.getAttributeValue(xmlParser,\n        TtmlNode.ATTR_TTS_DISPLAY_ALIGN)",
+        "linha": 406
+      },
+      {
+        "metodo": "toLowerInvariant",
+        "objeto": "Util",
+        "expressao": "Util.toLowerInvariant(displayAlign)",
+        "linha": 409
+      }
+    ],
+    "acessos_campos": [
+      {
+        "expressao": "TtmlNode.ATTR_ID",
+        "linha": 313
+      },
+      {
+        "expressao": "TtmlNode.ATTR_TTS_ORIGIN",
+        "linha": 321
+      },
+      {
+        "expressao": "ttsExtent.width",
+        "linha": 342
+      },
+      {
+        "expressao": "ttsExtent.height",
+        "linha": 343
+      },
+      {
+        "expressao": "TtmlNode.ATTR_TTS_EXTENT",
+        "linha": 364
+      },
+      {
+        "expressao": "ttsExtent.width",
+        "linha": 385
+      },
+      {
+        "expressao": "ttsExtent.height",
+        "linha": 386
+      },
+      {
+        "expressao": "Cue.ANCHOR_TYPE_START",
+        "linha": 405
+      },
+      {
+        "expressao": "TtmlNode.ATTR_TTS_DISPLAY_ALIGN",
+        "linha": 407
+      },
+      {
+        "expressao": "Cue.ANCHOR_TYPE_MIDDLE",
+        "linha": 411
+      },
+      {
+        "expressao": "Cue.ANCHOR_TYPE_END",
+        "linha": 415
+      },
+      {
+        "expressao": "cellResolution.rows",
+        "linha": 424
+      },
+      {
+        "expressao": "Cue.LINE_TYPE_FRACTION",
+        "linha": 429
+      },
+      {
+        "expressao": "Cue.TEXT_SIZE_TYPE_FRACTIONAL_IGNORE_PADDING",
+        "linha": 432
+      }
+    ],
+    "criacoes_objetos": [
+      {
+        "tipo": "TtmlRegion",
+        "expressao": "new TtmlRegion(\n        regionId,\n        position,\n        line,\n        /* lineType= */ Cue.LINE_TYPE_FRACTION,\n        lineAnchor,\n        width,\n        /* textSizeType= */ Cue.TEXT_SIZE_TYPE_FRACTIONAL_IGNORE_PADDING,\n        /* textSize= */ regionTextHeight)",
+        "linha": 425
+      }
+    ],
+    "referencias_externas": {
+      "status": "pendente_resolucao",
+      "definicoes_recuperadas": []
+    },
+    "status": "classe_extraida_pendente_revisao"
+  },
+  {
+    "caso_id": "4734605_feature_envy",
+    "repository": "git@github.com:apache/incubator-hudi.git",
+    "commit_hash": "194d904c99ebd013af55eac7509e3e79193dce77",
+    "path": "/hoodie-client/src/main/java/com/uber/hoodie/HoodieWriteClient.java",
+    "code_name_mlcq": "com.uber.hoodie.HoodieWriteClient#finishRestore Timer.Context|Map<String, List<HoodieRollbackStat>>|List<String>|String|String",
+    "metodo": {
+      "nome": "finishRestore",
+      "linha_inicial": 928,
+      "linha_final": 957
+    },
+    "classe": {
+      "nome": "HoodieWriteClient",
+      "tipo": "class_declaration",
+      "linha_inicial": 95,
+      "linha_final": 1405,
+      "sha256": "159fa77fcab46341e0f78acc35ae8136227ad7c83add51921d8755ea0e52bedc"
+    },
+    "importacoes": [
+      "import com.codahale.metrics.Timer;",
+      "import com.google.common.annotations.VisibleForTesting;",
+      "import com.google.common.base.Preconditions;",
+      "import com.google.common.collect.ImmutableMap;",
+      "import com.uber.hoodie.avro.model.HoodieCleanMetadata;",
+      "import com.uber.hoodie.avro.model.HoodieCompactionPlan;",
+      "import com.uber.hoodie.avro.model.HoodieRestoreMetadata;",
+      "import com.uber.hoodie.avro.model.HoodieRollbackMetadata;",
+      "import com.uber.hoodie.avro.model.HoodieSavepointMetadata;",
+      "import com.uber.hoodie.common.HoodieCleanStat;",
+      "import com.uber.hoodie.common.HoodieRollbackStat;",
+      "import com.uber.hoodie.common.model.HoodieCommitMetadata;",
+      "import com.uber.hoodie.common.model.HoodieDataFile;",
+      "import com.uber.hoodie.common.model.HoodieKey;",
+      "import com.uber.hoodie.common.model.HoodieRecord;",
+      "import com.uber.hoodie.common.model.HoodieRecordPayload;",
+      "import com.uber.hoodie.common.model.HoodieRollingStat;",
+      "import com.uber.hoodie.common.model.HoodieRollingStatMetadata;",
+      "import com.uber.hoodie.common.model.HoodieTableType;",
+      "import com.uber.hoodie.common.model.HoodieWriteStat;",
+      "import com.uber.hoodie.common.table.HoodieTableMetaClient;",
+      "import com.uber.hoodie.common.table.HoodieTimeline;",
+      "import com.uber.hoodie.common.table.TableFileSystemView;",
+      "import com.uber.hoodie.common.table.timeline.HoodieActiveTimeline;",
+      "import com.uber.hoodie.common.table.timeline.HoodieInstant;",
+      "import com.uber.hoodie.common.table.timeline.HoodieInstant.State;",
+      "import com.uber.hoodie.common.util.AvroUtils;",
+      "import com.uber.hoodie.common.util.FSUtils;",
+      "import com.uber.hoodie.config.HoodieCompactionConfig;",
+      "import com.uber.hoodie.config.HoodieWriteConfig;",
+      "import com.uber.hoodie.exception.HoodieCommitException;",
+      "import com.uber.hoodie.exception.HoodieCompactionException;",
+      "import com.uber.hoodie.exception.HoodieIOException;",
+      "import com.uber.hoodie.exception.HoodieInsertException;",
+      "import com.uber.hoodie.exception.HoodieRollbackException;",
+      "import com.uber.hoodie.exception.HoodieSavepointException;",
+      "import com.uber.hoodie.exception.HoodieUpsertException;",
+      "import com.uber.hoodie.func.BulkInsertMapFunction;",
+      "import com.uber.hoodie.index.HoodieIndex;",
+      "import com.uber.hoodie.io.HoodieCommitArchiveLog;",
+      "import com.uber.hoodie.metrics.HoodieMetrics;",
+      "import com.uber.hoodie.table.HoodieTable;",
+      "import com.uber.hoodie.table.UserDefinedBulkInsertPartitioner;",
+      "import com.uber.hoodie.table.WorkloadProfile;",
+      "import com.uber.hoodie.table.WorkloadStat;",
+      "import java.io.IOException;",
+      "import java.io.Serializable;",
+      "import java.nio.charset.StandardCharsets;",
+      "import java.text.ParseException;",
+      "import java.util.Arrays;",
+      "import java.util.Collections;",
+      "import java.util.Date;",
+      "import java.util.HashMap;",
+      "import java.util.List;",
+      "import java.util.Map;",
+      "import java.util.Optional;",
+      "import java.util.stream.Collectors;",
+      "import org.apache.hadoop.fs.FileSystem;",
+      "import org.apache.log4j.LogManager;",
+      "import org.apache.log4j.Logger;",
+      "import org.apache.spark.Partitioner;",
+      "import org.apache.spark.SparkConf;",
+      "import org.apache.spark.api.java.JavaRDD;",
+      "import org.apache.spark.api.java.JavaSparkContext;",
+      "import org.apache.spark.api.java.function.PairFunction;",
+      "import org.apache.spark.storage.StorageLevel;",
+      "import scala.Option;",
+      "import scala.Tuple2;"
+    ],
+    "chamadas_metodos": [
+      {
+        "metodo": "getHoodieTable",
+        "objeto": "HoodieTable",
+        "expressao": "HoodieTable.getHoodieTable(\n        new HoodieTableMetaClient(jsc.hadoopConfiguration(), config.getBasePath(), true), config, jsc)",
+        "linha": 930
+      },
+      {
+        "metodo": "hadoopConfiguration",
+        "objeto": "jsc",
+        "expressao": "jsc.hadoopConfiguration()",
+        "linha": 931
+      },
+      {
+        "metodo": "getBasePath",
+        "objeto": "config",
+        "expressao": "config.getBasePath()",
+        "linha": 931
+      },
+      {
+        "metodo": "empty",
+        "objeto": "Optional",
+        "expressao": "Optional.empty()",
+        "linha": 932
+      },
+      {
+        "metodo": "entrySet",
+        "objeto": "commitToStats",
+        "expressao": "commitToStats.entrySet()",
+        "linha": 934
+      },
+      {
+        "metodo": "getValue",
+        "objeto": "commitToStat",
+        "expressao": "commitToStat.getValue()",
+        "linha": 935
+      },
+      {
+        "metodo": "sum",
+        "objeto": "stats.stream().mapToLong(stat -> stat.getSuccessDeleteFiles().size())",
+        "expressao": "stats.stream().mapToLong(stat -> stat.getSuccessDeleteFiles().size())\n          .sum()",
+        "linha": 936
+      },
+      {
+        "metodo": "mapToLong",
+        "objeto": "stats.stream()",
+        "expressao": "stats.stream().mapToLong(stat -> stat.getSuccessDeleteFiles().size())",
+        "linha": 936
+      },
+      {
+        "metodo": "stream",
+        "objeto": "stats",
+        "expressao": "stats.stream()",
+        "linha": 936
+      },
+      {
+        "metodo": "size",
+        "objeto": "stat.getSuccessDeleteFiles()",
+        "expressao": "stat.getSuccessDeleteFiles().size()",
+        "linha": 936
+      },
+      {
+        "metodo": "getSuccessDeleteFiles",
+        "objeto": "stat",
+        "expressao": "stat.getSuccessDeleteFiles()",
+        "linha": 936
+      },
+      {
+        "metodo": "of",
+        "objeto": "Optional",
+        "expressao": "Optional.of(metrics.getDurationInMs(context.stop()))",
+        "linha": 940
+      },
+      {
+        "metodo": "getDurationInMs",
+        "objeto": "metrics",
+        "expressao": "metrics.getDurationInMs(context.stop())",
+        "linha": 940
+      },
+      {
+        "metodo": "stop",
+        "objeto": "context",
+        "expressao": "context.stop()",
+        "linha": 940
+      },
+      {
+        "metodo": "updateRollbackMetrics",
+        "objeto": "metrics",
+        "expressao": "metrics.updateRollbackMetrics(durationInMs.get(), numFilesDeleted)",
+        "linha": 941
+      },
+      {
+        "metodo": "get",
+        "objeto": "durationInMs",
+        "expressao": "durationInMs.get()",
+        "linha": 941
+      },
+      {
+        "metodo": "convertRestoreMetadata",
+        "objeto": "AvroUtils",
+        "expressao": "AvroUtils\n        .convertRestoreMetadata(startRestoreTime, durationInMs, commitsToRollback, commitToStats)",
+        "linha": 943
+      },
+      {
+        "metodo": "saveAsComplete",
+        "objeto": "table.getActiveTimeline()",
+        "expressao": "table.getActiveTimeline().saveAsComplete(\n        new HoodieInstant(true, HoodieTimeline.RESTORE_ACTION, startRestoreTime),\n        AvroUtils.serializeRestoreMetadata(restoreMetadata))",
+        "linha": 945
+      },
+      {
+        "metodo": "getActiveTimeline",
+        "objeto": "table",
+        "expressao": "table.getActiveTimeline()",
+        "linha": 945
+      },
+      {
+        "metodo": "serializeRestoreMetadata",
+        "objeto": "AvroUtils",
+        "expressao": "AvroUtils.serializeRestoreMetadata(restoreMetadata)",
+        "linha": 947
+      },
+      {
+        "metodo": "info",
+        "objeto": "logger",
+        "expressao": "logger.info(\"Commits \" + commitsToRollback + \" rollback is complete. Restored dataset to \" + restoreToInstant)",
+        "linha": 948
+      },
+      {
+        "metodo": "empty",
+        "objeto": "table.getActiveTimeline().getCleanerTimeline()",
+        "expressao": "table.getActiveTimeline().getCleanerTimeline().empty()",
+        "linha": 950
+      },
+      {
+        "metodo": "getCleanerTimeline",
+        "objeto": "table.getActiveTimeline()",
+        "expressao": "table.getActiveTimeline().getCleanerTimeline()",
+        "linha": 950
+      },
+      {
+        "metodo": "getActiveTimeline",
+        "objeto": "table",
+        "expressao": "table.getActiveTimeline()",
+        "linha": 950
+      },
+      {
+        "metodo": "info",
+        "objeto": "logger",
+        "expressao": "logger.info(\"Cleaning up older restore meta files\")",
+        "linha": 951
+      },
+      {
+        "metodo": "deleteOlderRollbackMetaFiles",
+        "objeto": "FSUtils",
+        "expressao": "FSUtils.deleteOlderRollbackMetaFiles(fs, table.getMetaClient().getMetaPath(),\n          table.getActiveTimeline().getRestoreTimeline().getInstants())",
+        "linha": 954
+      },
+      {
+        "metodo": "getMetaPath",
+        "objeto": "table.getMetaClient()",
+        "expressao": "table.getMetaClient().getMetaPath()",
+        "linha": 954
+      },
+      {
+        "metodo": "getMetaClient",
+        "objeto": "table",
+        "expressao": "table.getMetaClient()",
+        "linha": 954
+      },
+      {
+        "metodo": "getInstants",
+        "objeto": "table.getActiveTimeline().getRestoreTimeline()",
+        "expressao": "table.getActiveTimeline().getRestoreTimeline().getInstants()",
+        "linha": 955
+      },
+      {
+        "metodo": "getRestoreTimeline",
+        "objeto": "table.getActiveTimeline()",
+        "expressao": "table.getActiveTimeline().getRestoreTimeline()",
+        "linha": 955
+      },
+      {
+        "metodo": "getActiveTimeline",
+        "objeto": "table",
+        "expressao": "table.getActiveTimeline()",
+        "linha": 955
+      }
+    ],
+    "acessos_campos": [
+      {
+        "expressao": "HoodieTimeline.RESTORE_ACTION",
+        "linha": 946
+      }
+    ],
+    "criacoes_objetos": [
+      {
+        "tipo": "HoodieTableMetaClient",
+        "expressao": "new HoodieTableMetaClient(jsc.hadoopConfiguration(), config.getBasePath(), true)",
+        "linha": 931
+      },
+      {
+        "tipo": "HoodieInstant",
+        "expressao": "new HoodieInstant(true, HoodieTimeline.RESTORE_ACTION, startRestoreTime)",
+        "linha": 946
+      }
+    ],
+    "referencias_externas": {
+      "status": "pendente_resolucao",
+      "definicoes_recuperadas": []
+    },
+    "status": "classe_extraida_pendente_revisao"
+  },
+  {
+    "caso_id": "3961246_long_method",
+    "repository": "git@github.com:apache/atlas.git",
+    "commit_hash": "af1719a3472d1d436d0fc685fe9f88d8a754ef94",
+    "path": "/graphdb/janus/src/main/java/org/apache/atlas/repository/graphdb/janus/migration/JsonNodeProcessManager.java",
+    "code_name_mlcq": "org.apache.atlas.repository.graphdb.janus.migration.JsonNodeProcessManager.ConsumerBuilder#build BlockingQueue<JsonNode>",
+    "metodo": {
+      "nome": "build",
+      "linha_inicial": 201,
+      "linha_final": 206
+    },
+    "classe": {
+      "nome": "ConsumerBuilder",
+      "tipo": "class_declaration",
+      "linha_inicial": 186,
+      "linha_final": 207,
+      "sha256": "d7c2004cfbb476e171246da4d8c680f6311aa872957745571b2ca0a02dd18930"
+    },
+    "importacoes": [
+      "import org.apache.tinkerpop.shaded.jackson.databind.JsonNode;",
+      "import org.apache.atlas.repository.graphdb.janus.migration.pc.WorkItemBuilder;",
+      "import org.apache.atlas.repository.graphdb.janus.migration.pc.WorkItemConsumer;",
+      "import org.apache.atlas.repository.graphdb.janus.migration.JsonNodeParsers.ParseElement;",
+      "import org.apache.tinkerpop.gremlin.structure.Graph;",
+      "import org.slf4j.Logger;",
+      "import org.slf4j.LoggerFactory;",
+      "import java.util.ArrayList;",
+      "import java.util.List;",
+      "import java.util.Map;",
+      "import java.util.NoSuchElementException;",
+      "import java.util.concurrent.BlockingQueue;"
+    ],
+    "chamadas_metodos": [],
+    "acessos_campos": [],
+    "criacoes_objetos": [
+      {
+        "tipo": "ResumingConsumer",
+        "expressao": "new ResumingConsumer(queue, graph, bulkLoadGraph, parseElement, batchSize)",
+        "linha": 204
+      },
+      {
+        "tipo": "Consumer",
+        "expressao": "new Consumer(queue, graph, bulkLoadGraph, parseElement, batchSize)",
+        "linha": 205
+      }
+    ],
+    "referencias_externas": {
+      "status": "pendente_resolucao",
+      "definicoes_recuperadas": []
+    },
+    "status": "classe_extraida_pendente_revisao"
+  },
+  {
+    "caso_id": "6436372_long_method",
+    "repository": "git@github.com:eclipse/milo.git",
+    "commit_hash": "e752e540d31eb3c226e6e79dd197c54d7d254685",
+    "path": "/opc-ua-sdk/sdk-server/src/main/java/org/eclipse/milo/opcua/sdk/server/events/conversions/DoubleConversions.java",
+    "code_name_mlcq": "org.eclipse.milo.opcua.sdk.server.events.conversions.DoubleConversions.doubleToInt32 Double",
+    "metodo": {
+      "nome": "doubleToInt32",
+      "linha_inicial": 67,
+      "linha_final": 76
+    },
+    "classe": {
+      "nome": "DoubleConversions",
+      "tipo": "class_declaration",
+      "linha_inicial": 27,
+      "linha_final": 175,
+      "sha256": "7cea643deb19b93eebffa72a41b35ac6fa405862d262dcd4073875cc0b789038"
+    },
+    "importacoes": [
+      "import javax.annotation.Nonnull;",
+      "import javax.annotation.Nullable;",
+      "import org.eclipse.milo.opcua.stack.core.BuiltinDataType;",
+      "import org.eclipse.milo.opcua.stack.core.types.builtin.unsigned.UByte;",
+      "import org.eclipse.milo.opcua.stack.core.types.builtin.unsigned.UInteger;",
+      "import org.eclipse.milo.opcua.stack.core.types.builtin.unsigned.ULong;",
+      "import org.eclipse.milo.opcua.stack.core.types.builtin.unsigned.UShort;",
+      "import static org.eclipse.milo.opcua.stack.core.types.builtin.unsigned.Unsigned.ubyte;",
+      "import static org.eclipse.milo.opcua.stack.core.types.builtin.unsigned.Unsigned.uint;",
+      "import static org.eclipse.milo.opcua.stack.core.types.builtin.unsigned.Unsigned.ulong;",
+      "import static org.eclipse.milo.opcua.stack.core.types.builtin.unsigned.Unsigned.ushort;"
+    ],
+    "chamadas_metodos": [
+      {
+        "metodo": "round",
+        "objeto": "Math",
+        "expressao": "Math.round(d)",
+        "linha": 69
+      }
+    ],
+    "acessos_campos": [
+      {
+        "expressao": "Integer.MIN_VALUE",
+        "linha": 71
+      },
+      {
+        "expressao": "Integer.MAX_VALUE",
+        "linha": 71
+      }
+    ],
+    "criacoes_objetos": [],
+    "referencias_externas": {
+      "status": "pendente_resolucao",
+      "definicoes_recuperadas": []
+    },
+    "status": "classe_extraida_pendente_revisao"
+  },
+  {
+    "caso_id": "4246529_long_method",
+    "repository": "git@github.com:apache/commons-jcs.git",
+    "commit_hash": "ad897014842fc830483f32fdfb903f3bb8f70289",
+    "path": "/commons-jcs-core/src/main/java/org/apache/commons/jcs/auxiliary/disk/jdbc/mysql/MySQLTableOptimizer.java",
+    "code_name_mlcq": "org.apache.commons.jcs.auxiliary.disk.jdbc.mysql.MySQLTableOptimizer#getTableStatus Statement",
+    "metodo": {
+      "nome": "getTableStatus",
+      "linha_inicial": 212,
+      "linha_final": 228
+    },
+    "classe": {
+      "nome": "MySQLTableOptimizer",
+      "tipo": "class_declaration",
+      "linha_inicial": 42,
+      "linha_final": 290,
+      "sha256": "8c71f95b80cee1a76c4e7adf61181739344bc51b5b3380d2a6a1174f783567e0"
+    },
+    "importacoes": [
+      "import java.sql.Connection;",
+      "import java.sql.ResultSet;",
+      "import java.sql.SQLException;",
+      "import java.sql.Statement;",
+      "import javax.sql.DataSource;",
+      "import org.apache.commons.jcs.auxiliary.disk.jdbc.TableState;",
+      "import org.apache.commons.logging.Log;",
+      "import org.apache.commons.logging.LogFactory;"
+    ],
+    "chamadas_metodos": [
+      {
+        "metodo": "executeQuery",
+        "objeto": "sStatement",
+        "expressao": "sStatement.executeQuery( \"show table status\" )",
+        "linha": 215
+      },
+      {
+        "metodo": "getColumnCount",
+        "objeto": "statusResultSet.getMetaData()",
+        "expressao": "statusResultSet.getMetaData().getColumnCount()",
+        "linha": 217
+      },
+      {
+        "metodo": "getMetaData",
+        "objeto": "statusResultSet",
+        "expressao": "statusResultSet.getMetaData()",
+        "linha": 217
+      },
+      {
+        "metodo": "next",
+        "objeto": "statusResultSet",
+        "expressao": "statusResultSet.next()",
+        "linha": 218
+      },
+      {
+        "metodo": "append",
+        "objeto": "statusString",
+        "expressao": "statusString.append( \"\\n\" )",
+        "linha": 220
+      },
+      {
+        "metodo": "append",
+        "objeto": "statusString",
+        "expressao": "statusString.append( statusResultSet.getMetaData().getColumnLabel( i ) + \" [\"\n                    + statusResultSet.getString( i ) + \"]  |  \" )",
+        "linha": 223
+      },
+      {
+        "metodo": "getColumnLabel",
+        "objeto": "statusResultSet.getMetaData()",
+        "expressao": "statusResultSet.getMetaData().getColumnLabel( i )",
+        "linha": 223
+      },
+      {
+        "metodo": "getMetaData",
+        "objeto": "statusResultSet",
+        "expressao": "statusResultSet.getMetaData()",
+        "linha": 223
+      },
+      {
+        "metodo": "getString",
+        "objeto": "statusResultSet",
+        "expressao": "statusResultSet.getString( i )",
+        "linha": 224
+      },
+      {
+        "metodo": "toString",
+        "objeto": "statusString",
+        "expressao": "statusString.toString()",
+        "linha": 227
+      }
+    ],
+    "acessos_campos": [],
+    "criacoes_objetos": [
+      {
+        "tipo": "StringBuilder",
+        "expressao": "new StringBuilder()",
+        "linha": 216
+      }
+    ],
+    "referencias_externas": {
+      "status": "pendente_resolucao",
+      "definicoes_recuperadas": []
+    },
+    "status": "classe_extraida_pendente_revisao"
+  },
+  {
+    "caso_id": "5782292_long_method",
+    "repository": "git@github.com:apache/tez.git",
+    "commit_hash": "d5675c332497c1ac1dedefdf91e87476b5c0d7a9",
+    "path": "/tez-runtime-library/src/main/java/org/apache/tez/runtime/library/common/security/SecureShuffleUtils.java",
+    "code_name_mlcq": "org.apache.tez.runtime.library.common.security.SecureShuffleUtils.verifyReply String|String|SecretKey",
+    "metodo": {
+      "nome": "verifyReply",
+      "linha_inicial": 111,
+      "linha_final": 118
+    },
+    "classe": {
+      "nome": "SecureShuffleUtils",
+      "tipo": "class_declaration",
+      "linha_inicial": 38,
+      "linha_final": 155,
+      "sha256": "22df5ba146783d0720dde1c69080f3ebb6eff488f373ca2e7ce4a1ac1bb219bb"
+    },
+    "importacoes": [
+      "import java.io.IOException;",
+      "import java.net.URL;",
+      "import javax.crypto.SecretKey;",
+      "import com.google.common.base.Charsets;",
+      "import org.apache.commons.codec.binary.Base64;",
+      "import org.apache.hadoop.classification.InterfaceAudience;",
+      "import org.apache.hadoop.classification.InterfaceStability;",
+      "import org.apache.hadoop.io.WritableComparator;",
+      "import org.apache.tez.common.security.JobTokenSecretManager;"
+    ],
+    "chamadas_metodos": [
+      {
+        "metodo": "decodeBase64",
+        "objeto": "Base64",
+        "expressao": "Base64.decodeBase64(base64Hash.getBytes(Charsets.UTF_8))",
+        "linha": 112
+      },
+      {
+        "metodo": "getBytes",
+        "objeto": "base64Hash",
+        "expressao": "base64Hash.getBytes(Charsets.UTF_8)",
+        "linha": 112
+      },
+      {
+        "metodo": "verifyHash",
+        "objeto": "",
+        "expressao": "verifyHash(hash, msg.getBytes(Charsets.UTF_8), key)",
+        "linha": 113
+      },
+      {
+        "metodo": "getBytes",
+        "objeto": "msg",
+        "expressao": "msg.getBytes(Charsets.UTF_8)",
+        "linha": 113
+      }
+    ],
+    "acessos_campos": [
+      {
+        "expressao": "Charsets.UTF_8",
+        "linha": 112
+      },
+      {
+        "expressao": "Charsets.UTF_8",
+        "linha": 113
+      }
+    ],
+    "criacoes_objetos": [
+      {
+        "tipo": "IOException",
+        "expressao": "new IOException(\"Verification of the hashReply failed\")",
+        "linha": 116
+      }
+    ],
+    "referencias_externas": {
+      "status": "pendente_resolucao",
+      "definicoes_recuperadas": []
+    },
+    "status": "classe_extraida_pendente_revisao"
+  },
+  {
+    "caso_id": "3811653_long_method",
+    "repository": "git@github.com:apache/activemq-artemis.git",
+    "commit_hash": "5bd5c610195d6f4a3dd1ac28170727003f8a5a54",
+    "path": "/artemis-server/src/main/java/org/apache/activemq/artemis/core/server/impl/MessageReferenceImpl.java",
+    "code_name_mlcq": "org.apache.activemq.artemis.core.server.impl.MessageReferenceImpl#copy Queue",
+    "metodo": {
+      "nome": "copy",
+      "linha_inicial": 137,
+      "linha_final": 140
+    },
+    "classe": {
+      "nome": "MessageReferenceImpl",
+      "tipo": "class_declaration",
+      "linha_inicial": 34,
+      "linha_final": 313,
+      "sha256": "72561946d1918b7307dae9e62b6c4d3e04caab2867cacb4a2da1805c503dfcbf"
+    },
+    "importacoes": [
+      "import java.util.concurrent.atomic.AtomicIntegerFieldUpdater;",
+      "import java.util.function.Consumer;",
+      "import org.apache.activemq.artemis.api.core.ActiveMQException;",
+      "import org.apache.activemq.artemis.api.core.Message;",
+      "import org.apache.activemq.artemis.api.core.SimpleString;",
+      "import org.apache.activemq.artemis.core.server.MessageReference;",
+      "import org.apache.activemq.artemis.core.server.Queue;",
+      "import org.apache.activemq.artemis.core.server.ServerConsumer;",
+      "import org.apache.activemq.artemis.core.transaction.Transaction;",
+      "import org.apache.activemq.artemis.utils.collections.LinkedListImpl;"
+    ],
+    "chamadas_metodos": [],
+    "acessos_campos": [],
+    "criacoes_objetos": [
+      {
+        "tipo": "MessageReferenceImpl",
+        "expressao": "new MessageReferenceImpl(this, queue)",
+        "linha": 139
+      }
+    ],
+    "referencias_externas": {
+      "status": "pendente_resolucao",
+      "definicoes_recuperadas": []
+    },
+    "status": "classe_extraida_pendente_revisao"
+  },
+  {
+    "caso_id": "4933953_long_method",
+    "repository": "git@github.com:apache/jspwiki.git",
+    "commit_hash": "820684992fa0b736505506d6810fdcdf7ad2dbb5",
+    "path": "/jspwiki-main/src/main/java/org/apache/wiki/providers/VersioningFileProvider.java",
+    "code_name_mlcq": "org.apache.wiki.providers.VersioningFileProvider#getPageInfo String|int",
+    "metodo": {
+      "nome": "getPageInfo",
+      "linha_inicial": 540,
+      "linha_final": 631
+    },
+    "classe": {
+      "nome": "VersioningFileProvider",
+      "tipo": "class_declaration",
+      "linha_inicial": 72,
+      "linha_final": 960,
+      "sha256": "733f3a23e8ae786130b27b1cff0eb08d2d8a9952d8214c2297e267eb1d5de80e"
+    },
+    "importacoes": [
+      "import java.io.BufferedInputStream;",
+      "import java.io.BufferedOutputStream;",
+      "import java.io.File;",
+      "import java.io.FileInputStream;",
+      "import java.io.FileOutputStream;",
+      "import java.io.IOException;",
+      "import java.io.InputStream;",
+      "import java.io.OutputStream;",
+      "import java.util.ArrayList;",
+      "import java.util.Collection;",
+      "import java.util.Date;",
+      "import java.util.Iterator;",
+      "import java.util.List;",
+      "import java.util.Properties;",
+      "import org.apache.commons.io.IOUtils;",
+      "import org.apache.log4j.Logger;",
+      "import org.apache.wiki.InternalWikiException;",
+      "import org.apache.wiki.WikiEngine;",
+      "import org.apache.wiki.WikiPage;",
+      "import org.apache.wiki.WikiProvider;",
+      "import org.apache.wiki.api.exceptions.NoRequiredPropertyException;",
+      "import org.apache.wiki.api.exceptions.ProviderException;",
+      "import org.apache.wiki.util.FileUtil;"
+    ],
+    "chamadas_metodos": [
+      {
+        "metodo": "findLatestVersion",
+        "objeto": "",
+        "expressao": "findLatestVersion(page)",
+        "linha": 544
+      },
+      {
+        "metodo": "getPageInfo",
+        "objeto": "super",
+        "expressao": "super.getPageInfo( page, WikiPageProvider.LATEST_VERSION )",
+        "linha": 563
+      },
+      {
+        "metodo": "setVersion",
+        "objeto": "p",
+        "expressao": "p.setVersion( realVersion )",
+        "linha": 567
+      },
+      {
+        "metodo": "findOldPageDir",
+        "objeto": "",
+        "expressao": "findOldPageDir( page )",
+        "linha": 578
+      },
+      {
+        "metodo": "exists",
+        "objeto": "dir",
+        "expressao": "dir.exists()",
+        "linha": 580
+      },
+      {
+        "metodo": "isDirectory",
+        "objeto": "dir",
+        "expressao": "dir.isDirectory()",
+        "linha": 580
+      },
+      {
+        "metodo": "exists",
+        "objeto": "file",
+        "expressao": "file.exists()",
+        "linha": 587
+      },
+      {
+        "metodo": "setLastModified",
+        "objeto": "p",
+        "expressao": "p.setLastModified( new Date(file.lastModified()) )",
+        "linha": 591
+      },
+      {
+        "metodo": "lastModified",
+        "objeto": "file",
+        "expressao": "file.lastModified()",
+        "linha": 591
+      },
+      {
+        "metodo": "setVersion",
+        "objeto": "p",
+        "expressao": "p.setVersion( version )",
+        "linha": 592
+      },
+      {
+        "metodo": "getPageProperties",
+        "objeto": "",
+        "expressao": "getPageProperties( page )",
+        "linha": 604
+      },
+      {
+        "metodo": "getProperty",
+        "objeto": "props",
+        "expressao": "props.getProperty( realVersion+\".author\" )",
+        "linha": 605
+      },
+      {
+        "metodo": "getHeritagePageProperties",
+        "objeto": "",
+        "expressao": "getHeritagePageProperties( page )",
+        "linha": 610
+      },
+      {
+        "metodo": "getProperty",
+        "objeto": "props2",
+        "expressao": "props2.getProperty( WikiPage.AUTHOR )",
+        "linha": 611
+      },
+      {
+        "metodo": "setAuthor",
+        "objeto": "p",
+        "expressao": "p.setAuthor( author )",
+        "linha": 615
+      },
+      {
+        "metodo": "getProperty",
+        "objeto": "props",
+        "expressao": "props.getProperty( realVersion+\".changenote\" )",
+        "linha": 618
+      },
+      {
+        "metodo": "setAttribute",
+        "objeto": "p",
+        "expressao": "p.setAttribute( WikiPage.CHANGENOTE, changenote )",
+        "linha": 619
+      },
+      {
+        "metodo": "setCustomProperties",
+        "objeto": "",
+        "expressao": "setCustomProperties(p, props)",
+        "linha": 622
+      },
+      {
+        "metodo": "error",
+        "objeto": "log",
+        "expressao": "log.error( \"Cannot get author for page\"+page+\": \", e )",
+        "linha": 626
+      }
+    ],
+    "acessos_campos": [
+      {
+        "expressao": "WikiPageProvider.LATEST_VERSION",
+        "linha": 549
+      },
+      {
+        "expressao": "WikiPageProvider.LATEST_VERSION",
+        "linha": 563
+      },
+      {
+        "expressao": "WikiPage.AUTHOR",
+        "linha": 611
+      },
+      {
+        "expressao": "WikiPage.CHANGENOTE",
+        "linha": 619
+      }
+    ],
+    "criacoes_objetos": [
+      {
+        "tipo": "File",
+        "expressao": "new File( dir, version+FILE_EXT )",
+        "linha": 585
+      },
+      {
+        "tipo": "WikiPage",
+        "expressao": "new WikiPage( m_engine, page )",
+        "linha": 589
+      },
+      {
+        "tipo": "Date",
+        "expressao": "new Date(file.lastModified())",
+        "linha": 591
+      }
+    ],
+    "referencias_externas": {
+      "status": "pendente_resolucao",
+      "definicoes_recuperadas": []
+    },
+    "status": "classe_extraida_pendente_revisao"
+  },
+  {
+    "caso_id": "7905552_long_method",
+    "repository": "git@github.com:facebook/buck.git",
+    "commit_hash": "1bc8d383ea5cb153ca9bf4f2807e6be498648523",
+    "path": "/src/com/facebook/buck/cli/AuditRulesCommand.java",
+    "code_name_mlcq": "com.facebook.buck.cli.AuditRulesCommand#runWithoutHelp CommandRunnerParams",
+    "metodo": {
+      "nome": "runWithoutHelp",
+      "linha_inicial": 90,
+      "linha_final": 148
+    },
+    "classe": {
+      "nome": "AuditRulesCommand",
+      "tipo": "class_declaration",
+      "linha_inicial": 60,
+      "linha_final": 267,
+      "sha256": "c5f27db1fcf92b9f1af1999db56778f76ce0bcdc6d094f11a086f4bd9f7b91b2"
+    },
+    "importacoes": [
+      "import com.facebook.buck.event.FlushConsoleEvent;",
+      "import com.facebook.buck.io.filesystem.ProjectFilesystem;",
+      "import com.facebook.buck.parser.DefaultProjectBuildFileParserFactory;",
+      "import com.facebook.buck.parser.ParserPythonInterpreterProvider;",
+      "import com.facebook.buck.parser.api.ProjectBuildFileParser;",
+      "import com.facebook.buck.parser.function.BuckPyFunction;",
+      "import com.facebook.buck.parser.syntax.ListWithSelects;",
+      "import com.facebook.buck.rules.coercer.DefaultTypeCoercerFactory;",
+      "import com.facebook.buck.util.Escaper;",
+      "import com.facebook.buck.util.ExitCode;",
+      "import com.facebook.buck.util.string.MoreStrings;",
+      "import com.google.common.annotations.VisibleForTesting;",
+      "import com.google.common.base.CaseFormat;",
+      "import com.google.common.collect.ImmutableMap;",
+      "import com.google.common.collect.ImmutableSet;",
+      "import com.google.common.collect.Sets;",
+      "import java.io.BufferedOutputStream;",
+      "import java.io.ByteArrayOutputStream;",
+      "import java.io.PrintStream;",
+      "import java.nio.file.Path;",
+      "import java.nio.file.Paths;",
+      "import java.util.ArrayList;",
+      "import java.util.Collection;",
+      "import java.util.Comparator;",
+      "import java.util.LinkedHashSet;",
+      "import java.util.List;",
+      "import java.util.Map;",
+      "import java.util.Map.Entry;",
+      "import java.util.Optional;",
+      "import java.util.SortedSet;",
+      "import java.util.TreeSet;",
+      "import java.util.function.Predicate;",
+      "import javax.annotation.Nullable;",
+      "import org.kohsuke.args4j.Argument;",
+      "import org.kohsuke.args4j.Option;"
+    ],
+    "chamadas_metodos": [
+      {
+        "metodo": "getFilesystem",
+        "objeto": "params.getCell()",
+        "expressao": "params.getCell().getFilesystem()",
+        "linha": 92
+      },
+      {
+        "metodo": "getCell",
+        "objeto": "params",
+        "expressao": "params.getCell()",
+        "linha": 92
+      },
+      {
+        "metodo": "createBuildFileParser",
+        "objeto": "new DefaultProjectBuildFileParserFactory(\n                new DefaultTypeCoercerFactory(),\n                params.getConsole(),\n                new ParserPythonInterpreterProvider(\n                    params.getCell().getBuckConfig(), params.getExecutableFinder()),\n                params.getKnownRuleTypesProvider(),\n                params.getManifestServiceSupplier(),\n                params.getFileHashCache())",
+        "expressao": "new DefaultProjectBuildFileParserFactory(\n                new DefaultTypeCoercerFactory(),\n                params.getConsole(),\n                new ParserPythonInterpreterProvider(\n                    params.getCell().getBuckConfig(), params.getExecutableFinder()),\n                params.getKnownRuleTypesProvider(),\n                params.getManifestServiceSupplier(),\n                params.getFileHashCache())\n            .createBuildFileParser(\n                params.getBuckEventBus(), params.getCell(), params.getWatchman())",
+        "linha": 94
+      },
+      {
+        "metodo": "getConsole",
+        "objeto": "params",
+        "expressao": "params.getConsole()",
+        "linha": 96
+      },
+      {
+        "metodo": "getBuckConfig",
+        "objeto": "params.getCell()",
+        "expressao": "params.getCell().getBuckConfig()",
+        "linha": 98
+      },
+      {
+        "metodo": "getCell",
+        "objeto": "params",
+        "expressao": "params.getCell()",
+        "linha": 98
+      },
+      {
+        "metodo": "getExecutableFinder",
+        "objeto": "params",
+        "expressao": "params.getExecutableFinder()",
+        "linha": 98
+      },
+      {
+        "metodo": "getKnownRuleTypesProvider",
+        "objeto": "params",
+        "expressao": "params.getKnownRuleTypesProvider()",
+        "linha": 99
+      },
+      {
+        "metodo": "getManifestServiceSupplier",
+        "objeto": "params",
+        "expressao": "params.getManifestServiceSupplier()",
+        "linha": 100
+      },
+      {
+        "metodo": "getFileHashCache",
+        "objeto": "params",
+        "expressao": "params.getFileHashCache()",
+        "linha": 101
+      },
+      {
+        "metodo": "getBuckEventBus",
+        "objeto": "params",
+        "expressao": "params.getBuckEventBus()",
+        "linha": 103
+      },
+      {
+        "metodo": "getCell",
+        "objeto": "params",
+        "expressao": "params.getCell()",
+        "linha": 103
+      },
+      {
+        "metodo": "getWatchman",
+        "objeto": "params",
+        "expressao": "params.getWatchman()",
+        "linha": 103
+      },
+      {
+        "metodo": "getArguments",
+        "objeto": "",
+        "expressao": "getArguments()",
+        "linha": 117
+      },
+      {
+        "metodo": "printf",
+        "objeto": "out",
+        "expressao": "out.printf(\"# %s\\n\\n\", pathToBuildFile)",
+        "linha": 119
+      },
+      {
+        "metodo": "get",
+        "objeto": "Paths",
+        "expressao": "Paths.get(pathToBuildFile)",
+        "linha": 122
+      },
+      {
+        "metodo": "isAbsolute",
+        "objeto": "path",
+        "expressao": "path.isAbsolute()",
+        "linha": 123
+      },
+      {
+        "metodo": "getRootPath",
+        "objeto": "projectFilesystem",
+        "expressao": "projectFilesystem.getRootPath()",
+        "linha": 124
+      },
+      {
+        "metodo": "resolve",
+        "objeto": "root",
+        "expressao": "root.resolve(path)",
+        "linha": 125
+      },
+      {
+        "metodo": "getTargets",
+        "objeto": "parser.getBuildFileManifest(path)",
+        "expressao": "parser.getBuildFileManifest(path).getTargets()",
+        "linha": 130
+      },
+      {
+        "metodo": "getBuildFileManifest",
+        "objeto": "parser",
+        "expressao": "parser.getBuildFileManifest(path)",
+        "linha": 130
+      },
+      {
+        "metodo": "getTypes",
+        "objeto": "",
+        "expressao": "getTypes()",
+        "linha": 133
+      },
+      {
+        "metodo": "isEmpty",
+        "objeto": "types",
+        "expressao": "types.isEmpty()",
+        "linha": 134
+      },
+      {
+        "metodo": "contains",
+        "objeto": "types",
+        "expressao": "types.contains(type)",
+        "linha": 134
+      },
+      {
+        "metodo": "printRulesToStdout",
+        "objeto": "",
+        "expressao": "printRulesToStdout(out, rawRules, includeType)",
+        "linha": 135
+      },
+      {
+        "metodo": "post",
+        "objeto": "params.getBuckEventBus()",
+        "expressao": "params.getBuckEventBus().post(new FlushConsoleEvent())",
+        "linha": 141
+      },
+      {
+        "metodo": "getBuckEventBus",
+        "objeto": "params",
+        "expressao": "params.getBuckEventBus()",
+        "linha": 141
+      },
+      {
+        "metodo": "close",
+        "objeto": "out",
+        "expressao": "out.close()",
+        "linha": 142
+      },
+      {
+        "metodo": "write",
+        "objeto": "params.getConsole().getStdOut()",
+        "expressao": "params.getConsole().getStdOut().write(byteOut.toByteArray())",
+        "linha": 143
+      },
+      {
+        "metodo": "getStdOut",
+        "objeto": "params.getConsole()",
+        "expressao": "params.getConsole().getStdOut()",
+        "linha": 143
+      },
+      {
+        "metodo": "getConsole",
+        "objeto": "params",
+        "expressao": "params.getConsole()",
+        "linha": 143
+      },
+      {
+        "metodo": "toByteArray",
+        "objeto": "byteOut",
+        "expressao": "byteOut.toByteArray()",
+        "linha": 143
+      }
+    ],
+    "acessos_campos": [
+      {
+        "expressao": "ExitCode.SUCCESS",
+        "linha": 147
+      }
+    ],
+    "criacoes_objetos": [
+      {
+        "tipo": "DefaultProjectBuildFileParserFactory",
+        "expressao": "new DefaultProjectBuildFileParserFactory(\n                new DefaultTypeCoercerFactory(),\n                params.getConsole(),\n                new ParserPythonInterpreterProvider(\n                    params.getCell().getBuckConfig(), params.getExecutableFinder()),\n                params.getKnownRuleTypesProvider(),\n                params.getManifestServiceSupplier(),\n                params.getFileHashCache())",
+        "linha": 94
+      },
+      {
+        "tipo": "DefaultTypeCoercerFactory",
+        "expressao": "new DefaultTypeCoercerFactory()",
+        "linha": 95
+      },
+      {
+        "tipo": "ParserPythonInterpreterProvider",
+        "expressao": "new ParserPythonInterpreterProvider(\n                    params.getCell().getBuckConfig(), params.getExecutableFinder())",
+        "linha": 97
+      },
+      {
+        "tipo": "ByteArrayOutputStream",
+        "expressao": "new ByteArrayOutputStream()",
+        "linha": 115
+      },
+      {
+        "tipo": "PrintStream",
+        "expressao": "new PrintStream(new BufferedOutputStream(byteOut))",
+        "linha": 116
+      },
+      {
+        "tipo": "BufferedOutputStream",
+        "expressao": "new BufferedOutputStream(byteOut)",
+        "linha": 116
+      },
+      {
+        "tipo": "FlushConsoleEvent",
+        "expressao": "new FlushConsoleEvent()",
+        "linha": 141
+      }
+    ],
+    "referencias_externas": {
+      "status": "pendente_resolucao",
+      "definicoes_recuperadas": []
+    },
+    "status": "classe_extraida_pendente_revisao"
+  },
+  {
+    "caso_id": "4336814_long_method",
+    "repository": "git@github.com:apache/directory-server.git",
+    "commit_hash": "310007cc1c7eb5415f93bed67d5553bc70980820",
+    "path": "/jdbm-partition/src/main/java/org/apache/directory/server/core/partition/impl/btree/jdbm/DupsCursor.java",
+    "code_name_mlcq": "org.apache.directory.server.core.partition.impl.btree.jdbm.DupsCursor#afterValue K|V",
+    "metodo": {
+      "nome": "afterValue",
+      "linha_inicial": 174,
+      "linha_final": 247
+    },
+    "classe": {
+      "nome": "DupsCursor",
+      "tipo": "class_declaration",
+      "linha_inicial": 45,
+      "linha_final": 615,
+      "sha256": "b949d7ae209829b1ae586b17bf5cd5479cf02bbed5bbeee0c0420f8a4dc72eb9"
+    },
+    "importacoes": [
+      "import java.io.IOException;",
+      "import jdbm.btree.BTree;",
+      "import org.apache.directory.api.ldap.model.constants.Loggers;",
+      "import org.apache.directory.api.ldap.model.cursor.AbstractCursor;",
+      "import org.apache.directory.api.ldap.model.cursor.Cursor;",
+      "import org.apache.directory.api.ldap.model.cursor.CursorException;",
+      "import org.apache.directory.api.ldap.model.cursor.InvalidCursorPositionException;",
+      "import org.apache.directory.api.ldap.model.cursor.Tuple;",
+      "import org.apache.directory.api.ldap.model.exception.LdapException;",
+      "import org.apache.directory.server.core.avltree.ArrayTree;",
+      "import org.apache.directory.server.core.avltree.ArrayTreeCursor;",
+      "import org.slf4j.Logger;",
+      "import org.slf4j.LoggerFactory;"
+    ],
+    "chamadas_metodos": [
+      {
+        "metodo": "checkNotClosed",
+        "objeto": "",
+        "expressao": "checkNotClosed()",
+        "linha": 176
+      },
+      {
+        "metodo": "after",
+        "objeto": "containerCursor",
+        "expressao": "containerCursor.after( new Tuple<K, DupsContainer<V>>( key, null ) )",
+        "linha": 200
+      },
+      {
+        "metodo": "before",
+        "objeto": "containerCursor",
+        "expressao": "containerCursor.before( new Tuple<K, DupsContainer<V>>( key, null ) )",
+        "linha": 204
+      },
+      {
+        "metodo": "next",
+        "objeto": "containerCursor",
+        "expressao": "containerCursor.next()",
+        "linha": 207
+      },
+      {
+        "metodo": "setBoth",
+        "objeto": "containerTuple",
+        "expressao": "containerTuple.setBoth( containerCursor.get() )",
+        "linha": 209
+      },
+      {
+        "metodo": "get",
+        "objeto": "containerCursor",
+        "expressao": "containerCursor.get()",
+        "linha": 209
+      },
+      {
+        "metodo": "getValue",
+        "objeto": "containerTuple",
+        "expressao": "containerTuple.getValue()",
+        "linha": 210
+      },
+      {
+        "metodo": "isArrayTree",
+        "objeto": "values",
+        "expressao": "values.isArrayTree()",
+        "linha": 212
+      },
+      {
+        "metodo": "getArrayTree",
+        "objeto": "values",
+        "expressao": "values.getArrayTree()",
+        "linha": 214
+      },
+      {
+        "metodo": "getBTree",
+        "objeto": "table",
+        "expressao": "table.getBTree( values.getBTreeRedirect() )",
+        "linha": 221
+      },
+      {
+        "metodo": "getBTreeRedirect",
+        "objeto": "values",
+        "expressao": "values.getBTreeRedirect()",
+        "linha": 221
+      },
+      {
+        "metodo": "getValueComparator",
+        "objeto": "table",
+        "expressao": "table.getValueComparator()",
+        "linha": 222
+      },
+      {
+        "metodo": "compare",
+        "objeto": "table.getKeyComparator()",
+        "expressao": "table.getKeyComparator().compare( containerTuple.getKey(), key )",
+        "linha": 236
+      },
+      {
+        "metodo": "getKeyComparator",
+        "objeto": "table",
+        "expressao": "table.getKeyComparator()",
+        "linha": 236
+      },
+      {
+        "metodo": "getKey",
+        "objeto": "containerTuple",
+        "expressao": "containerTuple.getKey()",
+        "linha": 236
+      },
+      {
+        "metodo": "after",
+        "objeto": "dupsCursor",
+        "expressao": "dupsCursor.after( value )",
+        "linha": 238
+      },
+      {
+        "metodo": "clearValue",
+        "objeto": "",
+        "expressao": "clearValue()",
+        "linha": 244
+      },
+      {
+        "metodo": "setKey",
+        "objeto": "containerTuple",
+        "expressao": "containerTuple.setKey( null )",
+        "linha": 245
+      },
+      {
+        "metodo": "setValue",
+        "objeto": "containerTuple",
+        "expressao": "containerTuple.setValue( null )",
+        "linha": 246
+      }
+    ],
+    "acessos_campos": [],
+    "criacoes_objetos": [
+      {
+        "tipo": "Tuple<K, DupsContainer<V>>",
+        "expressao": "new Tuple<K, DupsContainer<V>>( key, null )",
+        "linha": 200
+      },
+      {
+        "tipo": "Tuple<K, DupsContainer<V>>",
+        "expressao": "new Tuple<K, DupsContainer<V>>( key, null )",
+        "linha": 204
+      },
+      {
+        "tipo": "ArrayTreeCursor<>",
+        "expressao": "new ArrayTreeCursor<>( set )",
+        "linha": 215
+      },
+      {
+        "tipo": "KeyBTreeCursor<>",
+        "expressao": "new KeyBTreeCursor<>( tree, table.getValueComparator() )",
+        "linha": 222
+      },
+      {
+        "tipo": "CursorException",
+        "expressao": "new CursorException( e )",
+        "linha": 226
+      }
+    ],
+    "referencias_externas": {
+      "status": "pendente_resolucao",
+      "definicoes_recuperadas": []
+    },
+    "status": "classe_extraida_pendente_revisao"
+  },
+  {
+    "caso_id": "8919445_long_method",
+    "repository": "git@github.com:apache/hive.git",
+    "commit_hash": "2fa22bf360898dc8fd1408bfcc96e1c6aeaf9a53",
+    "path": "/standalone-metastore/metastore-common/src/gen/thrift/gen-javabean/org/apache/hadoop/hive/metastore/api/ThriftHiveMetastore.java",
+    "code_name_mlcq": "org.apache.hadoop.hive.metastore.api.ThriftHiveMetastore.alter_table_with_cascade_result.alter_table_with_cascade_resultStandardScheme#read org.apache.thrift.protocol.TProtocol|alter_table_with_cascade_result",
+    "metodo": {
+      "nome": "read",
+      "linha_inicial": 84931,
+      "linha_final": 84966
+    },
+    "classe": {
+      "nome": "alter_table_with_cascade_resultStandardScheme",
+      "tipo": "class_declaration",
+      "linha_inicial": 84929,
+      "linha_final": 84986,
+      "sha256": "922c04ae2a89e5419a263d9d20aec7da6e506a4b73c7339a1639e4cd65d6f7cd"
+    },
+    "importacoes": [
+      "import org.apache.thrift.scheme.IScheme;",
+      "import org.apache.thrift.scheme.SchemeFactory;",
+      "import org.apache.thrift.scheme.StandardScheme;",
+      "import org.apache.thrift.scheme.TupleScheme;",
+      "import org.apache.thrift.protocol.TTupleProtocol;",
+      "import org.apache.thrift.protocol.TProtocolException;",
+      "import org.apache.thrift.EncodingUtils;",
+      "import org.apache.thrift.TException;",
+      "import org.apache.thrift.async.AsyncMethodCallback;",
+      "import org.apache.thrift.server.AbstractNonblockingServer.*;",
+      "import java.util.List;",
+      "import java.util.ArrayList;",
+      "import java.util.Map;",
+      "import java.util.HashMap;",
+      "import java.util.EnumMap;",
+      "import java.util.Set;",
+      "import java.util.HashSet;",
+      "import java.util.EnumSet;",
+      "import java.util.Collections;",
+      "import java.util.BitSet;",
+      "import java.nio.ByteBuffer;",
+      "import java.util.Arrays;",
+      "import javax.annotation.Generated;",
+      "import org.slf4j.Logger;",
+      "import org.slf4j.LoggerFactory;"
+    ],
+    "chamadas_metodos": [
+      {
+        "metodo": "readStructBegin",
+        "objeto": "iprot",
+        "expressao": "iprot.readStructBegin()",
+        "linha": 84933
+      },
+      {
+        "metodo": "readFieldBegin",
+        "objeto": "iprot",
+        "expressao": "iprot.readFieldBegin()",
+        "linha": 84936
+      },
+      {
+        "metodo": "read",
+        "objeto": "struct.o1",
+        "expressao": "struct.o1.read(iprot)",
+        "linha": 84944
+      },
+      {
+        "metodo": "setO1IsSet",
+        "objeto": "struct",
+        "expressao": "struct.setO1IsSet(true)",
+        "linha": 84945
+      },
+      {
+        "metodo": "skip",
+        "objeto": "org.apache.thrift.protocol.TProtocolUtil",
+        "expressao": "org.apache.thrift.protocol.TProtocolUtil.skip(iprot, schemeField.type)",
+        "linha": 84947
+      },
+      {
+        "metodo": "read",
+        "objeto": "struct.o2",
+        "expressao": "struct.o2.read(iprot)",
+        "linha": 84953
+      },
+      {
+        "metodo": "setO2IsSet",
+        "objeto": "struct",
+        "expressao": "struct.setO2IsSet(true)",
+        "linha": 84954
+      },
+      {
+        "metodo": "skip",
+        "objeto": "org.apache.thrift.protocol.TProtocolUtil",
+        "expressao": "org.apache.thrift.protocol.TProtocolUtil.skip(iprot, schemeField.type)",
+        "linha": 84956
+      },
+      {
+        "metodo": "skip",
+        "objeto": "org.apache.thrift.protocol.TProtocolUtil",
+        "expressao": "org.apache.thrift.protocol.TProtocolUtil.skip(iprot, schemeField.type)",
+        "linha": 84960
+      },
+      {
+        "metodo": "readFieldEnd",
+        "objeto": "iprot",
+        "expressao": "iprot.readFieldEnd()",
+        "linha": 84962
+      },
+      {
+        "metodo": "readStructEnd",
+        "objeto": "iprot",
+        "expressao": "iprot.readStructEnd()",
+        "linha": 84964
+      },
+      {
+        "metodo": "validate",
+        "objeto": "struct",
+        "expressao": "struct.validate()",
+        "linha": 84965
+      }
+    ],
+    "acessos_campos": [
+      {
+        "expressao": "schemeField.type",
+        "linha": 84937
+      },
+      {
+        "expressao": "org.apache.thrift.protocol.TType.STOP",
+        "linha": 84937
+      },
+      {
+        "expressao": "org.apache.thrift.protocol.TType",
+        "linha": 84937
+      },
+      {
+        "expressao": "org.apache.thrift.protocol",
+        "linha": 84937
+      },
+      {
+        "expressao": "org.apache.thrift",
+        "linha": 84937
+      },
+      {
+        "expressao": "org.apache",
+        "linha": 84937
+      },
+      {
+        "expressao": "schemeField.id",
+        "linha": 84940
+      },
+      {
+        "expressao": "schemeField.type",
+        "linha": 84942
+      },
+      {
+        "expressao": "org.apache.thrift.protocol.TType.STRUCT",
+        "linha": 84942
+      },
+      {
+        "expressao": "org.apache.thrift.protocol.TType",
+        "linha": 84942
+      },
+      {
+        "expressao": "org.apache.thrift.protocol",
+        "linha": 84942
+      },
+      {
+        "expressao": "org.apache.thrift",
+        "linha": 84942
+      },
+      {
+        "expressao": "org.apache",
+        "linha": 84942
+      },
+      {
+        "expressao": "struct.o1",
+        "linha": 84943
+      },
+      {
+        "expressao": "struct.o1",
+        "linha": 84944
+      },
+      {
+        "expressao": "org.apache.thrift.protocol.TProtocolUtil",
+        "linha": 84947
+      },
+      {
+        "expressao": "org.apache.thrift.protocol",
+        "linha": 84947
+      },
+      {
+        "expressao": "org.apache.thrift",
+        "linha": 84947
+      },
+      {
+        "expressao": "org.apache",
+        "linha": 84947
+      },
+      {
+        "expressao": "schemeField.type",
+        "linha": 84947
+      },
+      {
+        "expressao": "schemeField.type",
+        "linha": 84951
+      },
+      {
+        "expressao": "org.apache.thrift.protocol.TType.STRUCT",
+        "linha": 84951
+      },
+      {
+        "expressao": "org.apache.thrift.protocol.TType",
+        "linha": 84951
+      },
+      {
+        "expressao": "org.apache.thrift.protocol",
+        "linha": 84951
+      },
+      {
+        "expressao": "org.apache.thrift",
+        "linha": 84951
+      },
+      {
+        "expressao": "org.apache",
+        "linha": 84951
+      },
+      {
+        "expressao": "struct.o2",
+        "linha": 84952
+      },
+      {
+        "expressao": "struct.o2",
+        "linha": 84953
+      },
+      {
+        "expressao": "org.apache.thrift.protocol.TProtocolUtil",
+        "linha": 84956
+      },
+      {
+        "expressao": "org.apache.thrift.protocol",
+        "linha": 84956
+      },
+      {
+        "expressao": "org.apache.thrift",
+        "linha": 84956
+      },
+      {
+        "expressao": "org.apache",
+        "linha": 84956
+      },
+      {
+        "expressao": "schemeField.type",
+        "linha": 84956
+      },
+      {
+        "expressao": "org.apache.thrift.protocol.TProtocolUtil",
+        "linha": 84960
+      },
+      {
+        "expressao": "org.apache.thrift.protocol",
+        "linha": 84960
+      },
+      {
+        "expressao": "org.apache.thrift",
+        "linha": 84960
+      },
+      {
+        "expressao": "org.apache",
+        "linha": 84960
+      },
+      {
+        "expressao": "schemeField.type",
+        "linha": 84960
+      }
+    ],
+    "criacoes_objetos": [
+      {
+        "tipo": "InvalidOperationException",
+        "expressao": "new InvalidOperationException()",
+        "linha": 84943
+      },
+      {
+        "tipo": "MetaException",
+        "expressao": "new MetaException()",
+        "linha": 84952
+      }
+    ],
+    "referencias_externas": {
+      "status": "pendente_resolucao",
+      "definicoes_recuperadas": []
+    },
+    "status": "classe_extraida_pendente_revisao"
+  },
+  {
+    "caso_id": "5328888_long_method",
+    "repository": "git@github.com:apache/nifi.git",
+    "commit_hash": "c8eff590efa3babcda0b755009224dcac168708b",
+    "path": "/nifi-nar-bundles/nifi-aws-bundle/nifi-aws-processors/src/main/java/org/apache/nifi/processors/aws/credentials/provider/factory/strategies/AbstractBooleanCredentialsStrategy.java",
+    "code_name_mlcq": "org.apache.nifi.processors.aws.credentials.provider.factory.strategies.AbstractBooleanCredentialsStrategy#validate ValidationContext|CredentialsStrategy",
+    "metodo": {
+      "nome": "validate",
+      "linha_inicial": 51,
+      "linha_final": 68
+    },
+    "classe": {
+      "nome": "AbstractBooleanCredentialsStrategy",
+      "tipo": "class_declaration",
+      "linha_inicial": 33,
+      "linha_final": 70,
+      "sha256": "3b68549a4e87181de5f3e661639bc3c22fb9618124ebe363f4c32b596e15ec6a"
+    },
+    "importacoes": [
+      "import java.util.ArrayList;",
+      "import java.util.Collection;",
+      "import java.util.Map;",
+      "import org.apache.nifi.components.PropertyDescriptor;",
+      "import org.apache.nifi.components.ValidationContext;",
+      "import org.apache.nifi.components.ValidationResult;",
+      "import org.apache.nifi.processors.aws.credentials.provider.factory.CredentialsStrategy;"
+    ],
+    "chamadas_metodos": [
+      {
+        "metodo": "asBoolean",
+        "objeto": "validationContext.getProperty(strategyProperty)",
+        "expressao": "validationContext.getProperty(strategyProperty).asBoolean()",
+        "linha": 55
+      },
+      {
+        "metodo": "getProperty",
+        "objeto": "validationContext",
+        "expressao": "validationContext.getProperty(strategyProperty)",
+        "linha": 55
+      },
+      {
+        "metodo": "format",
+        "objeto": "String",
+        "expressao": "String.format(failureFormat, strategyProperty.getDisplayName(),\n                    primaryStrategy.getName())",
+        "linha": 59
+      },
+      {
+        "metodo": "getDisplayName",
+        "objeto": "strategyProperty",
+        "expressao": "strategyProperty.getDisplayName()",
+        "linha": 59
+      },
+      {
+        "metodo": "getName",
+        "objeto": "primaryStrategy",
+        "expressao": "primaryStrategy.getName()",
+        "linha": 60
+      },
+      {
+        "metodo": "add",
+        "objeto": "validationFailureResults",
+        "expressao": "validationFailureResults.add(new ValidationResult.Builder()\n                    .subject(strategyProperty.getDisplayName())\n                    .valid(false)\n                    .explanation(message).build())",
+        "linha": 61
+      },
+      {
+        "metodo": "build",
+        "objeto": "new ValidationResult.Builder()\n                    .subject(strategyProperty.getDisplayName())\n                    .valid(false)\n                    .explanation(message)",
+        "expressao": "new ValidationResult.Builder()\n                    .subject(strategyProperty.getDisplayName())\n                    .valid(false)\n                    .explanation(message).build()",
+        "linha": 61
+      },
+      {
+        "metodo": "explanation",
+        "objeto": "new ValidationResult.Builder()\n                    .subject(strategyProperty.getDisplayName())\n                    .valid(false)",
+        "expressao": "new ValidationResult.Builder()\n                    .subject(strategyProperty.getDisplayName())\n                    .valid(false)\n                    .explanation(message)",
+        "linha": 61
+      },
+      {
+        "metodo": "valid",
+        "objeto": "new ValidationResult.Builder()\n                    .subject(strategyProperty.getDisplayName())",
+        "expressao": "new ValidationResult.Builder()\n                    .subject(strategyProperty.getDisplayName())\n                    .valid(false)",
+        "linha": 61
+      },
+      {
+        "metodo": "subject",
+        "objeto": "new ValidationResult.Builder()",
+        "expressao": "new ValidationResult.Builder()\n                    .subject(strategyProperty.getDisplayName())",
+        "linha": 61
+      },
+      {
+        "metodo": "getDisplayName",
+        "objeto": "strategyProperty",
+        "expressao": "strategyProperty.getDisplayName()",
+        "linha": 62
+      }
+    ],
+    "acessos_campos": [],
+    "criacoes_objetos": [
+      {
+        "tipo": "ArrayList<ValidationResult>",
+        "expressao": "new ArrayList<ValidationResult>()",
+        "linha": 58
+      },
+      {
+        "tipo": "ValidationResult.Builder",
+        "expressao": "new ValidationResult.Builder()",
+        "linha": 61
+      }
+    ],
+    "referencias_externas": {
+      "status": "pendente_resolucao",
+      "definicoes_recuperadas": []
+    },
+    "status": "classe_extraida_pendente_revisao"
+  }
+]
