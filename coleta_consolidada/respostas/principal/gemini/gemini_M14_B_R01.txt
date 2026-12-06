@@ -1,0 +1,4 @@
+{
+"present": false,
+"justification": "O método visit atua como um despachante interno (padrão Visitor) da própria classe SQLBuilder, delegando o processamento de cada tipo de nó para cinco métodos locais da mesma classe (visitScan, visitGroupBy, visitFilter, visitProjection e visitDerivedSubquery). As interações com objetos externos restringem-se a operações básicas de controle de fluxo e travessia — consultar o tipo do nó (node.getType()) e gerenciar a pilha de execução (stack.push e stack.pop) — sem manipular dados internos ou assumir responsabilidades de outras classes."
+}

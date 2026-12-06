@@ -1,0 +1,4 @@
+{\
+&#x20; "present": false,\
+&#x20; "justification": "O método possui apenas uma instrução, responsável por criar e retornar uma nova instância de MessageReferenceImpl, utilizando a referência atual e a fila recebida como parâmetro. Não apresenta estruturas condicionais, laços de repetição ou múltiplas responsabilidades. Seu tamanho é proporcional à sua finalidade, favorecendo a compreensão e a manutenção do código, não caracterizando o code smell Long Method."\
+}

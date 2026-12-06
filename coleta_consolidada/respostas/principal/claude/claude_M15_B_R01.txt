@@ -1,0 +1,4 @@
+{
+"present": false,
+"justification": "O método investigado é o construtor WeightedAshwoodEntitySorter(), que apenas inicializa três atributos da própria classe: weightedDbEntityComparator, weightedObjEntityComparator e entityWeights. Todas as atribuições são feitas a campos da classe proprietária, e as únicas referências externas são a instanciação de classes internas (WeightedDbEntityComparator e WeightedObjEntityComparator) e a chamada a Collections.emptyMap(), uma fábrica utilitária padrão. Não há acesso a dados ou chamadas de métodos de outra classe (getters, métodos de objetos alheios), portanto não existe interesse excessivo em outra classe. O construtor trabalha apenas com o estado da própria classe, o que indica distribuição de responsabilidades adequada e ausência de Feature Envy."
+}

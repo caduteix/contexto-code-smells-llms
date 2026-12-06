@@ -1,0 +1,4 @@
+{
+"present": false,
+"justification": "O método copy(final Queue queue) possui apenas uma linha de código: 'return new MessageReferenceImpl(this, queue);'. Ele tem uma única responsabilidade (criar uma cópia da referência associada a outra fila, delegando a lógica ao construtor de cópia), não contém estruturas de controle, laços, condicionais nem múltiplas etapas de processamento. Seu tamanho é mínimo e proporcional à sua responsabilidade, sendo fácil de compreender e manter. Portanto, o code smell Long Method está ausente."
+}

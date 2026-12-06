@@ -1,0 +1,4 @@
+{
+"present": false,
+"justification": "O método atua como um despachante interno (padrão Visitor), invocando majoritariamente métodos da própria classe (visitScan, visitGroupBy, visitFilter, visitProjection e visitDerivedSubquery). As interações com objetos externos restringem-se ao controle básico da pilha de navegação (stack.push e stack.pop) e à verificação do tipo do nó (node.getType()) para roteamento, sem acessar atributos ou encadear múltiplas chamadas de dados ou funcionalidades de outras classes."
+}

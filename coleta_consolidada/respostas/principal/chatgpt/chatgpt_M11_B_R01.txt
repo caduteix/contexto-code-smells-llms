@@ -1,0 +1,4 @@
+{\
+&#x20; "present": true,\
+&#x20; "justification": "O método runWithoutHelp apresenta tamanho excessivo em relação à sua responsabilidade, concentrando a configuração e criação do parser, o gerenciamento de recursos e buffers de saída, a resolução de caminhos, a extração e filtragem de regras e a sincronização da saída do console. Além disso, possui estruturas de controle aninhadas que aumentam a complexidade de leitura. A concentração dessas operações em um único método dificulta sua compreensão e manutenção, caracterizando o code smell Long Method."\
+}

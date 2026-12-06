@@ -1,0 +1,4 @@
+{
+"present": false,
+"justification": "O método tem cerca de 30 linhas e uma única responsabilidade: desserializar a struct alter_table_with_cascade_result a partir do protocolo Thrift. Seu fluxo é simples: lê o início da struct, itera sobre os campos até encontrar STOP, e então lê o fim da struct e valida. O switch tem apenas dois casos (o1 e o2) mais o default, e os dois casos têm estrutura idêntica e curta (instanciar, ler, marcar como definido, ou pular o campo se o tipo não for o esperado). O aninhamento é baixo, não há lógica de negócio complexa, a complexidade ciclomática é pequena e o código é padrão e previsível, por isso é fácil de entender. O tamanho é compatível com sua responsabilidade, e não há trechos que justifiquem extração de métodos."
+}

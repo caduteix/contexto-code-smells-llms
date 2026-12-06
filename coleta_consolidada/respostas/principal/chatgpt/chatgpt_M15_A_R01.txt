@@ -1,0 +1,4 @@
+{\
+&#x20;   "present": false,\
+&#x20;   "justification": "O construtor limita-se a inicializar três atributos da própria classe. A instanciação de objetos de outras classes e a chamada ao método estático Collections.emptyMap() servem exclusivamente à inicialização desses atributos, sem acesso excessivo a dados ou funcionalidades externas. Portanto, não há evidências de Feature Envy."\
+}

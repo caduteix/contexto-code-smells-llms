@@ -1,0 +1,4 @@
+{\
+&#x20; "present": false,\
+&#x20; "justification": "O construtor verifica e inicializa o atributo estático modelPackage, pertencente à própria classe, utilizando apenas uma referência externa, DatatypeRulesTestLanguagePackage.eINSTANCE. Esse acesso é necessário para a inicialização do estado da classe e não representa interesse excessivo em dados ou funcionalidades externas. Portanto, não há evidências de Feature Envy."\
+}

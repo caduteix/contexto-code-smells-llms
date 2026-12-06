@@ -1,0 +1,4 @@
+{
+"present": false,
+"justification": "O método doubleToInt32 possui apenas 9 linhas no total (6 linhas de corpo), baixa complexidade ciclomática (apenas uma estrutura condicional if-else) e uma responsabilidade única e bem definida: arredondar um Double e convertê-lo de forma segura para Integer dentro dos limites de 32 bits. Portanto, seu tamanho é conciso e de fácil compreensão e manutenção."
+}

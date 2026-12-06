@@ -1,0 +1,4 @@
+{
+"present": false,
+"justification": "O construtor DatatypeRulesTestLanguageSwitch() apenas verifica e inicializa o próprio atributo estático modelPackage da classe proprietária utilizando a referência estática DatatypeRulesTestLanguagePackage.eINSTANCE. Não há manipulação excessiva de dados ou invocação de funcionalidades de outra classe que caracterize inadequação na distribuição de responsabilidades."
+}

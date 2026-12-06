@@ -1,0 +1,4 @@
+{\
+&#x20; "present": false,\
+&#x20; "justification": "O construtor apenas inicializa três atributos da própria classe: weightedDbEntityComparator, weightedObjEntityComparator e entityWeights. A instanciação das classes internas e a utilização de Collections.emptyMap() são operações de inicialização do estado do objeto, sem acesso excessivo a dados ou funcionalidades de outras classes. Portanto, não há evidências de Feature Envy no método investigado."\
+}

@@ -1,0 +1,4 @@
+{
+"present": false,
+"justification": "O método tem cerca de 15 linhas e uma única responsabilidade: validar se a estratégia atual pode ser usada em conjunto com a estratégia primária selecionada. O fluxo é linear, com apenas uma estrutura condicional (if) e sem laços ou aninhamento profundo. O número de variáveis locais é pequeno (thisIsSelectedStrategy, useStrategy, failureFormat, validationFailureResults, message) e a lógica é simples: compara a estratégia, monta a mensagem, cria um ValidationResult e o retorna. O tamanho é compatível com a responsabilidade e o método é fácil de entender, portanto não há Long Method."
+}

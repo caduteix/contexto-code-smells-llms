@@ -1,0 +1,4 @@
+{
+"present": false,
+"justification": "O método copy(final Queue queue) possui apenas uma única instrução no seu corpo (return new MessageReferenceImpl(this, queue);), totalizando três linhas de código com a assinatura e o fechamento de bloco. Apresenta complexidade ciclomática mínima (igual a 1), sem estruturas de controle, variáveis locais ou múltiplas responsabilidades, sendo de compreensão imediata e manutenção trivial."
+}

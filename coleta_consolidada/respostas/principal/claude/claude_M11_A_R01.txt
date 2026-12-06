@@ -1,0 +1,4 @@
+{
+"present": false,
+"justification": "O método tem cerca de 35 linhas de código executável (o restante é composto por comentários) e cumpre uma única responsabilidade coesa: parsear os arquivos de build informados e imprimir as regras em stdout via buffer. Seu fluxo é linear e simples: cria o parser, percorre os argumentos, resolve o caminho, obtém o manifesto, filtra por tipo, imprime, faz flush do console e escreve o buffer. A complexidade ciclomática é baixa (um laço for e um if, além de uma lambda trivial), com aninhamento moderado (dois try-with-resources e um for). A lógica pesada está delegada a outros métodos, como printRulesToStdout, getBuildFileManifest e a factory do parser. A maior parte do volume visual vem de comentários explicativos e da construção encadeada do parser, o que não torna o método difícil de compreender ou manter. Portanto, o tamanho não é excessivo em relação à sua responsabilidade."
+}

@@ -1,0 +1,4 @@
+{\
+&#x20; "present": true,\
+&#x20; "justification": "O método apresenta extensão excessiva em relação à sua responsabilidade de recuperar informações de uma página. Concentra diferentes etapas de processamento, incluindo a identificação da versão solicitada, a localização e validação de arquivos, a construção do objeto WikiPage, a recuperação de metadados, a busca alternativa pelo autor, a configuração de propriedades personalizadas e o tratamento de exceções. Além disso, possui múltiplas estruturas condicionais aninhadas, aumentando a complexidade de leitura e manutenção. Essas etapas poderiam ser distribuídas em métodos menores e mais específicos, caracterizando a presença do code smell Long Method."\
+}

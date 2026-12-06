@@ -1,0 +1,4 @@
+{\
+&#x20; "present": true,\
+&#x20; "justification": "O método apresenta tamanho e complexidade excessivos em relação à sua responsabilidade de posicionar o cursor. Além do posicionamento, realiza a seleção e instanciação de diferentes tipos de cursores, tratamento de exceções, verificações condicionais e limpeza de estado. A concentração dessas operações, associada ao aninhamento de estruturas condicionais e aos múltiplos caminhos de execução, dificulta sua compreensão e manutenção, caracterizando o code smell Long Method."\
+}

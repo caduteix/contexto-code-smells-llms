@@ -1,0 +1,4 @@
+{
+"present": false,
+"justification": "O método peek(int n) acessa apenas atributos da própria classe (m_map e m_firstFree) para calcular o índice e retornar o elemento. Não há chamadas a métodos nem acesso a dados de outras classes. A única interação externa é a criação e o lançamento de EmptyStackException, que é tratamento de erro e não demonstra interesse excessivo em dados ou funcionalidades de outra classe. A responsabilidade do método está coerente com a classe em que está definido."
+}

@@ -1,0 +1,4 @@
+{\
+&#x20;   "present": false,\
+&#x20;   "justification": "O método é curto e possui uma única responsabilidade: converter um Double em Integer, verificando se o valor arredondado está dentro dos limites permitidos. Apresenta apenas uma operação de arredondamento e uma estrutura condicional simples, sem aninhamentos ou complexidade excessiva. Seu tamanho é proporcional à sua responsabilidade, não dificultando a compreensão ou a manutenção."\
+}

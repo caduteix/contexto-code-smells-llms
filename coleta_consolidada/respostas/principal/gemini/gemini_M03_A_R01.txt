@@ -1,0 +1,4 @@
+{
+"present": false,
+"justification": "O método atua como uma rotina de parsing e construção de objeto (TtmlRegion), o que é coerente com a responsabilidade de uma classe decodificadora. Embora utilize utilitários (XmlPullParserUtil, Util, Log), constantes (TtmlNode, Cue) e acesse atributos simples dos objetos de parâmetro (ttsExtent.width, ttsExtent.height e cellResolution.rows), essas interações são pontuais e necessárias para converter dados brutos do XML usando as expressões regulares da própria classe (PERCENTAGE_COORDINATES e PIXEL_COORDINATES), não caracterizando interesse excessivo concentrado em dados ou comportamentos de outra classe."
+}

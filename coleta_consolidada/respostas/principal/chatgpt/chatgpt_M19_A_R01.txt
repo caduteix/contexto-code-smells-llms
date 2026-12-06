@@ -1,0 +1,4 @@
+{\
+&#x20; "present": false,\
+&#x20; "justification": "O método possui apenas uma instrução, responsável por criar e retornar uma nova instância de MessageReferenceImpl. Não apresenta tamanho excessivo, estruturas de controle complexas ou múltiplas responsabilidades, sendo simples de compreender e manter."\
+}

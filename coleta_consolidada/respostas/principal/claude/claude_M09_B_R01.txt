@@ -1,0 +1,4 @@
+{
+"present": false,
+"justification": "O método enterBarrier apenas invoca barrier.await() sobre o campo estático barrier, que pertence à própria classe LocalSyncClient, e, em caso de exceção, lança uma SyncException construída com e.toString(). Não há acesso a dados de outra classe por meio de getters ou atributos, e os parâmetros jobId, taskId e superstep nem são usados. A chamada a barrier.await() é a operação central do mecanismo de sincronização que a classe gerencia, e o uso de SyncException serve apenas ao tratamento de erro. Portanto, não há interesse excessivo em dados ou funcionalidades de outra classe em comparação com a própria, e o Feature Envy está ausente."
+}

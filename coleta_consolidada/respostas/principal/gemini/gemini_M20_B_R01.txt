@@ -1,0 +1,4 @@
+{
+"present": false,
+"justification": "O método getTableStatus(Statement) é conciso, possuindo apenas 14 linhas em seu corpo, baixa complexidade ciclomática (um laço while e um laço for aninhado) e uma responsabilidade única e bem definida: executar a consulta 'show table status' e formatar o resultado em uma String, o que torna sua leitura, compreensão e manutenção simples."
+}

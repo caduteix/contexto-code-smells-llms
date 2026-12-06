@@ -1,0 +1,4 @@
+{
+"present": false,
+"justification": "O método é um despachante (dispatcher) de visitor: empilha o nó, usa node.getType() em um switch para escolher qual método visitX da própria classe chamar, e desempilha. O único acesso a dados de outra classe é a leitura do tipo do nó (getType()) e, no caso de erro, de seu nome (getType().name()), usada apenas para decidir o despacho e compor a mensagem de exceção. Todo o trabalho efetivo (visitScan, visitGroupBy, visitFilter, visitProjection, visitDerivedSubquery) é delegado a métodos da própria classe, e os parâmetros node e stack são apenas repassados ou empilhados, sem manipulação da lógica ou do estado interno de LogicalNode ou de Stack. Não há uso excessivo de dados ou funcionalidades de outra classe em relação à própria, portanto Feature Envy está ausente."
+}

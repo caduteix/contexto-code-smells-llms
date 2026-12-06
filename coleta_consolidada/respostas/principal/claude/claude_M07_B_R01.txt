@@ -1,0 +1,4 @@
+{
+"present": false,
+"justification": "O método peek(int n) acessa apenas os campos m_map e m_firstFree, que são membros protegidos herdados de IntVector, a superclasse de IntStack. Como a herança torna esses campos parte do estado da própria classe, o acesso a eles é interno e não constitui interesse por dados de outra classe. O método não invoca métodos nem acessa atributos de objetos de classes externas. Sua lógica (calcular o índice m_firstFree-(1+n) e converter ArrayIndexOutOfBoundsException em EmptyStackException) é coerente com a responsabilidade de uma pilha, que é consultar um elemento a n posições do topo. Portanto, não há indício de que o método esteja mais interessado em outra classe do que na sua própria, e o Feature Envy está ausente."
+}

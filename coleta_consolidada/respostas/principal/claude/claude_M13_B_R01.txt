@@ -1,0 +1,4 @@
+{
+"present": false,
+"justification": "O método build(BlockingQueue<JsonNode> queue) é extremamente curto: possui uma única instrução, um retorno com expressão ternária que escolhe entre instanciar ResumingConsumer ou Consumer conforme o campo isResuming. Não há laços, estruturas condicionais aninhadas, variáveis locais nem múltiplas responsabilidades. Sua única responsabilidade é a criação do objeto adequado (padrão factory/builder), e o tamanho é plenamente compatível com ela, de modo que não há dificuldade de compreensão ou manutenção. Portanto, o code smell Long Method está ausente."
+}

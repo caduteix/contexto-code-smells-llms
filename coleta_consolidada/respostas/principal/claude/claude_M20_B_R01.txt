@@ -1,0 +1,4 @@
+{
+"present": false,
+"justification": "O método getTableStatus tem cerca de 12 linhas de código e uma única responsabilidade: executar 'show table status' e formatar o resultado em uma String. Seu fluxo é linear (uma consulta, um laço while com um for aninhado), com baixa complexidade ciclomática e sem lógica de negócio, tratamento de erros ou ramificações adicionais. O tamanho é compatível com a responsabilidade, e o método é facilmente compreendido e mantido. Portanto, o code smell Long Method está ausente."
+}

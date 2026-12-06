@@ -1,0 +1,4 @@
+{
+"present": false,
+"justification": "O método parseRegionAttributes tem como responsabilidade central realizar o parsing de atributos XML para construir e retornar um objeto TtmlRegion, papel coerente com a classe TtmlDecoder. Para isso, ele utiliza diretamente membros da própria classe proprietária — como as constantes TAG, PERCENTAGE_COORDINATES e PIXEL_COORDINATES — e as classes internas privadas CellResolution e TtsExtent (acessando rows, width e height). As interações externas limitam-se a chamadas a métodos utilitários estáticos (XmlPullParserUtil.getAttributeValue, Util.toLowerInvariant, Log.w), leitura de constantes de definição (TtmlNode e Cue) e instanciação do DTO de retorno (TtmlRegion), não havendo manipulação excessiva de estado ou comportamento de outra classe que justifique mover o método."
+}

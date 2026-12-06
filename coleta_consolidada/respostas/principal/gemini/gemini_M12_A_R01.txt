@@ -1,0 +1,4 @@
+{
+"present": false,
+"justification": "O método possui um corpo curto, com apenas 14 linhas executáveis, baixa complexidade ciclomática (apenas uma estrutura condicional if) e uma responsabilidade única e bem definida: verificar se uma estratégia secundária está habilitada quando outra estratégia primária foi selecionada, retornando o resultado da falha de validação correspondente. O fluxo é direto e de fácil leitura e manutenção."
+}

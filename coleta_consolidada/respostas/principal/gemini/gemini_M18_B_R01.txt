@@ -1,0 +1,4 @@
+{
+"present": true,
+"justification": "O método getPageInfo possui cerca de 80 linhas e concentra múltiplas responsabilidades distintas em diferentes níveis de abstração: (1) resolução da versão efetiva da página comparando com LATEST_VERSION e a versão mais recente; (2) obtenção ou instanciação de WikiPage por dois caminhos distintos (delegação à superclasse para a versão atual ou busca e validação de diretório/arquivo no diretório OLD para versões antigas); e (3) carregamento de propriedades (incluindo fallback para propriedades legadas via getHeritagePageProperties), preenchimento de metadados (autor, changenote e propriedades customizadas) e tratamento de IOException. Essa combinação de blocos condicionais aninhados e sub-tarefas heterogêneas torna o método extenso e dificulta sua leitura e manutenção."
+}

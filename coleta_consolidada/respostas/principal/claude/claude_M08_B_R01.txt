@@ -1,0 +1,4 @@
+{
+"present": false,
+"justification": "O método investigado é o construtor DatatypeRulesTestLanguageSwitch(). Ele contém apenas uma verificação de nulidade do campo estático modelPackage, que pertence à própria classe, seguida de uma única atribuição a esse campo. O único acesso a outra classe é a leitura de DatatypeRulesTestLanguagePackage.eINSTANCE, usada como valor de inicialização (padrão singleton gerado automaticamente pelo EMF). Esse acesso não manipula dados ou comportamentos da classe externa, pois não chama métodos nem lê vários atributos dela. Em relação à própria classe, o método usa o campo modelPackage duas vezes (leitura e escrita), enquanto usa a classe externa apenas uma vez. Assim, não há interesse excessivo em dados ou funcionalidades de outra classe, e a responsabilidade do método (inicializar o estado da própria classe) está bem alocada."
+}

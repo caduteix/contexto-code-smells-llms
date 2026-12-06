@@ -1,0 +1,4 @@
+{
+"present": false,
+"justification": "O método tem cerca de 12 linhas de código, com um laço aninhado simples (while com for) e complexidade ciclomática baixa (dois pontos de decisão). Ele cumpre uma única responsabilidade: executar a consulta 'show table status' e formatar o resultado em uma String. Não há trechos que exijam extração para métodos auxiliares, nem excesso de variáveis locais ou lógica misturada. O tamanho é compatível com a responsabilidade, e o método é fácil de compreender e manter."
+}

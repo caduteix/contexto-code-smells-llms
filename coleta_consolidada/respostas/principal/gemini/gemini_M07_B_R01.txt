@@ -1,0 +1,4 @@
+{
+"present": false,
+"justification": "O método peek(int n) não apresenta Feature Envy, pois não acessa dados ou funcionalidades de objetos de outras classes externas. Ele manipula apenas os atributos protegidos m_map e m_firstFree, que são herdados diretamente da superclasse IntVector e compõem o estado interno da própria instância de IntStack. Além disso, o cálculo do índice relativo ao topo da pilha (m_firstFree - (1 + n)) e o lançamento de EmptyStackException representam comportamento intrínseco à responsabilidade de IntStack, e não uma lógica deslocada de outra classe."
+}

@@ -1,0 +1,4 @@
+{
+"present": false,
+"justification": "O método é um construtor sem parâmetros que apenas inicializa os atributos da própria classe: atribui novas instâncias de WeightedDbEntityComparator e WeightedObjEntityComparator e um mapa vazio (Collections.emptyMap()) a this.weightedDbEntityComparator, this.weightedObjEntityComparator e this.entityWeights. Todas as atribuições são a membros da própria classe, e as únicas referências externas são as chamadas aos construtores dos comparadores e a um método utilitário estático para criar um mapa vazio. Não há acesso a getters, setters, atributos ou comportamentos de outros objetos, nem lógica que manipule dados alheios mais do que os próprios. Trata-se de inicialização padrão de estado, sem interesse excessivo em outra classe, portanto sem indício de Feature Envy."
+}

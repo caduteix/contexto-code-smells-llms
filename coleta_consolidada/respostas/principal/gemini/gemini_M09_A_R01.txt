@@ -1,0 +1,4 @@
+{
+"present": false,
+"justification": "O método enterBarrier não acessa dados nem invoca funcionalidades excessivas de outras classes; ele apenas aciona o método await() no atributo interno barrier da própria classe e, em caso de exceção, instancia e lança SyncException utilizando e.toString(), sem sequer manipular os parâmetros externos recebidos (jobId, taskId e superstep)."
+}

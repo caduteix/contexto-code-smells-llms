@@ -1,0 +1,4 @@
+{\
+&#x20;   "present": false,\
+&#x20;   "justification": "O método possui uma única instrução de retorno que utiliza um operador ternário para selecionar e instanciar um dos dois tipos de Consumer, conforme o valor de isResuming. Sua implementação é curta, apresenta baixa complexidade e possui uma responsabilidade bem definida. O tamanho do método é proporcional à sua finalidade, não apresentando características que dificultem sua compreensão ou manutenção."\
+}

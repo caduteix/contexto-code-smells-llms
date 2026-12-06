@@ -1,0 +1,4 @@
+{\
+&#x20;   "present": false,\
+&#x20;   "justification": "O método possui tamanho reduzido, fluxo de controle simples e uma única responsabilidade: arredondar um valor Double e convertê-lo para Integer quando estiver dentro dos limites permitidos. A estrutura condicional é suficiente para tratar os resultados possíveis, sem comprometer a compreensão ou a manutenção do código."\
+}

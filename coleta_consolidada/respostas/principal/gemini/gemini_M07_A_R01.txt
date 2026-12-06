@@ -1,0 +1,4 @@
+{
+"present": false,
+"justification": "O método peek(int n) utiliza exclusivamente atributos internos da própria classe (m_map e m_firstFree) e seu parâmetro local (n) para acessar o elemento da pilha, não demonstrando interesse ou acesso a dados e métodos de outras classes (limitando-se apenas a lançar EmptyStackException no bloco catch)."
+}

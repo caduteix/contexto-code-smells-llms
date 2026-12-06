@@ -1,0 +1,4 @@
+{
+"present": false,
+"justification": "O método read tem cerca de 30 linhas e uma única responsabilidade: desserializar o resultado de uma chamada Thrift, lendo os campos o1 e o2. A estrutura é um laço while com um switch de apenas dois casos mais o default. Cada caso segue o mesmo padrão curto: verifica o tipo, instancia a exceção, chama read e marca o campo como definido, ou então ignora o campo com skip. O nível de aninhamento é baixo (laço, switch e if). Não há lógica de negócio, variáveis locais em excesso nem blocos que pudessem ser extraídos para métodos menores. Trata-se de código gerado pelo Thrift, com estrutura padronizada, previsível e fácil de compreender. O tamanho é compatível com a responsabilidade, então o método não caracteriza Long Method."
+}

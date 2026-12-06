@@ -1,0 +1,4 @@
+{\
+&#x20; "present": false,\
+&#x20; "justification": "O método utiliza o objeto node apenas para identificar seu tipo e encaminhar a execução aos métodos especializados de visita da própria classe. As operações sobre stack servem exclusivamente ao gerenciamento da travessia dos nós. Não há acesso excessivo a dados ou funcionalidades de outra classe, nem evidências de que a responsabilidade do método deveria pertencer a uma classe externa."\
+}

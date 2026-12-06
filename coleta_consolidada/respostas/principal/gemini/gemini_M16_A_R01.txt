@@ -1,0 +1,4 @@
+{
+"present": true,
+"justification": "O método não acessa nenhum atributo da sua própria classe e invoca apenas um método auxiliar local (validateRowValues), enquanto realiza inúmeras chamadas a métodos de classes externas — especialmente IndexableAdapter (getNumRows, getDimensionNames, getMetricNames, getRows), RowIterator (moveToNext, getPointer) e RowPointer (getRowNum) — para inspecionar e comparar diretamente os dados internos dos dois adaptadores."
+}

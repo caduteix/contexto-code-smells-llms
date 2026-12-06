@@ -1,0 +1,4 @@
+{
+"present": false,
+"justification": "O método afterValue(K key, V value) possui tamanho reduzido e proporcional à sua responsabilidade única de posicionar o cursor composto (containerCursor e dupsCursor) imediatamente após o par chave-valor especificado. Desconsiderando o bloco de comentários explicativos e a formatação de chaves em linhas separadas, o método contém apenas cerca de 26 linhas de código executável, baixa complexidade ciclomática, aninhamento raso (no máximo 3 níveis) e fluxo de controle claro e linear, não apresentando extensão excessiva que dificulte sua compreensão ou manutenção."
+}

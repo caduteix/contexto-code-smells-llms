@@ -1,0 +1,4 @@
+{\
+&#x20; "present": true,\
+&#x20; "justification": "O método afterValue apresenta extensão excessiva e múltiplas etapas de processamento concentradas em uma única implementação. Ele realiza o posicionamento do cursor principal, a atualização da tupla, a criação de diferentes tipos de cursores, o tratamento de exceções, a comparação de chaves e a limpeza do estado interno. A presença de estruturas condicionais aninhadas e retornos antecipados aumenta a complexidade do fluxo de execução, dificultando sua compreensão e manutenção. Parte dessa lógica poderia ser extraída para métodos auxiliares, tornando o método mais conciso e legível."\
+}

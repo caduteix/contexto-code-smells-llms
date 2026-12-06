@@ -1,0 +1,4 @@
+{\
+&#x20; "present": false,\
+&#x20; "justification": "O método possui como responsabilidade principal interpretar, validar e converter atributos XML para construir um objeto TtmlRegion. Embora acesse diretamente os atributos width e height de TtsExtent e rows de CellResolution, esses acessos são pontuais e necessários para a normalização das coordenadas e o cálculo da altura do texto. O método também utiliza padrões de expressão regular, constantes e classes utilitárias para executar sua responsabilidade de processamento. Não há concentração excessiva de acessos a dados ou funcionalidades de uma única classe externa que indique uma distribuição inadequada de responsabilidades. Portanto, não há evidências suficientes para caracterizar Feature Envy."\
+}

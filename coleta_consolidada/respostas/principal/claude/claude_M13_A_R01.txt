@@ -1,0 +1,4 @@
+{
+"present": false,
+"justification": "O método build possui apenas uma instrução (um return com operador ternário) distribuída em poucas linhas. Sua única responsabilidade é instanciar e retornar o Consumer adequado, ResumingConsumer ou Consumer, conforme o valor de isResuming. Não há laços, blocos condicionais extensos, variáveis locais, múltiplas responsabilidades ou lógica complexa, e o código é curto, coeso e de fácil compreensão. Portanto, o tamanho do método é compatível com sua responsabilidade, e o code smell Long Method não está presente."
+}

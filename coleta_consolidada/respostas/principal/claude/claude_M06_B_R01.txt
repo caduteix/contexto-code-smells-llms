@@ -1,0 +1,4 @@
+{
+"present": false,
+"justification": "O método doubleToInt32 possui apenas 7 linhas de código efetivo: arredonda o valor com Math.round, verifica por meio de um único if/else se o resultado está dentro do intervalo de Integer e retorna o valor convertido ou null. Tem uma única responsabilidade bem definida (conversão de Double para Integer com checagem de limites), complexidade ciclomática baixa (um único ponto de decisão composto), sem laços, sem aninhamento profundo e com poucas variáveis locais. Seu tamanho é compatível com sua responsabilidade e não dificulta a compreensão ou a manutenção."
+}

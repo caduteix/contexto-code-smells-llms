@@ -1,0 +1,4 @@
+{
+"present": false,
+"justification": "O método analisado é um construtor que realiza apenas a inicialização de um atributo da própria classe (modelPackage) caso ele esteja nulo, utilizando uma única referência estática externa (DatatypeRulesTestLanguagePackage.eINSTANCE). Não há manipulação excessiva de dados ou invocação de funcionalidades de outra classe que caracterize Feature Envy."
+}

@@ -1,0 +1,4 @@
+{
+"present": false,
+"justification": "O método orquestra a serialização em JSON, e não há interesse excessivo em dados de outra classe. As chamadas a JSONWriter (object, key, value, array, endArray, endObject) são o uso normal de um writer para produzir a saída, e não manipulação de dados internos de outra classe. Os acessos à classe própria são this.getServices(filter), getStatusLine(allServices) e serviceInfo(...), que delegam a lógica a métodos da própria classe. O parâmetro ServiceReference é apenas verificado contra null e encapsulado em um array, sem que o método consulte seus atributos ou comportamentos. As demais interações são o acesso a allServices.length e a passagem de parâmetros. Portanto, o método não demonstra maior interesse em outra classe do que na própria, e a responsabilidade parece adequadamente distribuída."
+}

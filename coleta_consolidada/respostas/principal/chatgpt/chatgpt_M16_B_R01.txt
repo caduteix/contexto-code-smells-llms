@@ -1,0 +1,4 @@
+{\
+&#x20; "present": true,\
+&#x20; "justification": "O método utiliza predominantemente dados e funcionalidades externas, especialmente da interface IndexableAdapter, por meio de chamadas recorrentes a getNumRows(), getDimensionNames(), getMetricNames() e getRows(). Também acessa funcionalidades de RowIterator e RowPointer para percorrer e comparar registros. Em contrapartida, não acessa atributos da própria classe IndexIO e utiliza apenas um método auxiliar interno, validateRowValues(). Essa predominância de acessos externos indica interesse excessivo nas funcionalidades de outros tipos, caracterizando Feature Envy."\
+}

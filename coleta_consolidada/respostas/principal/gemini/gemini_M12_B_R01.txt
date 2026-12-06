@@ -1,0 +1,4 @@
+{
+"present": false,
+"justification": "O método validate possui apenas 16 linhas de código (12 linhas efetivas de implementação), baixa complexidade ciclomática (apenas uma estrutura condicional if simples, sem laços ou aninhamentos) e uma única responsabilidade bem definida: verificar se uma estratégia booleana de credenciais está ativada quando não é a estratégia primária selecionada, retornando uma lista com o resultado da falha de validação ou null. Portanto, o método é conciso, legível e de fácil manutenção, não apresentando o code smell Long Method."
+}

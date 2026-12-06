@@ -1,0 +1,4 @@
+{
+"present": false,
+"justification": "O método build(BlockingQueue queue) possui apenas cinco linhas no total e consiste em uma única instrução de retorno com um operador ternário simples. Sua responsabilidade é única, direta e de fácil compreensão e manutenção, não apresentando tamanho excessivo que caracterize o code smell Long Method."
+}

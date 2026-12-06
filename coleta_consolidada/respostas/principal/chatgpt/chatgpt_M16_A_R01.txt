@@ -1,0 +1,4 @@
+{\
+&#x20; "present": false,\
+&#x20; "justification": "Embora o método acesse frequentemente funcionalidades de IndexableAdapter, RowIterator e RowPointer, esses acessos são necessários para comparar dois segmentos de maneira simétrica. Sua responsabilidade consiste em coordenar a validação da quantidade de linhas, dos nomes das dimensões e métricas e da correspondência entre registros, delegando a validação dos valores ao método validateRowValues. A utilização de métodos externos representa uma dependência funcional inerente à operação de comparação, não constituindo, por si só, evidência de uma distribuição inadequada de responsabilidades. Portanto, o código disponibilizado não apresenta evidências suficientes para caracterizar Feature Envy."\
+}

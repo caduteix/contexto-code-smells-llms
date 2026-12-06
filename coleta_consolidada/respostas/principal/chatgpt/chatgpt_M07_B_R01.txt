@@ -1,0 +1,4 @@
+{\
+&#x20; "present": false,\
+&#x20; "justification": "O método peek(int n) acessa os atributos protegidos m_map e m_firstFree, herdados da superclasse IntVector, que integram o estado da própria instância de IntStack. Esses atributos são utilizados para calcular a posição de um elemento em relação ao topo da pilha e retorná-lo, uma responsabilidade coerente com a classe proprietária. Embora os atributos sejam declarados na superclasse, seu acesso por herança não caracteriza interesse excessivo nos dados ou nas funcionalidades de outra classe."\
+}

@@ -1,0 +1,7 @@
+﻿plataforma,modelo,modo,smell,n_casos_amostra,n_pares_nao_previstos,n_previstos,n_pares_validos,n_pares_perdidos,n_perdas_a,n_perdas_b,n_negativos,fp_vn,vn_fp,fp_fp,vn_vn
+chatgpt,GPT‑6.2,Medium,feature_envy,10,0,10,10,0,0,0,5,0,0,0,5
+chatgpt,GPT‑6.2,Medium,long_method,10,0,10,10,0,0,0,5,0,0,0,5
+gemini,Gemini 4 Hydrogen,Padrao,feature_envy,10,0,10,10,0,0,0,5,0,0,0,5
+gemini,Gemini 4 Hydrogen,Padrao,long_method,10,0,10,10,0,0,0,5,0,0,0,5
+claude,Claude Sonnet 5.5,Médio,feature_envy,10,0,10,10,0,0,0,5,0,0,0,5
+claude,Claude Sonnet 5.5,Médio,long_method,10,0,10,10,0,0,0,5,0,0,0,5

@@ -1,0 +1,4 @@
+{
+"present": false,
+"justification": "O método build(BlockingQueue queue) possui apenas uma única instrução de retorno (expressão ternária distribuída em 3 linhas no corpo do método) e executa uma responsabilidade única e bem definida: instanciar ResumingConsumer ou Consumer conforme o estado do atributo isResuming. Não há excesso de linhas, complexidade ciclomática elevada ou múltiplas responsabilidades que dificultem sua compreensão ou manutenção."
+}

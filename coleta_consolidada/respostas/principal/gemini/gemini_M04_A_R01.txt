@@ -1,0 +1,4 @@
+{
+"present": false,
+"justification": "O método afterValue possui extensão reduzida (cerca de 25 linhas executáveis, descontando comentários em bloco, linhas em branco e chaves de abertura) e mantém uma única responsabilidade coesa: posicionar o cursor imediatamente após o par (key, value) informado, inicializando o cursor interno adequado (ArrayTreeCursor ou KeyBTreeCursor) ou limpando o estado caso não haja próximo elemento. Embora contenha condicionais aninhadas e um bloco try-catch, o fluxo é curto, linear e de fácil compreensão e manutenção."
+}

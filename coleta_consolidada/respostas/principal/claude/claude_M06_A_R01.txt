@@ -1,0 +1,4 @@
+{
+"present": false,
+"justification": "O método doubleToInt32 é curto, com apenas 7 linhas de código. Ele executa uma única tarefa: arredondar um Double para long e convertê-lo para int, retornando null caso o valor esteja fora do intervalo de Integer. Possui uma única estrutura condicional (if/else), sem laços, sem aninhamento profundo e sem múltiplas variáveis ou etapas de lógica. O tamanho é compatível com sua responsabilidade, e o método é fácil de compreender e manter, portanto não há indício de Long Method."
+}

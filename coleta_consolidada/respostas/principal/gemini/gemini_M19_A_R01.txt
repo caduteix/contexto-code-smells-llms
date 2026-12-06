@@ -1,0 +1,4 @@
+{
+"present": false,
+"justification": "O método copy(final Queue queue) possui apenas uma única instrução de retorno que instancia um novo objeto MessageReferenceImpl, apresentando tamanho mínimo, responsabilidade única e ausência de estruturas condicionais ou de repetição que dificultem sua compreensão ou manutenção."
+}

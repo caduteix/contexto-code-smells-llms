@@ -1,0 +1,4 @@
+{
+"present": false,
+"justification": "O método verifyReply possui apenas 6 linhas de corpo (8 linhas no total considerando assinatura e fechamento), baixa complexidade ciclomática (apenas uma estrutura condicional simples) e uma única responsabilidade bem definida: decodificar o hash em Base64, verificar sua validade e lançar uma exceção caso a verificação falhe. Portanto, não apresenta tamanho excessivo nem dificuldade de compreensão ou manutenção."
+}

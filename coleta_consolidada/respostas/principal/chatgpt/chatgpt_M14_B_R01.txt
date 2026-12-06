@@ -1,0 +1,4 @@
+{\
+&#x20; "present": false,\
+&#x20; "justification": "O método utiliza node.getType() para identificar o tipo do nó e delegar seu processamento aos métodos especializados da própria classe SQLBuilder. As operações externas sobre Stack limitam-se ao gerenciamento da pilha de visitação, enquanto a criação de exceções trata tipos de nós não suportados. Não há acesso excessivo a dados ou funcionalidades de outra classe. O método concentra-se na coordenação do processamento dos nós, responsabilidade coerente com sua classe proprietária, não caracterizando Feature Envy."\
+}

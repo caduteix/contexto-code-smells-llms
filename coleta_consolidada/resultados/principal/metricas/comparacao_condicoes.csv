@@ -1,0 +1,7 @@
+﻿plataforma,modelo,modo,smell,n_casos_amostra,n_pares_nao_previstos,n_previstos,n_pares_validos,n_pares_perdidos,n_perdas_a,n_perdas_b,vp_a,vp_b,delta_vp,vn_a,vn_b,delta_vn,fp_a,fp_b,delta_fp,fn_a,fn_b,delta_fn,fpr_a,fpr_b,delta_fpr_pp,precisao_a,precisao_b,delta_precisao,recall_a,recall_b,delta_recall,f1_a,f1_b,delta_f1
+chatgpt,GPT‑6.2,Medium,feature_envy,10,0,10,10,0,0,0,1,2,1,5,5,0,0,0,0,4,3,-1,0.0,0.0,0.0,1.0,1.0,0.0,0.2,0.4,0.2,0.33333333333333337,0.5714285714285715,0.23809523809523814
+chatgpt,GPT‑6.2,Medium,long_method,10,0,10,10,0,0,0,2,3,1,5,5,0,0,0,0,3,2,-1,0.0,0.0,0.0,1.0,1.0,0.0,0.4,0.6,0.19999999999999996,0.5714285714285715,0.7499999999999999,0.17857142857142838
+gemini,Gemini 4 Hydrogen,Padrao,feature_envy,10,0,10,10,0,0,0,2,2,0,5,5,0,0,0,0,3,3,0,0.0,0.0,0.0,1.0,1.0,0.0,0.4,0.4,0.0,0.5714285714285715,0.5714285714285715,0.0
+gemini,Gemini 4 Hydrogen,Padrao,long_method,10,0,10,10,0,0,0,1,1,0,5,5,0,0,0,0,4,4,0,0.0,0.0,0.0,1.0,1.0,0.0,0.2,0.2,0.0,0.33333333333333337,0.33333333333333337,0.0
+claude,Claude Sonnet 5.5,Médio,feature_envy,10,0,10,10,0,0,0,3,3,0,5,5,0,0,0,0,2,2,0,0.0,0.0,0.0,1.0,1.0,0.0,0.6,0.6,0.0,0.7499999999999999,0.7499999999999999,0.0
+claude,Claude Sonnet 5.5,Médio,long_method,10,0,10,10,0,0,0,1,0,-1,5,5,0,0,0,0,4,5,1,0.0,0.0,0.0,1.0,indefinida,indefinida,0.2,0.0,-0.2,0.33333333333333337,indefinida,indefinida

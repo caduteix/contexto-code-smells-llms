@@ -1,0 +1,4 @@
+{
+"present": false,
+"justification": "O método runWithoutHelp apresenta tamanho reduzido (cerca de 33 linhas de código executável e menos de 20 instruções efetivas) e baixa complexidade estrutural (apenas um laço for e uma condicional if). Além disso, mantém coesão clara ao atuar exclusivamente como orquestrador da execução do comando: inicializa o parser e os fluxos de saída em buffer, itera sobre os arquivos informados delegando o processamento e a formatação das regras a métodos auxiliares dedicados (como printRulesToStdout) e descarrega a saída no console, não comprometendo a compreensão ou a manutenção."
+}

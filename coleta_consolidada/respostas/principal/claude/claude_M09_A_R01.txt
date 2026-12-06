@@ -1,0 +1,4 @@
+{
+"present": false,
+"justification": "O método enterBarrier apenas delega a chamada a barrier.await() e converte qualquer exceção em SyncException. Não acessa dados ou comportamentos de outra classe de forma excessiva: há uma única invocação a um objeto externo (barrier), que parece ser um campo da própria classe, e o tratamento de exceção usa apenas o objeto de exceção capturado. Os parâmetros jobId, taskId e superstep não são utilizados. Não há sequência de chamadas a getters ou manipulação intensa de estado alheio, nem lógica que pudesse ser movida para a classe de barrier. Trata-se de uma simples delegação, e não de um interesse desproporcional em outra classe em relação à própria."
+}

@@ -1,0 +1,4 @@
+{\
+&#x20; "present": false,\
+&#x20; "justification": "Embora o método realize acessos recorrentes a HoodieTable e aos objetos retornados por getActiveTimeline(), esses acessos estão relacionados à coordenação das etapas de finalização da restauração. O método também utiliza atributos da própria classe, como jsc, config, metrics e fs, além de processar estatísticas, atualizar métricas, gerar metadados e coordenar a limpeza de arquivos. As interações com classes externas representam predominantemente delegações de responsabilidades, sem evidências suficientes de interesse excessivo nos dados ou funcionalidades de uma classe específica que justifiquem a classificação como Feature Envy."\
+}

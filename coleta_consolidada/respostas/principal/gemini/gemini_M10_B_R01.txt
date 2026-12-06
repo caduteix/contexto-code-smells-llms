@@ -1,0 +1,4 @@
+{
+"present": false,
+"justification": "O método verifyReply(String base64Hash, String msg, SecretKey key) possui apenas 6 linhas em seu corpo, baixa complexidade ciclomática (apenas uma estrutura condicional if) e executa uma única responsabilidade bem definida e coesa: decodificar o hash em Base64, delegar a verificação para verifyHash e lançar uma IOException caso a validação falhe. Portanto, não apresenta tamanho excessivo nem dificuldade de compreensão ou manutenção."
+}

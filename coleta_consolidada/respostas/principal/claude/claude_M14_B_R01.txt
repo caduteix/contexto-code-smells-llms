@@ -1,0 +1,4 @@
+{
+"present": false,
+"justification": "O método visit atua como um dispatcher: empilha o nó, usa node.getType() em um switch para escolher qual método da própria classe SQLBuilder chamar (visitScan, visitGroupBy, visitFilter, visitProjection, visitDerivedSubquery), faz cast do nó e desempilha. Os únicos acessos a outra classe são node.getType() (uma única vez, e na exceção o node.getType().name()) e o uso de Stack, que é a estrutura de controle do percurso. Não há acesso encadeado a dados de LogicalNode nem manipulação de seu estado. Toda a lógica de geração de SQL (uso de ctx.sb, sqlExprGen, acesso aos getters de cada tipo de nó) está delegada aos métodos da própria SQLBuilder. O método, portanto, não demonstra interesse excessivo em dados ou funcionalidades de outra classe; a dependência de LogicalNode é apenas a necessária para o despacho do padrão Visitor, e a responsabilidade está adequadamente alocada na classe proprietária."
+}

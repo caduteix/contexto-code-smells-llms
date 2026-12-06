@@ -1,0 +1,4 @@
+{
+"present": false,
+"justification": "O método verifyReply(String base64Hash, String msg, SecretKey key) é curto, com apenas três instruções efetivas: decodificar o hash Base64, chamar verifyHash para comparar e lançar IOException se a verificação falhar. Possui responsabilidade única e bem definida (verificar a resposta contra o hash), complexidade ciclomática baixa (um único if) e delega o trabalho pesado a métodos auxiliares. Seu tamanho é compatível com sua responsabilidade, sem excesso de linhas, sem blocos aninhados e sem lógica que dificulte a compreensão ou a manutenção."
+}

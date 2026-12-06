@@ -1,0 +1,4 @@
+{
+"present": false,
+"justification": "O método writeJSON coordena a geração de saída utilizando principalmente métodos da própria classe (this.getServices, getStatusLine e serviceInfo) e arrays locais. O uso do objeto JSONWriter (object, key, value, array, endArray, endObject) caracteriza apenas a utilização padrão de uma classe utilitária de serialização/formatação para estruturar a resposta, não configurando interesse excessivo em dados ou regras de negócio de outra classe."
+}

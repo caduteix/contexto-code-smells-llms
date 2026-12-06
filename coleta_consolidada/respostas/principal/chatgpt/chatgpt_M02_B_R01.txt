@@ -1,0 +1,4 @@
+{\
+&#x20;   "present": false,\
+&#x20;   "justification": "O método utiliza JSONWriter como uma ferramenta de serialização, sem acessar diretamente seus atributos internos ou assumir responsabilidades pertencentes a essa classe. Embora realize diversas chamadas aos métodos de JSONWriter, utiliza funcionalidades da própria classe ServicesServlet, como getServices, getStatusLine e serviceInfo, para obter, organizar e representar os dados dos serviços. As interações externas são coerentes com sua responsabilidade de gerar uma representação JSON, não caracterizando interesse excessivo em outra classe."\
+}

@@ -1,0 +1,4 @@
+{
+"present": false,
+"justification": "O método validate possui cerca de 15 linhas e executa uma única responsabilidade: verificar se a estratégia booleana está habilitada sem ser a estratégia primária selecionada e, em caso afirmativo, produzir um ValidationResult de falha. A lógica é linear, com um único condicional e sem laços, ramificações aninhadas ou múltiplos níveis de abstração. O restante do corpo apenas monta a mensagem e o resultado por meio de chamadas encadeadas ao Builder. O tamanho é compatível com a responsabilidade e o método é fácil de compreender e manter, portanto não há excesso que caracterize Long Method."
+}

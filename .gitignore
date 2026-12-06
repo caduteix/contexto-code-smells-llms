@@ -55,9 +55,11 @@ Thumbs.db
 /revisao_pendencias_contexto.txt
 /scripts_contexto.txt
 
-# Consolidação das coletas experimentais
+# Coletas recebidas antes da consolidação
 /coletas_recebidas/
-/coleta_consolidada/
+
+# Pacotes compactados locais
+/coleta_consolidada*.zip
 
 # Artefatos intermediários da preparação experimental
 /dados/amostras/candidatas_referencias_principal.json

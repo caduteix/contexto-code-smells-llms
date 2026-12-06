@@ -1,0 +1,4 @@
+{
+"present": false,
+"justification": "O método possui apenas 15 linhas de código e uma responsabilidade única e bem definida: executar a consulta 'show table status' e formatar o resultado em uma String. Sua lógica é concisa, coesa e de fácil compreensão e manutenção, não apresentando tamanho ou complexidade excessivos."
+}

@@ -1,0 +1,4 @@
+{\
+&#x20; "present": false,\
+&#x20; "justification": "O método apresenta tamanho reduzido e uma responsabilidade bem definida: consultar o estado das tabelas e formatar os resultados em uma representação textual. Embora utilize dois laços de repetição aninhados, eles são necessários para percorrer as linhas e colunas do resultado da consulta. O fluxo de execução é simples e coeso, sem excesso de instruções ou responsabilidades distintas que comprometam sua compreensão e manutenção."\
+}

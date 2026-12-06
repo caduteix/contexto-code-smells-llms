@@ -1,0 +1,4 @@
+{
+"present": true,
+"justification": "O método getPageInfo possui cerca de 80 linhas e concentra múltiplas responsabilidades distintas em um único fluxo de execução, com até três níveis de aninhamento condicional e tratamento de exceções. Observa-se claramente a divisão em dois blocos lógicos independentes — inclusive delimitados por comentários explicativos: (1) a localização e instanciação do objeto WikiPage conforme a versão solicitada (versão mais recente via superclasse ou busca em diretório histórico no sistema de arquivos) e (2) o carregamento e preenchimento de metadados e propriedades (autor, histórico de propriedades legadas, nota de alteração e atributos customizados). Essa extensão e o acúmulo de tarefas prejudicam a legibilidade e indicam a necessidade de decomposição em métodos menores."
+}

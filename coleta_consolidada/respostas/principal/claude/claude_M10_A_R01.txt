@@ -1,0 +1,4 @@
+{
+"present": false,
+"justification": "O método verifyReply possui apenas poucas linhas executáveis (duas atribuições e uma verificação condicional) e uma única responsabilidade: decodificar o hash em Base64, validá-lo com verifyHash e lançar uma IOException caso a verificação falhe. Não há laços, ramificações complexas, múltiplos níveis de aninhamento nem mistura de responsabilidades, e a lógica pesada é delegada a outro método (verifyHash). O tamanho é compatível com sua responsabilidade e o método é fácil de entender e manter, portanto não caracteriza Long Method."
+}

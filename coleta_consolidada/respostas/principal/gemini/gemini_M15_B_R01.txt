@@ -1,0 +1,4 @@
+{
+"present": false,
+"justification": "O construtor WeightedAshwoodEntitySorter() atua exclusivamente na inicialização dos atributos da própria classe (this.weightedDbEntityComparator, this.weightedObjEntityComparator e this.entityWeights), instanciando suas classes internas privadas e utilizando apenas uma chamada utilitária padrão (Collections.emptyMap()). Não há acesso excessivo a dados ou funcionalidades de outras classes."
+}

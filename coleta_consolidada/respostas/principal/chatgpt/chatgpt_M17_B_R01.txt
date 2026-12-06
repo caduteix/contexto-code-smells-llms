@@ -1,0 +1,4 @@
+{\
+&#x20; "present": false,\
+&#x20; "justification": "O método finishRestore utiliza atributos da própria classe HoodieWriteClient, como config, jsc, metrics, fs e logger, para coordenar a finalização da restauração. Embora realize chamadas a HoodieTable, HoodieActiveTimeline, HoodieRollbackStat, AvroUtils e FSUtils, essas interações estão distribuídas entre diferentes classes e correspondem à delegação de responsabilidades específicas, como obtenção de estatísticas, atualização de métricas, persistência de metadados e limpeza de arquivos. Não há interesse excessivo nos dados ou comportamentos de uma classe externa específica que indique inadequação na distribuição de responsabilidades. Portanto, não há evidências suficientes para caracterizar Feature Envy."\
+}

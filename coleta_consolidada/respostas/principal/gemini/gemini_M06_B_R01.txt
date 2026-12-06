@@ -1,0 +1,4 @@
+{
+"present": false,
+"justification": "O método doubleToInt32 possui apenas 9 linhas no total (7 linhas de corpo e 4 instruções executáveis), mantendo uma única responsabilidade bem definida: arredondar o valor Double recebido e verificar se ele está dentro dos limites de Integer antes de realizar a conversão. Sua estrutura é simples, direta e de fácil compreensão e manutenção, não apresentando tamanho excessivo."
+}

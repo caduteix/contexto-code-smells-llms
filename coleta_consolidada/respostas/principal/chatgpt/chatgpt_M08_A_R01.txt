@@ -1,0 +1,4 @@
+{\
+&#x20; "present": false,\
+&#x20; "justification": "O construtor verifica se o atributo modelPackage é nulo e, nesse caso, inicializa-o com a instância estática eINSTANCE da classe DatatypeRulesTestLanguagePackage. O acesso à outra classe é pontual e destinado à inicialização de um atributo próprio, não caracterizando interesse excessivo em dados ou funcionalidades externas."\
+}

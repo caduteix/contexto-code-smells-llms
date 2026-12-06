@@ -1,0 +1,4 @@
+{\
+&#x20; "present": true,\
+&#x20; "justification": "O método acessa repetidamente dados e funcionalidades das classes SLARegistrationBean e SLACalcStatus, concentrando sua lógica na leitura, validação e atualização de atributos de objetos externos, como duração esperada, horários e configurações de SLA. Não há acesso observável a atributos ou métodos da própria classe. Essa dependência predominante de dados externos indica que parte da responsabilidade de atualização poderia ser encapsulada na classe SLARegistrationBean, caracterizando Feature Envy."\
+}

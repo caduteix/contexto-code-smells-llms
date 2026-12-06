@@ -1,0 +1,4 @@
+{\
+&#x20;   "present": false,\
+&#x20;   "justification": "O método utiliza os atributos m_map e m_firstFree, aparentemente pertencentes à própria classe, para acessar um elemento por meio de um índice calculado. A utilização de classes externas limita-se ao tratamento de exceções, não caracterizando interesse excessivo em dados ou funcionalidades de outra classe. Portanto, não há evidências de Feature Envy no código apresentado."\
+}

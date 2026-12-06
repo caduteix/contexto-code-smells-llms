@@ -1,0 +1,4 @@
+{
+"present": false,
+"justification": "O método atua como um coordenador da etapa de finalização da restauração, utilizando amplamente atributos da própria classe (como jsc, config, metrics, logger e fs) para instanciar a tabela, registrar métricas, emitir logs e executar limpeza no sistema de arquivos. Embora interaja com objetos externos e classes utilitárias (como HoodieTable, HoodieTimeline, HoodieRollbackStat, AvroUtils e FSUtils), essas chamadas são distribuídas entre múltiplos colaboradores para orquestrar o fluxo operacional, não havendo concentração excessiva de acesso aos dados ou funcionalidades de uma única classe externa que justifique mover o método para outro local."
+}

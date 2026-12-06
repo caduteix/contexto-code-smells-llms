@@ -1,0 +1,4 @@
+{\
+&#x20;   "present": false,\
+&#x20;   "justification": "O método possui poucas linhas de código e uma única responsabilidade: instanciar e retornar um Consumer ou ResumingConsumer conforme o valor de isResuming. A estrutura condicional é simples, não apresenta complexidade excessiva e não dificulta a compreensão ou manutenção do código."\
+}

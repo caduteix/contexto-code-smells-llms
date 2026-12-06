@@ -1,0 +1,4 @@
+{
+"present": false,
+"justification": "O método apresenta tamanho enxuto e baixa complexidade estrutural. Embora possua cerca de 46 linhas no total, grande parte corresponde a um comentário de bloco explicativo e à formatação multilinha da instanciação do parser. O código executável possui baixa complexidade ciclomática (apenas um laço for e uma condicional if) e atua de forma coesa como orquestrador do fluxo do comando, delegando a lógica detalhada de formatação e impressão das regras ao método auxiliar printRulesToStdout."
+}

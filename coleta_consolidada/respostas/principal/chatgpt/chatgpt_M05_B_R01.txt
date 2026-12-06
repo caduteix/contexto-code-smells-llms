@@ -1,0 +1,4 @@
+{\
+&#x20; "present": true,\
+&#x20; "justification": "O método concentra suas operações nos dados e funcionalidades da classe SLARegistrationBean, consultando e modificando a duração esperada, os horários de início e término, o tempo nominal e as configurações de alerta. Além disso, acessa repetidamente essa classe por meio de slaCalc.getSLARegistrationBean(), sem utilizar atributos ou outros métodos da própria classe SLACalculatorMemory. Embora a consulta ao banco de dados seja compatível com a responsabilidade de recarregar informações, a lógica de validação e atualização dos atributos externos indica interesse excessivo na classe SLARegistrationBean, caracterizando Feature Envy."\
+}

@@ -1,0 +1,4 @@
+{\
+&#x20; "present": false,\
+&#x20; "justification": "O método realiza apenas uma chamada ao objeto barrier, por meio de await(), e trata possíveis exceções, encapsulando-as em SyncException. Não há acesso excessivo a dados ou funcionalidades de outra classe, mas apenas uma delegação pontual de responsabilidade relacionada à sincronização. Portanto, não existem evidências suficientes para caracterizar Feature Envy."\
+}

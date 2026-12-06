@@ -1,0 +1,4 @@
+{\
+&#x20; "present": false,\
+&#x20; "justification": "O método possui poucas instruções e uma responsabilidade bem definida: decodificar o hash, verificar sua validade e lançar uma exceção caso a verificação falhe. Apresenta fluxo de controle simples, com apenas uma estrutura condicional, sem tamanho excessivo ou complexidade que dificulte sua compreensão e manutenção."\
+}

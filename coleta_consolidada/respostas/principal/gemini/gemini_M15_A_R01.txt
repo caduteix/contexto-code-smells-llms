@@ -1,0 +1,4 @@
+{
+"present": false,
+"justification": "O construtor WeightedAshwoodEntitySorter() apenas inicializa três atributos pertencentes à própria classe (weightedDbEntityComparator, weightedObjEntityComparator e entityWeights), utilizando instanciação padrão e Collections.emptyMap(). Não há acesso excessivo a dados, atributos ou métodos de outras classes."
+}

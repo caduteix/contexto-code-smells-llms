@@ -1,0 +1,4 @@
+{
+"present": false,
+"justification": "O método copy(final Queue queue) tem apenas uma linha de código executável: ele cria e retorna uma nova instância de MessageReferenceImpl, passando a própria referência (this) e a fila recebida. Ele tem uma única responsabilidade (copiar a referência de mensagem para outra fila), não contém lógica condicional, laços, variáveis locais nem múltiplos níveis de abstração, e é imediatamente compreensível. Seu tamanho é mínimo e proporcional à sua responsabilidade, portanto não há indício de Long Method."
+}

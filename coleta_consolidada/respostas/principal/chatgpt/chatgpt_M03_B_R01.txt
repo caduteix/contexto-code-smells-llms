@@ -1,0 +1,4 @@
+{\
+&#x20; "present": false,\
+&#x20; "justification": "O método utiliza constantes e expressões regulares da própria classe TtmlDecoder para interpretar, validar e converter atributos de regiões TTML. Os acessos aos campos width e height de TtsExtent e rows de CellResolution são necessários para normalizar coordenadas e calcular a altura do texto. As referências a TtmlNode, Cue e XmlPullParserUtil auxiliam na interpretação dos atributos, enquanto TtmlRegion é utilizado exclusivamente para construir o resultado. Não há interesse excessivo nos dados ou comportamentos de uma classe específica que indique uma distribuição inadequada de responsabilidades. A lógica permanece coerente com a responsabilidade de decodificação da classe proprietária."\
+}

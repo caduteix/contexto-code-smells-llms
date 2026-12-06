@@ -1,0 +1,4 @@
+{
+"present": false,
+"justification": "O método finishRestore atua na coordenação do encerramento da operação de restauração utilizando diretamente cinco atributos da própria classe HoodieWriteClient (jsc, config, metrics, logger e fs) em múltiplas operações (criação da tabela, atualização de métricas de rollback, registro de logs e limpeza de arquivos antigos no sistema de arquivos). As chamadas a classes externas como HoodieTable, HoodieActiveTimeline, AvroUtils e FSUtils são distribuições equilibradas de orquestração e utilitários estáticos, não caracterizando interesse excessivo pelos dados ou responsabilidades de uma classe externa específica."
+}

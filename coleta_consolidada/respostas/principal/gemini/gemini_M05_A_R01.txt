@@ -1,0 +1,4 @@
+{
+"present": true,
+"justification": "O método não acessa nenhum atributo ou método da sua própria classe, concentrando todas as suas operações na leitura de dados de regBean (SLARegistrationBean) e na atualização encadeada do objeto interno obtido por meio de slaCalc.getSLARegistrationBean(). Essa manipulação intensiva de getters e setters de classes externas evidencia interesse excessivo em dados e responsabilidades que pertencem a SLACalcStatus ou SLARegistrationBean."
+}

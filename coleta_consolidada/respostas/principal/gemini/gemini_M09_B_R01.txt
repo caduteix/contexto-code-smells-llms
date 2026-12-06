@@ -1,0 +1,4 @@
+{
+"present": false,
+"justification": "O método enterBarrier utiliza exclusivamente o atributo estático interno 'barrier' pertencente à própria classe LocalSyncClient (invocando barrier.await()) e realiza apenas o tratamento de exceção padrão ao instanciar SyncException, sem acessar dados ou métodos dos parâmetros recebidos (jobId, taskId) ou de outras classes externas."
+}

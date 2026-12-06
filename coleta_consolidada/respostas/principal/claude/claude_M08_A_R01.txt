@@ -1,0 +1,4 @@
+{
+"present": false,
+"justification": "O método é um construtor que apenas verifica se o campo modelPackage está nulo e, se estiver, o inicializa com DatatypeRulesTestLanguagePackage.eINSTANCE. Ele faz um único acesso a outra classe (a constante estática eINSTANCE), usado apenas para inicializar um atributo da própria classe. Não há chamadas repetidas a métodos nem manipulação de dados de outra classe, e o método trabalha principalmente com o campo da sua própria classe. Isso é um padrão comum de inicialização (singleton/EMF Switch) e não indica interesse excessivo em outra classe."
+}
